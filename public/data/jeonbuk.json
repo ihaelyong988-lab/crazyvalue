@@ -1,180 +1,146 @@
 [
  {
-  "id": "jeonbuk-2024타경42787-1",
-  "court": "전주지방법원",
-  "courtCode": "B000520",
-  "caseNo": "2024타경42787",
-  "itemNo": "1",
-  "category": "상가",
-  "address": "전북특별자치도 무주군 무주읍 당산강변로 224 지1층 101호 (미래드림2차아파트)",
-  "region": "전북",
-  "district": "무주군",
-  "appraisalPrice": 630000000,
-  "minPrice": 74118870,
-  "priceRatio": 0.1176,
-  "failCount": 6,
-  "saleDate": "2026-11-30",
-  "saleTime": "10:00",
-  "courtRoom": "제101호법정",
-  "deposit": 7411900,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-03-30",
-    "minPrice": 630000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-05-04",
-    "minPrice": 630000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-06-08",
-    "minPrice": 441000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-13",
-    "minPrice": 308700000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-17",
-    "minPrice": 216090000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 151263000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 105884100,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "근린생활시설(사무소 및 식당)로 이용중임"
- },
- {
-  "id": "jeonbuk-2025타경20683-2",
-  "court": "군산지원",
-  "courtCode": "B000521",
-  "caseNo": "2025타경20683",
+  "id": "jeonbuk-2024타경34089-2",
+  "court": "정읍지원",
+  "courtCode": "B000522",
+  "caseNo": "2024타경34089",
   "itemNo": "2",
   "category": "토지",
-  "address": "전북특별자치도 군산시 개정면 발산리 602-1",
+  "address": "전북특별자치도 고창군 대산면 상금리 40-1",
   "region": "전북",
-  "district": "군산시",
-  "appraisalPrice": 25511700,
-  "minPrice": 4288000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-11-30",
+  "district": "고창군",
+  "appraisalPrice": 11041800,
+  "minPrice": 909000,
+  "priceRatio": 0.0823,
+  "failCount": 7,
+  "saleDate": "2026-12-07",
   "saleTime": "10:00",
-  "courtRoom": "101호입찰법정",
-  "deposit": 428800,
+  "courtRoom": "정읍지원경매법정",
+  "deposit": 90900,
   "depositRate": 10,
   "depositSource": "estimated",
   "areaBuilding": null,
-  "areaLand": 307,
+  "areaLand": 462,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-05-04",
-    "minPrice": 25511700,
+    "date": "2026-03-02",
+    "minPrice": 11041800,
     "result": "신건"
    },
    {
-    "date": "2026-06-08",
-    "minPrice": 25511700,
+    "date": "2026-04-06",
+    "minPrice": 11041800,
     "result": "유찰"
    },
    {
-    "date": "2026-07-13",
-    "minPrice": 17858397,
+    "date": "2026-05-11",
+    "minPrice": 7728847,
     "result": "유찰"
    },
    {
-    "date": "2026-08-17",
-    "minPrice": 12501023,
+    "date": "2026-06-15",
+    "minPrice": 5409904,
     "result": "유찰"
    },
    {
-    "date": "2026-09-21",
-    "minPrice": 8750817,
+    "date": "2026-07-20",
+    "minPrice": 3786731,
     "result": "유찰"
    },
    {
-    "date": "2026-10-26",
-    "minPrice": 6125643,
+    "date": "2026-08-24",
+    "minPrice": 2650570,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-28",
+    "minPrice": 1855300,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-02",
+    "minPrice": 1298641,
     "result": "유찰"
    }
   ],
   "historySource": "estimated",
-  "specialNote": "1.맹지 2. 지목이 '전'이나 현황은 '휴경지' 상태로 보임, 정확한 면적이나 인접토지와의 경계등은 측량등 별도의 확인 필요함."
+  "specialNote": "1. 농지취득자격증명 제출요(미제출시 보증금 몰수), 전용허가 얻지 않고 토지현황 변경된 경우 원상회복명령 가능성 있음 - 대산면 사실조회 회신 2. 지목 '전'이나, 현황 '묘지, 일부도로'임 3. 지상에 연고미상 분묘 소재함 4. 지적도상 맹지 5. 본건 인근 고인돌 집적지로 본건 지상에 고인돌 소재여부는 측량 등 별도 확인 요함"
  },
  {
-  "id": "jeonbuk-2025타경20844-1",
+  "id": "jeonbuk-2025타경21041-1",
   "court": "군산지원",
   "courtCode": "B000521",
-  "caseNo": "2025타경20844",
+  "caseNo": "2025타경21041",
   "itemNo": "1",
   "category": "아파트",
-  "address": "전북특별자치도 군산시 미룡동 59-118 은파롯데캐슬아파트 105동 13층1303호",
+  "address": "전북특별자치도 군산시 나운동 156-3 영창아파트 103동 2층202호",
   "region": "전북",
   "district": "군산시",
-  "appraisalPrice": 389000000,
-  "minPrice": 65379000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-11-30",
+  "appraisalPrice": 82000000,
+  "minPrice": 3309000,
+  "priceRatio": 0.0404,
+  "failCount": 9,
+  "saleDate": "2026-12-07",
   "saleTime": "10:00",
   "courtRoom": "101호입찰법정",
-  "deposit": 6537900,
+  "deposit": 330900,
   "depositRate": 10,
   "depositSource": "estimated",
-  "areaBuilding": 149.51,
+  "areaBuilding": 59.82,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-05-04",
-    "minPrice": 389000000,
+    "date": "2025-12-22",
+    "minPrice": 82000000,
     "result": "신건"
    },
    {
-    "date": "2026-06-08",
-    "minPrice": 389000000,
+    "date": "2026-01-26",
+    "minPrice": 82000000,
     "result": "유찰"
    },
    {
-    "date": "2026-07-13",
-    "minPrice": 272299808,
+    "date": "2026-03-02",
+    "minPrice": 57400008,
     "result": "유찰"
    },
    {
-    "date": "2026-08-17",
-    "minPrice": 190609732,
+    "date": "2026-04-06",
+    "minPrice": 40180011,
     "result": "유찰"
    },
    {
-    "date": "2026-09-21",
-    "minPrice": 133426718,
+    "date": "2026-05-11",
+    "minPrice": 28126012,
     "result": "유찰"
    },
    {
-    "date": "2026-10-26",
-    "minPrice": 93398637,
+    "date": "2026-06-15",
+    "minPrice": 19688211,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-20",
+    "minPrice": 13781750,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-24",
+    "minPrice": 9647226,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-28",
+    "minPrice": 6753059,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-02",
+    "minPrice": 4727142,
     "result": "유찰"
    }
   ],
@@ -182,579 +148,466 @@
   "specialNote": null
  },
  {
-  "id": "jeonbuk-2025타경298-1",
+  "id": "jeonbuk-2025타경254-1",
   "court": "정읍지원",
   "courtCode": "B000522",
-  "caseNo": "2025타경298",
-  "itemNo": "1",
-  "category": "단독다가구",
-  "address": "전북특별자치도 정읍시 칠보면 반곡리 99",
-  "region": "전북",
-  "district": "정읍시",
-  "appraisalPrice": 12113900,
-  "minPrice": 1425000,
-  "priceRatio": 0.1176,
-  "failCount": 6,
-  "saleDate": "2026-11-30",
-  "saleTime": "10:00",
-  "courtRoom": "제2호법정(경매법정)",
-  "deposit": 142500,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 56.8,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-03-30",
-    "minPrice": 12113900,
-    "result": "신건"
-   },
-   {
-    "date": "2026-05-04",
-    "minPrice": 12113900,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-06-08",
-    "minPrice": 8479543,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-13",
-    "minPrice": 5935550,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-17",
-    "minPrice": 4154793,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 2908291,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 2035759,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1.건물만 매각임. 2.목록상 단층 주가의 지붕구조가 시멘트 와즙이나 현황은 함석지붕임. 3.목록상 단층 창고와 단층 잠실은 별동의 건물이나 현황은 일동의 건물임. 목록상 소재 지번이 \"반곡리 99\"이나 현황은 \"반곡리 99, 98-2, 1306\" 지상에 소재함."
- },
- {
-  "id": "jeonbuk-2025타경30295-1",
-  "court": "정읍지원",
-  "courtCode": "B000522",
-  "caseNo": "2025타경30295",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "전북특별자치도 고창군 상하면 장호리 817",
-  "region": "전북",
-  "district": "고창군",
-  "appraisalPrice": 34510000,
-  "minPrice": 4060000,
-  "priceRatio": 0.1176,
-  "failCount": 6,
-  "saleDate": "2026-11-30",
-  "saleTime": "10:00",
-  "courtRoom": "제2호법정(경매법정)",
-  "deposit": 406000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 1190,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-03-30",
-    "minPrice": 34510000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-05-04",
-    "minPrice": 34510000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-06-08",
-    "minPrice": 24156934,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-13",
-    "minPrice": 16909807,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-17",
-    "minPrice": 11836832,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 8285760,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 5800016,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1.농지취득자격증명 제출요(미제출시 보증금 몰수) 2.지적 및 현황상 맹지이며 인접지를 통하여 접근함 3.지목은 '전'이나 현황은 '답'임"
- },
- {
-  "id": "jeonbuk-2025타경30295-2",
-  "court": "정읍지원",
-  "courtCode": "B000522",
-  "caseNo": "2025타경30295",
-  "itemNo": "2",
-  "category": "토지",
-  "address": "전북특별자치도 고창군 상하면 장호리 821-1",
-  "region": "전북",
-  "district": "고창군",
-  "appraisalPrice": 56320000,
-  "minPrice": 6626000,
-  "priceRatio": 0.1176,
-  "failCount": 6,
-  "saleDate": "2026-11-30",
-  "saleTime": "10:00",
-  "courtRoom": "제2호법정(경매법정)",
-  "deposit": 662600,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 1408,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-03-30",
-    "minPrice": 56320000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-05-04",
-    "minPrice": 56320000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-06-08",
-    "minPrice": 39424008,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-13",
-    "minPrice": 27596812,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-17",
-    "minPrice": 19317772,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 13522443,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 9465712,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1.토지만 매각. 건물은 매각 제외 2.제시외 건물 및 수목, 비닐하우스 모두 매각 제외 3.농지취득자격증명 제출요(미제출시 보증금 몰수) 4.지목은 '전'이나 현황은 '대지'임 5.원상회복명령 가능성 있음(2026.02.27.자 상하면 사실조회 회신서 참조) 6.건물 등으로 제한받는 가격은 47,872,000원"
- },
- {
-  "id": "jeonbuk-2025타경30332-1",
-  "court": "정읍지원",
-  "courtCode": "B000522",
-  "caseNo": "2025타경30332",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "전북특별자치도 부안군 변산면 운산리 353-9",
-  "region": "전북",
-  "district": "부안군",
-  "appraisalPrice": 30871540,
-  "minPrice": 2542000,
-  "priceRatio": 0.0823,
-  "failCount": 7,
-  "saleDate": "2026-11-30",
-  "saleTime": "10:00",
-  "courtRoom": "제2호법정(경매법정)",
-  "deposit": 254200,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 331,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-02-23",
-    "minPrice": 30871540,
-    "result": "신건"
-   },
-   {
-    "date": "2026-03-30",
-    "minPrice": 30871540,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-05-04",
-    "minPrice": 21609587,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-06-08",
-    "minPrice": 15126368,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-13",
-    "minPrice": 10588217,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-17",
-    "minPrice": 7411584,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 5187991,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 3631511,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1.일괄매각, 지분매각(목록2: 공유자들** 우선매수권 행사는 제한됨) 2.목록1,2 : 농지취득자격증명 제출 요함(미제출시 보증금 몰수) 3.목록1,2 : 지적 및 현황상 맹지임 4.목록1 : 인접지번(부동산표시목록 제2호 및 운산리 353-122)과 일부 경계 없이 사용 중임 5.목록2 : 인접지번(부동산표시목록 제1호 및 운산리 353-122, 123)과 일부 경계 없이 사용 중이며 지상에 인접지번(운산리 353-10)에 걸쳐 블럭조강판지붕 주택 및 보일러실 일부가 걸쳐 건립되어 보이나 그 경계가 불명확하여 정확한 측량을 요함"
- },
- {
-  "id": "jeonbuk-2025타경30407-1",
-  "court": "정읍지원",
-  "courtCode": "B000522",
-  "caseNo": "2025타경30407",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "전북특별자치도 부안군 변산면 운산리 531-108",
-  "region": "전북",
-  "district": "부안군",
-  "appraisalPrice": 251501000,
-  "minPrice": 42270000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-11-30",
-  "saleTime": "10:00",
-  "courtRoom": "제2호법정(경매법정)",
-  "deposit": 4227000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 269,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-04",
-    "minPrice": 251501000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-08",
-    "minPrice": 251501000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-13",
-    "minPrice": 176050889,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-17",
-    "minPrice": 123235755,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 86265121,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 60385649,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1.일괄매각. 지분매각(목록2: 공유자우선매수권 행사 제한) 2.목록2: '단지내 도로 등'으로 이용 중. 북측 일부에 정자(휴게시설) 등이 소재하나 매각에서 제외"
- },
- {
-  "id": "jeonbuk-2025타경30495-1",
-  "court": "정읍지원",
-  "courtCode": "B000522",
-  "caseNo": "2025타경30495",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "전북특별자치도 고창군 대산면 광대리 1355",
-  "region": "전북",
-  "district": "고창군",
-  "appraisalPrice": 36385060,
-  "minPrice": 6115000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-11-30",
-  "saleTime": "10:00",
-  "courtRoom": "제2호법정(경매법정)",
-  "deposit": 611500,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 12404,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-04",
-    "minPrice": 36385060,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-08",
-    "minPrice": 36385060,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-13",
-    "minPrice": 25469345,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-17",
-    "minPrice": 17828403,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 12479785,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 8735782,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1.지분매각(공유자우선매수신고는 1회에 한함). 토지만 매각 2.농지취득자격증명 제출요(미제출시 보증금 몰수) 3.묘지 및 일부 지상에 식재된 조경수 및 수목은 매각에서 제외"
- },
- {
-  "id": "jeonbuk-2025타경31093-1",
-  "court": "전주지방법원",
-  "courtCode": "B000520",
-  "caseNo": "2025타경31093",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "전북특별자치도 무주군 부남면 가당리 442-2",
-  "region": "전북",
-  "district": "무주군",
-  "appraisalPrice": 10894000,
-  "minPrice": 627900,
-  "priceRatio": 0.0576,
-  "failCount": 8,
-  "saleDate": "2026-11-30",
-  "saleTime": "10:00",
-  "courtRoom": "제101호법정",
-  "deposit": 62800,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 838,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-01-19",
-    "minPrice": 10894000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-02-23",
-    "minPrice": 10894000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-03-30",
-    "minPrice": 7625622,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-05-04",
-    "minPrice": 5337810,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-06-08",
-    "minPrice": 3736380,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-13",
-    "minPrice": 2615405,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-17",
-    "minPrice": 1830741,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 1281488,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 897021,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1. 농지취득자격증명 제출 필요(미제출시 매수보증금 반환하지 않음) 2. 일부 면적(19㎡)은 농지전용허가가 이루어졌으며, 전용허가를 받지 않고 토지현황이 변경된 경우 원상회복명령 가능(별첨 무주군 부남면 사실조회회신서 참조) 3. 연고 미상의 분묘 6기(분묘3기, 평장묘3기) 소재함"
- },
- {
-  "id": "jeonbuk-2025타경31504-1",
-  "court": "전주지방법원",
-  "courtCode": "B000520",
-  "caseNo": "2025타경31504",
+  "caseNo": "2025타경254",
   "itemNo": "1",
   "category": "기타",
-  "address": "사용본거지 : 전북특별자치도 완주군 삼례읍 장포길 39-4",
+  "address": "전북특별자치도 부안군 진서면 진서리 265-4",
   "region": "전북",
-  "district": "완주군",
-  "appraisalPrice": 11000000,
-  "minPrice": 1848700,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-11-30",
+  "district": "부안군",
+  "appraisalPrice": 154570000,
+  "minPrice": 18185000,
+  "priceRatio": 0.1176,
+  "failCount": 6,
+  "saleDate": "2026-12-07",
   "saleTime": "10:00",
-  "courtRoom": "제101호법정",
-  "deposit": 184900,
+  "courtRoom": "정읍지원경매법정",
+  "deposit": 1818500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 2665,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-04-06",
+    "minPrice": 154570000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-11",
+    "minPrice": 154570000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-15",
+    "minPrice": 108198994,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-20",
+    "minPrice": 75739292,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-24",
+    "minPrice": 53017501,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-28",
+    "minPrice": 37112249,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-02",
+    "minPrice": 25978573,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "지적도상 맹지임"
+ },
+ {
+  "id": "jeonbuk-2025타경30440-1",
+  "court": "정읍지원",
+  "courtCode": "B000522",
+  "caseNo": "2025타경30440",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "전북특별자치도 고창군 고창읍 교촌리 262-1 센트럴파크빌 102동 4층402호",
+  "region": "전북",
+  "district": "고창군",
+  "appraisalPrice": 217000000,
+  "minPrice": 17871000,
+  "priceRatio": 0.0824,
+  "failCount": 7,
+  "saleDate": "2026-12-07",
+  "saleTime": "10:00",
+  "courtRoom": "정읍지원경매법정",
+  "deposit": 1787100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 76.76,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-03-02",
+    "minPrice": 217000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-04-06",
+    "minPrice": 217000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-11",
+    "minPrice": 151900142,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-15",
+    "minPrice": 106330199,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-20",
+    "minPrice": 74431209,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-24",
+    "minPrice": 52101895,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-28",
+    "minPrice": 36471360,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-02",
+    "minPrice": 25529976,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "jeonbuk-2025타경30447-2",
+  "court": "정읍지원",
+  "courtCode": "B000522",
+  "caseNo": "2025타경30447",
+  "itemNo": "2",
+  "category": "토지",
+  "address": "전북특별자치도 정읍시 소성면 화룡리 341",
+  "region": "전북",
+  "district": "정읍시",
+  "appraisalPrice": 11340000,
+  "minPrice": 1334000,
+  "priceRatio": 0.1176,
+  "failCount": 6,
+  "saleDate": "2026-12-07",
+  "saleTime": "10:00",
+  "courtRoom": "정읍지원경매법정",
+  "deposit": 133400,
   "depositRate": 10,
   "depositSource": "estimated",
   "areaBuilding": null,
-  "areaLand": null,
+  "areaLand": 810,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-05-04",
-    "minPrice": 11000000,
+    "date": "2026-04-06",
+    "minPrice": 11340000,
     "result": "신건"
    },
    {
-    "date": "2026-06-08",
-    "minPrice": 11000000,
+    "date": "2026-05-11",
+    "minPrice": 11340000,
     "result": "유찰"
    },
    {
-    "date": "2026-07-13",
-    "minPrice": 7699942,
+    "date": "2026-06-15",
+    "minPrice": 7937862,
     "result": "유찰"
    },
    {
-    "date": "2026-08-17",
-    "minPrice": 5389918,
+    "date": "2026-07-20",
+    "minPrice": 5556406,
     "result": "유찰"
    },
    {
-    "date": "2026-09-21",
-    "minPrice": 3772914,
+    "date": "2026-08-24",
+    "minPrice": 3889416,
     "result": "유찰"
    },
    {
-    "date": "2026-10-26",
-    "minPrice": 2641020,
+    "date": "2026-09-28",
+    "minPrice": 2722544,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-02",
+    "minPrice": 1905748,
     "result": "유찰"
    }
   ],
   "historySource": "estimated",
-  "specialNote": "1. 주행거리 : 175,978km(계기판기준)"
+  "specialNote": "1. 농지취득자격증명 제출 필요(미제출시 보증금 몰수) 2. 지적 및 현황상 맹지임"
  },
  {
-  "id": "jeonbuk-2025타경416-1",
-  "court": "군산지원",
-  "courtCode": "B000521",
-  "caseNo": "2025타경416",
+  "id": "jeonbuk-2025타경30493-1",
+  "court": "정읍지원",
+  "courtCode": "B000522",
+  "caseNo": "2025타경30493",
   "itemNo": "1",
-  "category": "상가",
-  "address": "전북특별자치도 군산시 비응도동 78 새만금종합수산시장 1층에이-302호",
+  "category": "다세대",
+  "address": "전북특별자치도 고창군 고창읍 교촌리 262-1 센트럴파크빌 102동 5층 501호",
   "region": "전북",
-  "district": "군산시",
-  "appraisalPrice": 22300000,
-  "minPrice": 2624000,
-  "priceRatio": 0.1177,
+  "district": "고창군",
+  "appraisalPrice": 121000000,
+  "minPrice": 14235000,
+  "priceRatio": 0.1176,
   "failCount": 6,
-  "saleDate": "2026-11-30",
+  "saleDate": "2026-12-07",
   "saleTime": "10:00",
-  "courtRoom": "101호입찰법정",
-  "deposit": 262400,
+  "courtRoom": "정읍지원경매법정",
+  "deposit": 1423500,
   "depositRate": 10,
   "depositSource": "estimated",
-  "areaBuilding": 12,
+  "areaBuilding": 42.68,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-03-30",
-    "minPrice": 22300000,
+    "date": "2026-04-06",
+    "minPrice": 121000000,
     "result": "신건"
    },
    {
-    "date": "2026-05-04",
-    "minPrice": 22300000,
+    "date": "2026-05-11",
+    "minPrice": 121000000,
     "result": "유찰"
    },
    {
-    "date": "2026-06-08",
-    "minPrice": 15610424,
+    "date": "2026-06-15",
+    "minPrice": 84699475,
     "result": "유찰"
    },
    {
-    "date": "2026-07-13",
-    "minPrice": 10927593,
+    "date": "2026-07-20",
+    "minPrice": 59289266,
     "result": "유찰"
    },
    {
-    "date": "2026-08-17",
-    "minPrice": 7649523,
+    "date": "2026-08-24",
+    "minPrice": 41502229,
     "result": "유찰"
    },
    {
-    "date": "2026-09-21",
-    "minPrice": 5354811,
+    "date": "2026-09-28",
+    "minPrice": 29051380,
     "result": "유찰"
    },
    {
-    "date": "2026-10-26",
-    "minPrice": 3748470,
+    "date": "2026-11-02",
+    "minPrice": 20335840,
     "result": "유찰"
    }
   ],
   "historySource": "estimated",
-  "specialNote": "구분건물 상호간 벽체가 없는 오픈상가로 현황 공실 상태임"
+  "specialNote": null
+ },
+ {
+  "id": "jeonbuk-2025타경313-1",
+  "court": "정읍지원",
+  "courtCode": "B000522",
+  "caseNo": "2025타경313",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "전북특별자치도 고창군 성송면 하고리 201",
+  "region": "전북",
+  "district": "고창군",
+  "appraisalPrice": 24667000,
+  "minPrice": 2031000,
+  "priceRatio": 0.0823,
+  "failCount": 7,
+  "saleDate": "2026-12-07",
+  "saleTime": "10:00",
+  "courtRoom": "정읍지원경매법정",
+  "deposit": 203100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1451,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-03-02",
+    "minPrice": 24667000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-04-06",
+    "minPrice": 24667000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-11",
+    "minPrice": 17266374,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-15",
+    "minPrice": 12086093,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-20",
+    "minPrice": 8460007,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-24",
+    "minPrice": 5921824,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-28",
+    "minPrice": 4145151,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-02",
+    "minPrice": 2901517,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "1. 농지취득자격증명 제출 필요.(미제출시 보증금 몰수) 2. 지상에 소유자 미상 및 수종 미상의 제시외 수목이 소재하나 매각에서 제외. 3. 지적도상 맹지임."
+ },
+ {
+  "id": "jeonbuk-2025타경349-3",
+  "court": "정읍지원",
+  "courtCode": "B000522",
+  "caseNo": "2025타경349",
+  "itemNo": "3",
+  "category": "기타",
+  "address": "전북특별자치도 부안군 보안면 신복리 403",
+  "region": "전북",
+  "district": "부안군",
+  "appraisalPrice": 22942500,
+  "minPrice": 1889000,
+  "priceRatio": 0.0823,
+  "failCount": 7,
+  "saleDate": "2026-12-07",
+  "saleTime": "10:00",
+  "courtRoom": "정읍지원경매법정",
+  "deposit": 188900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 360,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-03-02",
+    "minPrice": 22942500,
+    "result": "신건"
+   },
+   {
+    "date": "2026-04-06",
+    "minPrice": 22942500,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-11",
+    "minPrice": 16059248,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-15",
+    "minPrice": 11241122,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-20",
+    "minPrice": 7868539,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-24",
+    "minPrice": 5507805,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-28",
+    "minPrice": 3855343,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-02",
+    "minPrice": 2698656,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "1. 일괄매각, 지분매각(공유자 우선매수권 행사는 1회에 한함) 2. 목록4. 농지취득자격증명 제출 필요(미제출시 보증금 몰수) 3. 목록4. 토지이용계획확인서상 2개(계획관리지역, 농림지역)의 용도지역에 속하며, 접도구역에 저촉됨 4. 목록5. 지상에 저온창고(1기) 및 태양광발전설비가 소재하나 매각에서 제외(이동 용이함) 5. 목록6. 지상에 비닐하우스(1동) 소재하나 매각에서 제외(철거 용이함) 6. 목록6. 지적도상 맹지임"
+ },
+ {
+  "id": "jeonbuk-2025타경404-1",
+  "court": "군산지원",
+  "courtCode": "B000521",
+  "caseNo": "2025타경404",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "전북특별자치도 군산시 경암동 663-1",
+  "region": "전북",
+  "district": "군산시",
+  "appraisalPrice": 265134360,
+  "minPrice": 31193000,
+  "priceRatio": 0.1176,
+  "failCount": 6,
+  "saleDate": "2026-12-07",
+  "saleTime": "10:00",
+  "courtRoom": "101호입찰법정",
+  "deposit": 3119300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 3,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-04-06",
+    "minPrice": 265134360,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-11",
+    "minPrice": 265134360,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-15",
+    "minPrice": 185594258,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-20",
+    "minPrice": 129916125,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-24",
+    "minPrice": 90941388,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-28",
+    "minPrice": 63659042,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-02",
+    "minPrice": 44561379,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "1. 건물만의 매각이며, 건물소유자와 토지소유자가 다름 2. 한편 본건이 소재하는 '경암동 663-1' 토지소유자는 '학교법인 군산광동학원'임"
  }
 ]
