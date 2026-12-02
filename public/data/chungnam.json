@@ -1,118 +1,5 @@
 [
  {
-  "id": "chungnam-2025타경502032-5",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2025타경502032",
-  "itemNo": "5",
-  "category": "토지",
-  "address": "충청남도 금산군 남일면 신정리 624",
-  "region": "충남",
-  "district": "금산군",
-  "appraisalPrice": 22198800,
-  "minPrice": 2611000,
-  "priceRatio": 0.1176,
-  "failCount": 6,
-  "saleDate": "2026-12-02",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 261100,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 853.8,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-04-01",
-    "minPrice": 22198800,
-    "result": "신건"
-   },
-   {
-    "date": "2026-05-06",
-    "minPrice": 22198800,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-06-10",
-    "minPrice": 15538499,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-15",
-    "minPrice": 10876486,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-19",
-    "minPrice": 7613217,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-23",
-    "minPrice": 5329025,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-28",
-    "minPrice": 3730159,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 농지취득자격증명 제출 요함(미제출시 매수보증금 반환하지 않음, 첨부된 남일면 사실조회회신 참조) - 지적도상 맹지이며 공부상 지목은 \"답\"이나, 현황 \"전\"으로 이용중 - 특별매각조건 매수신청보증금 최저매각가격의 20%"
- },
- {
-  "id": "chungnam-2026타경600184-1",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2026타경600184",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "충청남도 금산군 금성면 마수리 480-1",
-  "region": "충남",
-  "district": "금산군",
-  "appraisalPrice": 225400000,
-  "minPrice": 77312000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-02",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 7731200,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 3590,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-07-15",
-    "minPrice": 225400000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-19",
-    "minPrice": 225400000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-23",
-    "minPrice": 157779864,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-28",
-    "minPrice": 110445810,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 농지취득자격증명 제출 요함(미제출시 매수보증금 반환하지 않음, 첨부된 사실조회회신 참조) - 제시외 물건 포함(관정 및 부대설비) - 본건 소재 비닐하우스 매각 제외"
- },
- {
   "id": "chungnam-2022타경7723-6",
   "court": "대전지방법원",
   "courtCode": "B000280",
@@ -2159,5 +2046,251 @@
   ],
   "historySource": "estimated",
   "specialNote": "- 일괄매각 - 목록 1. 지상의 제시외 건물 및 수목 등(감정평가서상 ㉠ ~ ㉥)매각에서 제외하고 이로 인한 법정지상권 성립 여부 불분명함 - 목록 1. 최저매각가격은 제시외 건물로 인하여 제한 받는 가격임 - 목록 2. 지상에 연고 미상의 분묘가 소재하고, 해당 제시외 분묘 소재로 인한 분묘기지권 성립여부 불분명함 - 목록 2. 최저매각가격은 제시외 분묘소재로 인하여 제한 받는 가격임"
+ },
+ {
+  "id": "chungnam-2024타경56373-1",
+  "court": "서산지원",
+  "courtCode": "B000285",
+  "caseNo": "2024타경56373",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "충청남도 서산시 팔봉면 호리 667-6",
+  "region": "충남",
+  "district": "서산시",
+  "appraisalPrice": 1504568330,
+  "minPrice": 361246000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-09",
+  "saleTime": "10:00",
+  "courtRoom": "제111호경매법정",
+  "deposit": 36124600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 925,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-17",
+    "minPrice": 1504568330,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-22",
+    "minPrice": 1504568330,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-26",
+    "minPrice": 1053197207,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-30",
+    "minPrice": 737237608,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-04",
+    "minPrice": 516066020,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-일괄매각 -제시외 건물(감정평가서 상 '㉠') 매각 제외 -목록(5) 단독주택으로 되어 있으나 현황 객실 5개호인 펜션으로 사용중임 -목록(2) 건물 옥상에 태양광설비 1식, 목록(5) 건물에 태양광설비 4식 매각 포함"
+ },
+ {
+  "id": "chungnam-2024타경60327-1",
+  "court": "서산지원",
+  "courtCode": "B000285",
+  "caseNo": "2024타경60327",
+  "itemNo": "1",
+  "category": "상가",
+  "address": "충청남도 태안군 안면읍 백사장2길 7 2층206호 (백사장공동어판장)",
+  "region": "충남",
+  "district": "태안군",
+  "appraisalPrice": 216000000,
+  "minPrice": 25412000,
+  "priceRatio": 0.1176,
+  "failCount": 6,
+  "saleDate": "2026-12-09",
+  "saleTime": "10:00",
+  "courtRoom": "제111호경매법정",
+  "deposit": 2541200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-04-08",
+    "minPrice": 216000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-13",
+    "minPrice": 216000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-17",
+    "minPrice": 151199818,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-22",
+    "minPrice": 105839745,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-26",
+    "minPrice": 74087732,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-30",
+    "minPrice": 51861350,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-04",
+    "minPrice": 36302901,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "chungnam-2024타경60327-2",
+  "court": "서산지원",
+  "courtCode": "B000285",
+  "caseNo": "2024타경60327",
+  "itemNo": "2",
+  "category": "상가",
+  "address": "충청남도 태안군 안면읍 백사장2길 7 1층134호 (백사장공동어판장)",
+  "region": "충남",
+  "district": "태안군",
+  "appraisalPrice": 81200000,
+  "minPrice": 9553000,
+  "priceRatio": 0.1176,
+  "failCount": 6,
+  "saleDate": "2026-12-09",
+  "saleTime": "10:00",
+  "courtRoom": "제111호경매법정",
+  "deposit": 955300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-04-08",
+    "minPrice": 81200000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-13",
+    "minPrice": 81200000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-17",
+    "minPrice": 56839902,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-22",
+    "minPrice": 39787863,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-26",
+    "minPrice": 27851456,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-30",
+    "minPrice": 19495986,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-04",
+    "minPrice": 13647166,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-일괄매각 -구분건물 현황과 관련하여 별지 사실조회 회보서를 참고하기 바람."
+ },
+ {
+  "id": "chungnam-2024타경60709-1",
+  "court": "서산지원",
+  "courtCode": "B000285",
+  "caseNo": "2024타경60709",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "충청남도 당진시 송악읍 복운리 1-131",
+  "region": "충남",
+  "district": "당진시",
+  "appraisalPrice": 17661150,
+  "minPrice": 2078000,
+  "priceRatio": 0.1177,
+  "failCount": 6,
+  "saleDate": "2026-12-09",
+  "saleTime": "10:00",
+  "courtRoom": "제111호경매법정",
+  "deposit": 207800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 334,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-04-08",
+    "minPrice": 17661150,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-13",
+    "minPrice": 17661150,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-17",
+    "minPrice": 12362987,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-22",
+    "minPrice": 8654218,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-26",
+    "minPrice": 6058042,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-30",
+    "minPrice": 4240692,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-04",
+    "minPrice": 2968528,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-일괄매각 -목록1,4,5 현황 \"잡종지 등\" -공유자의 우선매수신고는 1회에 한하여 행사할 수 있음"
  }
 ]
