@@ -1540,6 +1540,60 @@
   "specialNote": null
  },
  {
+  "id": "busan-2025타경5633-1",
+  "court": "동부지원",
+  "courtCode": "B000412",
+  "caseNo": "2025타경5633",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "부산광역시 해운대구 재송동 1132-14",
+  "region": "부산",
+  "district": "해운대구",
+  "appraisalPrice": 77038400,
+  "minPrice": 18496800,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-08",
+  "saleTime": "10:00",
+  "courtRoom": "203호법정",
+  "deposit": 1849700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 54.1,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-16",
+    "minPrice": 77038400,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-21",
+    "minPrice": 77038400,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-25",
+    "minPrice": 53926793,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-29",
+    "minPrice": 37748694,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-03",
+    "minPrice": 26424043,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "인접한 주택의 진입로로 사용 중임."
+ },
+ {
   "id": "busan-2025타경564-1",
   "court": "동부지원",
   "courtCode": "B000412",
@@ -6338,6 +6392,182 @@
   "specialNote": null
  },
  {
+  "id": "busan-2024타경59253-58",
+  "court": "부산지방법원",
+  "courtCode": "B000410",
+  "caseNo": "2024타경59253",
+  "itemNo": "58",
+  "category": "오피스텔",
+  "address": "부산광역시 동래구 동래로15번길 15(온천동) 11층1107호 (온천동,프리랜드)",
+  "region": "부산",
+  "district": "동래구",
+  "appraisalPrice": 97000000,
+  "minPrice": 47530000,
+  "priceRatio": 0.49,
+  "failCount": 2,
+  "saleDate": "2026-12-11",
+  "saleTime": "10:00",
+  "courtRoom": "2층256호입찰법정",
+  "deposit": 4753000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-28",
+    "minPrice": 97000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-10-02",
+    "minPrice": 97000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-06",
+    "minPrice": 67900000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "busan-2024타경59253-6",
+  "court": "부산지방법원",
+  "courtCode": "B000410",
+  "caseNo": "2024타경59253",
+  "itemNo": "6",
+  "category": "오피스텔",
+  "address": "부산광역시 동래구 동래로15번길 15(온천동) 3층301호 (온천동,프리랜드)",
+  "region": "부산",
+  "district": "동래구",
+  "appraisalPrice": 97000000,
+  "minPrice": 47530000,
+  "priceRatio": 0.49,
+  "failCount": 2,
+  "saleDate": "2026-12-11",
+  "saleTime": "10:00",
+  "courtRoom": "2층256호입찰법정",
+  "deposit": 4753000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-28",
+    "minPrice": 97000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-10-02",
+    "minPrice": 97000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-06",
+    "minPrice": 67900000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "busan-2024타경59253-7",
+  "court": "부산지방법원",
+  "courtCode": "B000410",
+  "caseNo": "2024타경59253",
+  "itemNo": "7",
+  "category": "오피스텔",
+  "address": "부산광역시 동래구 동래로15번길 15(온천동) 3층302호 (온천동,프리랜드)",
+  "region": "부산",
+  "district": "동래구",
+  "appraisalPrice": 124000000,
+  "minPrice": 60760000,
+  "priceRatio": 0.49,
+  "failCount": 2,
+  "saleDate": "2026-12-11",
+  "saleTime": "10:00",
+  "courtRoom": "2층256호입찰법정",
+  "deposit": 6076000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-28",
+    "minPrice": 124000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-10-02",
+    "minPrice": 124000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-06",
+    "minPrice": 86800000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "busan-2024타경59253-8",
+  "court": "부산지방법원",
+  "courtCode": "B000410",
+  "caseNo": "2024타경59253",
+  "itemNo": "8",
+  "category": "오피스텔",
+  "address": "부산광역시 동래구 동래로15번길 15(온천동) 3층303호 (온천동,프리랜드)",
+  "region": "부산",
+  "district": "동래구",
+  "appraisalPrice": 91000000,
+  "minPrice": 44590000,
+  "priceRatio": 0.49,
+  "failCount": 2,
+  "saleDate": "2026-12-11",
+  "saleTime": "10:00",
+  "courtRoom": "2층256호입찰법정",
+  "deposit": 4459000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-28",
+    "minPrice": 91000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-10-02",
+    "minPrice": 91000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-06",
+    "minPrice": 63700000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
   "id": "busan-2024타경66947-1",
   "court": "부산지방법원",
   "courtCode": "B000410",
@@ -7042,55 +7272,6 @@
   "specialNote": null
  },
  {
-  "id": "busan-2025타경23048-2",
-  "court": "부산지방법원",
-  "courtCode": "B000410",
-  "caseNo": "2025타경23048",
-  "itemNo": "2",
-  "category": "다세대",
-  "address": "부산광역시 금정구 장전동 179-2 금정파크룸 5층503호",
-  "region": "부산",
-  "district": "금정구",
-  "appraisalPrice": 42000000,
-  "minPrice": 14406000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-11",
-  "saleTime": "10:00",
-  "courtRoom": "2층256호입찰법정",
-  "deposit": 1440600,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 17.64,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-07-24",
-    "minPrice": 42000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-28",
-    "minPrice": 42000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-02",
-    "minPrice": 29400000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-06",
-    "minPrice": 20580000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
   "id": "busan-2025타경23048-3",
   "court": "부산지방법원",
   "courtCode": "B000410",
@@ -7133,55 +7314,6 @@
    {
     "date": "2026-11-06",
     "minPrice": 20580000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "busan-2025타경23048-4",
-  "court": "부산지방법원",
-  "courtCode": "B000410",
-  "caseNo": "2025타경23048",
-  "itemNo": "4",
-  "category": "다세대",
-  "address": "부산광역시 금정구 장전동 179-2 금정파크룸 5층505호",
-  "region": "부산",
-  "district": "금정구",
-  "appraisalPrice": 47000000,
-  "minPrice": 16121000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-11",
-  "saleTime": "10:00",
-  "courtRoom": "2층256호입찰법정",
-  "deposit": 1612100,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 19.95,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-07-24",
-    "minPrice": 47000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-28",
-    "minPrice": 47000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-02",
-    "minPrice": 32900000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-06",
-    "minPrice": 23030000,
     "result": "유찰"
    }
   ],
