@@ -726,5 +726,158 @@
   ],
   "historySource": "estimated",
   "specialNote": "-일괄매각 -지하 층의 면적 및 용도는 집합건축물대장을 기준으로 표기함 -목록 (3),(4) 경계표지 및 건물번호 표지가 부재, 벽체구분 없이 일체로 이용한 상태로 공부상 구분건물의 위치와 면적 특정함. 전유부분 및 공용부분의 경계 및 복원비용 등에 대하여 별도 확인이 필요"
+ },
+ {
+  "id": "daejeon-2025타경502290-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경502290",
+  "itemNo": "1",
+  "category": "아파트",
+  "address": "대전광역시 서구 갈마동 912 좋은하루 1동 2층203호",
+  "region": "대전",
+  "district": "서구",
+  "appraisalPrice": 54000000,
+  "minPrice": 1066000,
+  "priceRatio": 0.0197,
+  "failCount": 11,
+  "saleDate": "2026-12-15",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 106600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 22.1127,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2025-10-21",
+    "minPrice": 54000000,
+    "result": "신건"
+   },
+   {
+    "date": "2025-11-25",
+    "minPrice": 54000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-12-30",
+    "minPrice": 37794343,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-02-03",
+    "minPrice": 26452081,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-10",
+    "minPrice": 18513685,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-04-14",
+    "minPrice": 12957640,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-19",
+    "minPrice": 9068991,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-23",
+    "minPrice": 6347344,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-28",
+    "minPrice": 4442476,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-01",
+    "minPrice": 3109267,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-06",
+    "minPrice": 2176162,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-10",
+    "minPrice": 1523085,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "매수신청보증금은 최저매각가격의 20%임."
+ },
+ {
+  "id": "daejeon-2025타경503864-2",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경503864",
+  "itemNo": "2",
+  "category": "토지",
+  "address": "대전광역시 동구 삼괴동 25",
+  "region": "대전",
+  "district": "동구",
+  "appraisalPrice": 33482000,
+  "minPrice": 3938000,
+  "priceRatio": 0.1176,
+  "failCount": 6,
+  "saleDate": "2026-12-15",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 393800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 83,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-04-14",
+    "minPrice": 33482000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-19",
+    "minPrice": 33482000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-23",
+    "minPrice": 23436285,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-28",
+    "minPrice": 16404620,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-01",
+    "minPrice": 11482688,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-06",
+    "minPrice": 8037499,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-10",
+    "minPrice": 5625982,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각. 목록 2 지상 제시외 수목(자두나무등) 포함. 농지취득자격증명 제출 필요(매각결정기일까지 미 제출시 보증금은 반환하지 않음). 지적상 '맹지'로 인접필지를 통해 진출입 가능함. 목록 2 지상 분묘 소재함."
  }
 ]

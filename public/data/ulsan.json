@@ -1,123 +1,5 @@
 [
  {
-  "id": "ulsan-2025타경12949-1",
-  "court": "울산지방법원",
-  "courtCode": "B000411",
-  "caseNo": "2025타경12949",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "울산광역시 울주군 상북면 양등리 산6",
-  "region": "울산",
-  "district": "울주군",
-  "appraisalPrice": 161820000,
-  "minPrice": 27197000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-08",
-  "saleTime": "10:00",
-  "courtRoom": "133호입찰법정",
-  "deposit": 2719700,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 19570,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-12",
-    "minPrice": 161820000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-16",
-    "minPrice": 161820000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-21",
-    "minPrice": 113273927,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-25",
-    "minPrice": 79291698,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-29",
-    "minPrice": 55504153,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-03",
-    "minPrice": 38852882,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1. 본 건 토지상에 목측으로 확인되지 않는 미확인 분묘가 있을 수 있으므로 응찰시 별도 확인 요함. 2. 지적도상 맹지임. 3. 지분매각. 공유자 우선매수권(민사집행법 제140조)행사에 따른 매수신고가 매수보증금의 미납으로 실효되는 경우, 그 공유자는 해당 부동산의 다음 매각기일에서는 우선매수청구권을 행사할 수 없음."
- },
- {
-  "id": "ulsan-2026타경10044-1",
-  "court": "울산지방법원",
-  "courtCode": "B000411",
-  "caseNo": "2026타경10044",
-  "itemNo": "1",
-  "category": "아파트",
-  "address": "울산광역시 남구 신정동 480-1 지움포유 10층1001호",
-  "region": "울산",
-  "district": "남구",
-  "appraisalPrice": 233000000,
-  "minPrice": 39160000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-08",
-  "saleTime": "10:00",
-  "courtRoom": "133호입찰법정",
-  "deposit": 3916000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 61.5,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-12",
-    "minPrice": 233000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-16",
-    "minPrice": 233000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-21",
-    "minPrice": 163099742,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-25",
-    "minPrice": 114169638,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-29",
-    "minPrice": 79918620,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-03",
-    "minPrice": 55942946,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
   "id": "ulsan-2023타경108632-21",
   "court": "울산지방법원",
   "courtCode": "B000411",
@@ -904,5 +786,74 @@
   ],
   "historySource": "estimated",
   "specialNote": "농지취득자격증명 필요함(매각결정기일까지 제출, 미제출시 입찰보증금 몰수). 첨부된 2025.9.9.자 울산광역시 울주군 온양읍 사실조회서 참조"
+ },
+ {
+  "id": "ulsan-2025타경11736-1",
+  "court": "울산지방법원",
+  "courtCode": "B000411",
+  "caseNo": "2025타경11736",
+  "itemNo": "1",
+  "category": "아파트",
+  "address": "울산광역시 동구 방어동 931-7 명성블루빌2차 3층302호",
+  "region": "울산",
+  "district": "동구",
+  "appraisalPrice": 210000000,
+  "minPrice": 17295000,
+  "priceRatio": 0.0824,
+  "failCount": 7,
+  "saleDate": "2026-12-15",
+  "saleTime": "10:00",
+  "courtRoom": "경매법정",
+  "deposit": 1729500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 84.7968,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-03-10",
+    "minPrice": 210000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-04-14",
+    "minPrice": 210000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-19",
+    "minPrice": 147000725,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-23",
+    "minPrice": 102901015,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-28",
+    "minPrice": 72031066,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-01",
+    "minPrice": 50421995,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-06",
+    "minPrice": 35295570,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-10",
+    "minPrice": 24707021,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
  }
 ]
