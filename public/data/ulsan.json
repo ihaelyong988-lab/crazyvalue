@@ -487,63 +487,230 @@
   "specialNote": "1. 일괄매각. 2. 농지취득자격증명 제출 요함(목록 14. 토지 관련). 미제출시 보증금 미반환. - 첨부문서 참조. 3. 목록 5. 토지가 북서측 임도에 접하고 있어 이를 통하여 다른 목록 토지도 진입 가능."
  },
  {
-  "id": "ulsan-2023타경100171-5",
+  "id": "ulsan-2023타경111720-1",
   "court": "울산지방법원",
   "courtCode": "B000411",
-  "caseNo": "2023타경100171",
-  "itemNo": "5",
-  "category": "상가",
-  "address": "울산광역시 북구 산하중앙2로 238 4층407호 (산하동,강동블루마더테라스)",
+  "caseNo": "2023타경111720",
+  "itemNo": "1",
+  "category": "단독다가구",
+  "address": "울산광역시 동구 상진3길 38",
   "region": "울산",
-  "district": "북구",
-  "appraisalPrice": 152000000,
-  "minPrice": 25547000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
+  "district": "동구",
+  "appraisalPrice": 2382313400,
+  "minPrice": 571993000,
+  "priceRatio": 0.2401,
+  "failCount": 6,
   "saleDate": "2026-12-17",
   "saleTime": "10:00",
   "courtRoom": "133호입찰법정",
-  "deposit": 2554700,
+  "deposit": 57199300,
   "depositRate": 10,
   "depositSource": "estimated",
-  "areaBuilding": 65.63,
+  "areaBuilding": null,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-05-21",
-    "minPrice": 152000000,
+    "date": "2026-04-16",
+    "minPrice": 2382313400,
     "result": "신건"
    },
    {
+    "date": "2026-05-21",
+    "minPrice": 2382313400,
+    "result": "유찰"
+   },
+   {
     "date": "2026-06-25",
-    "minPrice": 152000000,
+    "minPrice": 1878152547,
     "result": "유찰"
    },
    {
     "date": "2026-07-30",
-    "minPrice": 106400300,
+    "minPrice": 1480685535,
     "result": "유찰"
    },
    {
     "date": "2026-09-03",
-    "minPrice": 74480420,
+    "minPrice": 1167333110,
     "result": "유찰"
    },
    {
     "date": "2026-10-08",
-    "minPrice": 52136441,
+    "minPrice": 920294388,
     "result": "유찰"
    },
    {
     "date": "2026-11-12",
-    "minPrice": 36495611,
+    "minPrice": 725535628,
     "result": "유찰"
    }
   ],
   "historySource": "estimated",
-  "specialNote": "1. 공부상 용도는 교육연구시설(학원)(제1종근린생활시설)이며, 외관상 일부 파손된 부분 있음(감정평가서 참조) 2. 재매각 사건으로 매수보증금은 최저매각가격의 30%임"
+  "specialNote": "1. 일괄매각 2. 제시외 물건[감정평가서 중 '사진용지'에 나타나는 태양광발전설비 2식 (ㄱ),(ㄴ)] 포함 3. 제시외 물건인 태양광발전설비와 관련하여 부동산의 현황 및 점유관계조사서(현황재조사) 참조 4. 인접지번과 경계구분은 경계측량 요함"
+ },
+ {
+  "id": "ulsan-2025타경11870-1",
+  "court": "울산지방법원",
+  "courtCode": "B000411",
+  "caseNo": "2025타경11870",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "울산광역시 울주군 삼동면 하잠리 1223-7",
+  "region": "울산",
+  "district": "울주군",
+  "appraisalPrice": 235762000,
+  "minPrice": 56606000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-17",
+  "saleTime": "10:00",
+  "courtRoom": "133호입찰법정",
+  "deposit": 5660600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 661,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-25",
+    "minPrice": 235762000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-30",
+    "minPrice": 235762000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-03",
+    "minPrice": 165033067,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-08",
+    "minPrice": 115522914,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-12",
+    "minPrice": 80865877,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "1. 일괄매각 2. 본건 토지 목록1,2는 맹지이며, 목록3은 토지의 일부가 통행로임"
+ },
+ {
+  "id": "ulsan-2025타경11887-1",
+  "court": "울산지방법원",
+  "courtCode": "B000411",
+  "caseNo": "2025타경11887",
+  "itemNo": "1",
+  "category": "오피스텔",
+  "address": "울산광역시 북구 송정동 1232-1 골드테라스1 1층102호",
+  "region": "울산",
+  "district": "북구",
+  "appraisalPrice": 710000000,
+  "minPrice": 170471000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-17",
+  "saleTime": "10:00",
+  "courtRoom": "133호입찰법정",
+  "deposit": 17047100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 1,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-25",
+    "minPrice": 710000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-30",
+    "minPrice": 710000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-03",
+    "minPrice": 497000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-08",
+    "minPrice": 347900000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-12",
+    "minPrice": 243530000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "ulsan-2025타경11887-2",
+  "court": "울산지방법원",
+  "courtCode": "B000411",
+  "caseNo": "2025타경11887",
+  "itemNo": "2",
+  "category": "오피스텔",
+  "address": "울산광역시 북구 송정동 1232-1 골드테라스1 1층104호",
+  "region": "울산",
+  "district": "북구",
+  "appraisalPrice": 732000000,
+  "minPrice": 175753000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-17",
+  "saleTime": "10:00",
+  "courtRoom": "133호입찰법정",
+  "deposit": 17575300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 1,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-25",
+    "minPrice": 732000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-30",
+    "minPrice": 732000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-03",
+    "minPrice": 512399854,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-08",
+    "minPrice": 358679796,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-12",
+    "minPrice": 251075786,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
  },
  {
   "id": "ulsan-2025타경12089-1",
@@ -603,6 +770,60 @@
   ],
   "historySource": "estimated",
   "specialNote": "1. 본건 토지가 소재하는 지역은 기준시점 현재 지적 불부합으로 인해 2025년 6월 4일 '지적재조사 지구'로 지정되었으며, 향후 지적재조사에 의해 면적 등이 변경될 수 있으니 경매입찰시 확인요함(감정평가서 참조) 2. 본건 482 토지의 일부에 타인 소유의 건물이 점유하고 있으며, 이에 대한 법정지상권 성립 여부는 불분명함 3. 일괄매각. 제시외 건물[감점평가서 중 '지적 및 건물개황도'에 나타나는 제시외 건물 (ㄱ,ㄴ)]은 매각에서 제외, 감정평가액은 제시외 건물이 경매 대상에서 제외되어 그 대지가 소유권 행사를 제한받는 경우의 가액임 4. 본건 482 토지 상에 일반건축물대장상 '목조 스레트지붕 단층 주택, 13.98㎡' 및 '목조 스레트지붕 단층 주택, 12.99㎡'가 등재되어 있으나, 현재는 소재불명 상태임 5. 공유지분 매각임. 공유자의 우선매수권 행사에 따른 매수신고가 매수보증금의 미납으로 실효되는 경우에는 그 공유자는 이후 매각절차에서 우선매수권을 행사할 수 없음"
+ },
+ {
+  "id": "ulsan-2025타경12488-1",
+  "court": "울산지방법원",
+  "courtCode": "B000411",
+  "caseNo": "2025타경12488",
+  "itemNo": "1",
+  "category": "오피스텔",
+  "address": "울산광역시 중구 학성동 203-12 강변경남팰리스 2층201호",
+  "region": "울산",
+  "district": "중구",
+  "appraisalPrice": 710000000,
+  "minPrice": 170471000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-17",
+  "saleTime": "10:00",
+  "courtRoom": "133호입찰법정",
+  "deposit": 17047100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 224.745,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-25",
+    "minPrice": 710000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-30",
+    "minPrice": 710000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-03",
+    "minPrice": 497000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-08",
+    "minPrice": 347900000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-12",
+    "minPrice": 243530000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "1. 현재 가벽 등으로 5개호실로 나눠서 사용중임, 경매진행시 재확인 요함 2. 2026.10.06.자 최정애, 김대영으로부터 공사대금 등 180,000,000원의 유치권신고서가 제출되었으나, 그 성립 여부는 불분명함 3. 위 유치권신고서에 대하여 경매신청 채권자로부터 유치권 배제 신청서가 2026.10.29.자 제출됨 4. 유치권자가 위 3항의 유치권배제신청에 대한 의견서(2026.11.17.자) 및 참고서면(2026.12.10.자, 울산지방법원 2026차전1165 공사대금 등) 제출함"
  },
  {
   "id": "ulsan-2025타경1333-1",
