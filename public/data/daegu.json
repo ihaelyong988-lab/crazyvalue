@@ -18,39 +18,34 @@
   "courtRoom": "입찰법정(신관지하2층)",
   "deposit": 5940400,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 35702,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-06-22",
-    "minPrice": 247414000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-07-27",
+    "date": "2026-01-19",
     "minPrice": 247414000,
     "result": "유찰"
    },
    {
-    "date": "2026-08-31",
-    "minPrice": 173189726,
+    "date": "2026-03-16",
+    "minPrice": 173190000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-05",
-    "minPrice": 121232757,
+    "date": "2026-04-16",
+    "minPrice": 121233000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-09",
-    "minPrice": 84862893,
+    "date": "2026-05-12",
+    "minPrice": 84863000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "맹지임. 육안으로 확인 가능한 분묘 1기를 제외한 전체 필지 분묘의 소재여부에 대한 지표의 전체 조사가 불가능하며 임야특성상 분묘 소재 가능성 있음(감정평가서 참조). 최저매각가격은 분묘 소재로 인하여 제한받는 가격임."
  },
  {
@@ -72,54 +67,49 @@
   "courtRoom": "입찰법정(신관지하2층)",
   "deposit": 1754100,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 49.4481,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-03-09",
-    "minPrice": 213000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-04-13",
+    "date": "2026-05-12",
     "minPrice": 213000000,
     "result": "유찰"
    },
    {
-    "date": "2026-05-18",
-    "minPrice": 149099434,
+    "date": "2026-06-12",
+    "minPrice": 149100000,
     "result": "유찰"
    },
    {
-    "date": "2026-06-22",
-    "minPrice": 104369208,
+    "date": "2026-07-14",
+    "minPrice": 104370000,
     "result": "유찰"
    },
    {
-    "date": "2026-07-27",
-    "minPrice": 73058168,
+    "date": "2026-08-18",
+    "minPrice": 73059000,
     "result": "유찰"
    },
    {
-    "date": "2026-08-31",
-    "minPrice": 51140524,
+    "date": "2026-09-10",
+    "minPrice": 51141000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-05",
-    "minPrice": 35798231,
+    "date": "2026-10-19",
+    "minPrice": 35799000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-09",
-    "minPrice": 25058667,
+    "date": "2026-11-20",
+    "minPrice": 25059000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": null
  },
  {
@@ -141,39 +131,34 @@
   "courtRoom": "입찰법정(신관지하2층)",
   "deposit": 3841600,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 51.422,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-06-22",
-    "minPrice": 160000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-07-27",
+    "date": "2026-08-18",
     "minPrice": 160000000,
     "result": "유찰"
    },
    {
-    "date": "2026-08-31",
+    "date": "2026-09-10",
     "minPrice": 112000000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-05",
+    "date": "2026-10-19",
     "minPrice": 78400000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-09",
+    "date": "2026-11-20",
     "minPrice": 54880000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": null
  },
  {
