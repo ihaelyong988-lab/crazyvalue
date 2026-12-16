@@ -1,632 +1,57 @@
 [
  {
-  "id": "gangwon-2021타경11683-1",
-  "court": "속초지원",
-  "courtCode": "B000263",
-  "caseNo": "2021타경11683",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "강원도 속초시 노학동 산506-1",
-  "region": "강원",
-  "district": "속초시",
-  "appraisalPrice": 2009519000,
-  "minPrice": 337740000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-16",
-  "saleTime": "10:00",
-  "courtRoom": "2층경매법정",
-  "deposit": 33774000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 9829,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-20",
-    "minPrice": 2009519000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-24",
-    "minPrice": 2009519000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-29",
-    "minPrice": 1406663418,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-02",
-    "minPrice": 984664475,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-07",
-    "minPrice": 689265190,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-11",
-    "minPrice": 482485674,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-일괄매각 -목록1 일부 지상에 매각대상이 아닌 소유자미상의 이동 가능한 농막(목조 단층 약 12.2㎡)이 소재 -목록2~5 공부상 지목 \"임야\"이나 현황 \"주거나지\"로서 지상에 건물신축을 위한 콘크리트 토목기초가 소재하며 토지 가치에 포함하여 감정평가됨 -목록6 공부상 지목 \"임야\"이나 현황 \"도로\"로서 이용상 제한 받는 점을 감안하여 감정평가됨 -목록 8~11, 13 공부상 지목 \"임야\"이나 현황 \"개발행위 진행하다가 토목공사 중단된 상태의 잡종지, 진입도로 등\"임 - 목록7은 지상에 매각대상아닌 건물 소재하며(토지 공유자 박** 소유의 미등기 건물), 매각대상아닌 건물로 제한받는 점을 감안한 평가금액임. - 목록 13 경계에 토사 유출 방지를 위한 것으로 보이는 철재 기둥들이 묻혀있음. -분묘 소재 여부는 별도 확인 필요(분묘소재시 분묘기지권 성립 여지 있음)"
- },
- {
-  "id": "gangwon-2025타경10306-1",
-  "court": "속초지원",
-  "courtCode": "B000263",
-  "caseNo": "2025타경10306",
-  "itemNo": "1",
-  "category": "오피스텔",
-  "address": "강원특별자치도 속초시 조양동 1411-146 속초조양코아루아리스타 23층 2320호",
-  "region": "강원",
-  "district": "속초시",
-  "appraisalPrice": 148000000,
-  "minPrice": 24875000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-16",
-  "saleTime": "10:00",
-  "courtRoom": "2층경매법정",
-  "deposit": 2487500,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 21.4574,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-20",
-    "minPrice": 148000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-24",
-    "minPrice": 148000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-29",
-    "minPrice": 103600533,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-02",
-    "minPrice": 72520746,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-07",
-    "minPrice": 50764784,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-11",
-    "minPrice": 35535531,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 대항력 있는 최선순위 임차인의 승계인(주택도시보증공사)이 보증금 전액을 배당받지 못하면 배당받지 못한 금액은 매수인에게 인수됨. - 특별매각조건 매수신청보증금 최저매각가격의 20%"
- },
- {
-  "id": "gangwon-2025타경10380-2",
-  "court": "속초지원",
-  "courtCode": "B000263",
-  "caseNo": "2025타경10380",
-  "itemNo": "2",
-  "category": "토지",
-  "address": "강원특별자치도 양양군 현북면 중광정리 산35",
-  "region": "강원",
-  "district": "양양군",
-  "appraisalPrice": 3399000,
-  "minPrice": 816000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-16",
-  "saleTime": "10:00",
-  "courtRoom": "2층경매법정",
-  "deposit": 81600,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 1630,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-24",
-    "minPrice": 3399000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-07-29",
-    "minPrice": 3399000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-02",
-    "minPrice": 2379227,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-07",
-    "minPrice": 1665408,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-11",
-    "minPrice": 1165750,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 일괄매각하며 분묘소재여부는 별도 확인 필요(분묘소재시 분묘기지권 성립 여지 있음) - 정확한 위치와 면적, 인접지와의 경계 등은 측량 등 별도 확인이 필요함 - 특별매각조건 매수신청보증금 최저매각가격의 20%"
- },
- {
-  "id": "gangwon-2025타경10402-1",
-  "court": "속초지원",
-  "courtCode": "B000263",
-  "caseNo": "2025타경10402",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "강원특별자치도 양양군 양양읍 송암리 290-19",
-  "region": "강원",
-  "district": "양양군",
-  "appraisalPrice": 331750500,
-  "minPrice": 39031000,
-  "priceRatio": 0.1177,
-  "failCount": 6,
-  "saleDate": "2026-12-16",
-  "saleTime": "10:00",
-  "courtRoom": "2층경매법정",
-  "deposit": 3903100,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 3967,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-04-15",
-    "minPrice": 331750500,
-    "result": "신건"
-   },
-   {
-    "date": "2026-05-20",
-    "minPrice": 331750500,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-06-24",
-    "minPrice": 232226228,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-29",
-    "minPrice": 162558974,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-02",
-    "minPrice": 113791712,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-07",
-    "minPrice": 79654500,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-11",
-    "minPrice": 55758361,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 선순위 가등기(2013년6월4일 제4623호 가등기권자 김조금)는 인수주의에 따름(매수인에게 인수될 수 있음) - 농지취득자격증명 필요(미제출시 매수신청보증금 몰수)"
- },
- {
-  "id": "gangwon-2025타경10426-1",
-  "court": "속초지원",
-  "courtCode": "B000263",
-  "caseNo": "2025타경10426",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "강원특별자치도 속초시 조양동 1379-11",
-  "region": "강원",
-  "district": "속초시",
-  "appraisalPrice": 287790000,
-  "minPrice": 48369000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-16",
-  "saleTime": "10:00",
-  "courtRoom": "2층경매법정",
-  "deposit": 4836900,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 181,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-20",
-    "minPrice": 287790000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-24",
-    "minPrice": 287790000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-29",
-    "minPrice": 201453112,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-02",
-    "minPrice": 141017257,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-07",
-    "minPrice": 98712135,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-11",
-    "minPrice": 69098533,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 공부상 '전'이나 실제 상태는 공사가 중단된 생활형숙박시설 안쪽의 토지로 건축 자재가 쌓여있고 정확한 경계여부는 별도의 지적 경계측량을 요함(농지취득자격증명 불필요)"
- },
- {
-  "id": "gangwon-2025타경10446-1",
-  "court": "속초지원",
-  "courtCode": "B000263",
-  "caseNo": "2025타경10446",
+  "id": "gangwon-2023타경306146-1",
+  "court": "원주지원",
+  "courtCode": "B000262",
+  "caseNo": "2023타경306146",
   "itemNo": "1",
   "category": "상가",
-  "address": "강원특별자치도 속초시 조양동 1464-4 리센오션파크속초 에이동 2층 239호",
+  "address": "강원특별자치도 원주시 흥업면 흥업리 107-1 흥업오주칼리지타운아파트 근린생활시설동 1층101호",
   "region": "강원",
-  "district": "속초시",
-  "appraisalPrice": 168000000,
-  "minPrice": 28236000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-16",
+  "district": "원주시",
+  "appraisalPrice": 744250000,
+  "minPrice": 178695000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-21",
   "saleTime": "10:00",
-  "courtRoom": "2층경매법정",
-  "deposit": 2823600,
+  "courtRoom": "경매101호법정",
+  "deposit": 17869500,
   "depositRate": 10,
   "depositSource": "estimated",
-  "areaBuilding": 23.52,
+  "areaBuilding": null,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-05-20",
-    "minPrice": 168000000,
+    "date": "2026-06-29",
+    "minPrice": 744250000,
     "result": "신건"
    },
    {
-    "date": "2026-06-24",
-    "minPrice": 168000000,
+    "date": "2026-08-03",
+    "minPrice": 744250000,
     "result": "유찰"
    },
    {
-    "date": "2026-07-29",
-    "minPrice": 117600200,
+    "date": "2026-09-07",
+    "minPrice": 520975419,
     "result": "유찰"
    },
    {
-    "date": "2026-09-02",
-    "minPrice": 82320280,
+    "date": "2026-10-12",
+    "minPrice": 364683087,
     "result": "유찰"
    },
    {
-    "date": "2026-10-07",
-    "minPrice": 57624294,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-11",
-    "minPrice": 40337074,
+    "date": "2026-11-16",
+    "minPrice": 255278366,
     "result": "유찰"
    }
   ],
   "historySource": "estimated",
-  "specialNote": "리센오션파크속초 건물내 속초오션비치 주식회사에서 소유자로** 위탁 받아 운영하는 숙박시설임"
- },
- {
-  "id": "gangwon-2025타경290-2",
-  "court": "속초지원",
-  "courtCode": "B000263",
-  "caseNo": "2025타경290",
-  "itemNo": "2",
-  "category": "토지",
-  "address": "강원특별자치도 고성군 죽왕면 야촌리 산71-4",
-  "region": "강원",
-  "district": "고성군",
-  "appraisalPrice": 696431800,
-  "minPrice": 167213000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-16",
-  "saleTime": "10:00",
-  "courtRoom": "2층경매법정",
-  "deposit": 16721300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 4107,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-24",
-    "minPrice": 696431800,
-    "result": "신건"
-   },
-   {
-    "date": "2026-07-29",
-    "minPrice": 696431800,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-02",
-    "minPrice": 487502059,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-07",
-    "minPrice": 341251301,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-11",
-    "minPrice": 238875813,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 일괄매각(지상의 미술품들은 매각에서 제외)하며 분묘소재여부는 별도 확인 필요(분묘소재시 분묘기지권 성립 여지 있음) - 목록4,6,8에 말소되지 않은 지상권설정등기(한국전력공사)가 존재하며, 목록4,6 토지상으로 고압선이 지나가고 목록8 지상에 목측상 철탑이 소재하고 있어 이를 감안하여 감정평가함. - 목록3 지상에 소유자 미상의 미술품 1점이 있으며, 일부 축대가 쌓여 있고 토지 조성이 되어 있음. - 목록4의 일부는 하천 및 콘크리트 바닥공사가 되어 있으며, 소유자 미상의 미술품 11점이 있음. - 목록7 지상에 이동이 가능한 철골조 구조물이 있음. - 목록16은 일부 포장 도로 및 토지 조성이 되어 있으며 소유자 미상의 미술품 1점 있음. - 목록17의 일부는 포장 도로 및 토지 조성, 하천, 일부축대가 쌓여 있음, 소유자 미상의 미술품 2점 있음."
- },
- {
-  "id": "gangwon-2025타경290-3",
-  "court": "속초지원",
-  "courtCode": "B000263",
-  "caseNo": "2025타경290",
-  "itemNo": "3",
-  "category": "토지",
-  "address": "강원특별자치도 고성군 죽왕면 야촌리 산101",
-  "region": "강원",
-  "district": "고성군",
-  "appraisalPrice": 360997000,
-  "minPrice": 86675000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-16",
-  "saleTime": "10:00",
-  "courtRoom": "2층경매법정",
-  "deposit": 8667500,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 27769,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-24",
-    "minPrice": 360997000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-07-29",
-    "minPrice": 360997000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-02",
-    "minPrice": 252697623,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-07",
-    "minPrice": 176888143,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-11",
-    "minPrice": 123821564,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "분묘소재 여부는 별도 확인 필요(분묘소재시 분묘기지권 성립 여지 있음)"
- },
- {
-  "id": "gangwon-2025타경316-1",
-  "court": "속초지원",
-  "courtCode": "B000263",
-  "caseNo": "2025타경316",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "강원특별자치도 속초시 노학동 464",
-  "region": "강원",
-  "district": "속초시",
-  "appraisalPrice": 378672000,
-  "minPrice": 63643000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-16",
-  "saleTime": "10:00",
-  "courtRoom": "2층경매법정",
-  "deposit": 6364300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 508,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-20",
-    "minPrice": 378672000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-24",
-    "minPrice": 378672000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-29",
-    "minPrice": 265070064,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-02",
-    "minPrice": 185548810,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-07",
-    "minPrice": 129884002,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-11",
-    "minPrice": 90918687,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 일괄매각하며 목록1,2 토지 중 일부가 소하천예정지에 저촉됨, 목록1 남측 일부가 목측상 구거로 보여지나 정확한 위치확인은 별도의 경계측량을 요함 - 농지취득자격증명 필요(미제출시 매수신청보증금 몰수)"
- },
- {
-  "id": "gangwon-2026타경10006-1",
-  "court": "속초지원",
-  "courtCode": "B000263",
-  "caseNo": "2026타경10006",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "강원특별자치도 양양군 현남면 남애리 209-2",
-  "region": "강원",
-  "district": "양양군",
-  "appraisalPrice": 186036000,
-  "minPrice": 44668000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-16",
-  "saleTime": "10:00",
-  "courtRoom": "2층경매법정",
-  "deposit": 4466800,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 838,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-24",
-    "minPrice": 186036000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-07-29",
-    "minPrice": 186036000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-02",
-    "minPrice": 130225751,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-07",
-    "minPrice": 91158412,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-11",
-    "minPrice": 63811158,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-농지취득자격증명 필요(미제출시 매수신청보증금 몰수). - 토지 일부 임야화된 휴경지이며, 일부 토지 조성 되어 있음."
- },
- {
-  "id": "gangwon-2026타경10020-1",
-  "court": "속초지원",
-  "courtCode": "B000263",
-  "caseNo": "2026타경10020",
-  "itemNo": "1",
-  "category": "상가",
-  "address": "강원특별자치도 속초시 조양동 1464-5 리센오션파크속초 비동 3층 339호",
-  "region": "강원",
-  "district": "속초시",
-  "appraisalPrice": 145000000,
-  "minPrice": 34815000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-16",
-  "saleTime": "10:00",
-  "courtRoom": "2층경매법정",
-  "deposit": 3481500,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 23.11,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-24",
-    "minPrice": 145000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-07-29",
-    "minPrice": 145000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-02",
-    "minPrice": 101500364,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-07",
-    "minPrice": 71050510,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-11",
-    "minPrice": 49735536,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "수익형 생활숙박시설로 에이제이자산관리주식회사에서 리센오션파크호텔 상호로 객실 위탁운영관리 한다고 함."
+  "specialNote": "- 일괄매각 - 대지사용권이 없으므로 건물만의 매각이며, 최저매각가격 또한 건물만의 평가액임 - 이 사건 건물을 위하여 그 대지에 법정지상권 성립여부 불분명 - 건축법상 사용승인 받지 않은 건물(건축물대장 없음)로 장기간 방치된 상태이므로 사용관련 각종 인허가 절차 및 정상 사용여부는 별도 확인을 요함 - 공부상 소재 지번은 흥업리 107-1번지 외 7필지이나, 현황은 동소 115-8번지 지상에 소재함"
  },
  {
   "id": "gangwon-2024타경2391-1",
@@ -1710,5 +1135,167 @@
   ],
   "historySource": "estimated",
   "specialNote": "농지취득자격증명 필요(미제출시 보증금 몰수). 현황 임야화된 휴경지이며 일부 구거임. 지상에 소재하는 활잡목 등 수목은 토지에 포함된 가격임. 특별매각조건 매수신청보증금 최저매각가격의 20%"
+ },
+ {
+  "id": "gangwon-2025타경3701-2",
+  "court": "의정부지방법원",
+  "courtCode": "B000214",
+  "caseNo": "2025타경3701",
+  "itemNo": "2",
+  "category": "토지",
+  "address": "강원특별자치도 철원군 김화읍 생창리 131",
+  "region": "강원",
+  "district": "철원군",
+  "appraisalPrice": 50524000,
+  "minPrice": 5944000,
+  "priceRatio": 0.1176,
+  "failCount": 6,
+  "saleDate": "2026-12-23",
+  "saleTime": "10:30",
+  "courtRoom": "제6호법정(제2별관101호)",
+  "deposit": 594400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 5944,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-04-22",
+    "minPrice": 50524000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-27",
+    "minPrice": 50524000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-01",
+    "minPrice": 35366703,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-05",
+    "minPrice": 24756624,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-09",
+    "minPrice": 17329589,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-14",
+    "minPrice": 12130679,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-18",
+    "minPrice": 8491452,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "지분매각/공유자우선매수신고는 1회에 한하여 행사할 수 있음 농지취득자격증명원 제출요(미제출시 보증금 미반환, 해당 농지는 임야화된 상태로 농지취득자격증명원을 발급받기 위해서 농지 복구 가능성 등을 판단하기 위한 서류 및 해당 농지를 영농에 이용하기 적합한 상태로 복구하기 위한 별도의 원상복구계획서 제출이 필요하다는 김화읍의 사실조회회신 있음.) 본건은 맹지임"
+ },
+ {
+  "id": "gangwon-2025타경73516-1",
+  "court": "의정부지방법원",
+  "courtCode": "B000214",
+  "caseNo": "2025타경73516",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "강원특별자치도 철원군 갈말읍 문혜리 677-6",
+  "region": "강원",
+  "district": "철원군",
+  "appraisalPrice": 324285000,
+  "minPrice": 111230000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2026-12-23",
+  "saleTime": "10:30",
+  "courtRoom": "제6호법정(제2별관101호)",
+  "deposit": 11123000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1663,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-05",
+    "minPrice": 324285000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-09",
+    "minPrice": 324285000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-14",
+    "minPrice": 226999667,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-18",
+    "minPrice": 158899883,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "본건 토지 지상 소재 제시외 건물(주택 4동)은 평가제외함. 단, 제시외건물로 인하여 영향받는 토지단가는 136,000원임. 제시외 건물에 대한 법정지상권 성립여부 불분명"
+ },
+ {
+  "id": "gangwon-2025타경73516-2",
+  "court": "의정부지방법원",
+  "courtCode": "B000214",
+  "caseNo": "2025타경73516",
+  "itemNo": "2",
+  "category": "토지",
+  "address": "강원특별자치도 철원군 갈말읍 문혜리 산244",
+  "region": "강원",
+  "district": "철원군",
+  "appraisalPrice": 551357440,
+  "minPrice": 189116000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2026-12-23",
+  "saleTime": "10:30",
+  "courtRoom": "제6호법정(제2별관101호)",
+  "deposit": 18911600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 50834,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-05",
+    "minPrice": 551357440,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-09",
+    "minPrice": 551357440,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-14",
+    "minPrice": 385950479,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-18",
+    "minPrice": 270165525,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각 목록3.은 농지취득자격증명원 제출요(미제출시 보증금 미반환) 목록2.3.은 지적도상 맹지임."
  }
 ]
