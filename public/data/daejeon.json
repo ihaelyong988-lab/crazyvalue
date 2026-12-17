@@ -642,5 +642,781 @@
   ],
   "historySource": "estimated",
   "specialNote": "지적도상 맹지임 본건 토지 서측으로 전기공작물(철탑 및 송전선등)이 소재함"
+ },
+ {
+  "id": "daejeon-2024타경10204-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2024타경10204",
+  "itemNo": "1",
+  "category": "상가",
+  "address": "대전광역시 중구 태평로 71 지하1층비101호 (태평동,뉴삼부프라자)",
+  "region": "대전",
+  "district": "중구",
+  "appraisalPrice": 181000000,
+  "minPrice": 14905000,
+  "priceRatio": 0.0823,
+  "failCount": 7,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 1490500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-03-19",
+    "minPrice": 181000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-04-23",
+    "minPrice": 181000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-28",
+    "minPrice": 126698630,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-02",
+    "minPrice": 88688082,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-06",
+    "minPrice": 62080986,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 43456220,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 30419025,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 21293087,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "재매각으로, 매수신청보증금 최저매각가격의 20%"
+ },
+ {
+  "id": "daejeon-2025타경3432-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경3432",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "대전광역시 동구 판암동 229-24",
+  "region": "대전",
+  "district": "동구",
+  "appraisalPrice": 7111600000,
+  "minPrice": 2439278000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 243927800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 3865,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-06",
+    "minPrice": 7111600000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 7111600000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 4978119456,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 3484683238,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-을구 순위 8번 지상권등기(2022. 3. 31. 경료) 있으나, 지상권자인 주식회사 새마을금고자산관리회사에서 2026. 5. 22.자 말소동의서 제출함. -지상 수목 포함 평가. -지상 적체된 건축 폐기물 소재하여 처리 비용 등 감안 평가. -일부 '도시철도' 저촉 및 일부 현황 '도로' 감안 평가. -토지이용계획확인서상 '건축법 제2조 제1항 제11호 나목에 따른 도로(도로 일부 포함)' 기재 있음."
+ },
+ {
+  "id": "daejeon-2025타경3544-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경3544",
+  "itemNo": "1",
+  "category": "아파트",
+  "address": "대전광역시 대덕구 송촌동 219-3 보령아파트 가동 5층502호",
+  "region": "대전",
+  "district": "대덕구",
+  "appraisalPrice": 128000000,
+  "minPrice": 7378000,
+  "priceRatio": 0.0576,
+  "failCount": 8,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 737800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 61.63,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-02-12",
+    "minPrice": 128000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-03-19",
+    "minPrice": 128000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-04-23",
+    "minPrice": 89598565,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-28",
+    "minPrice": 62717991,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-02",
+    "minPrice": 43901891,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-06",
+    "minPrice": 30730831,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 21511238,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 15057625,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 10540169,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "대항력 있는 임차인 있음. 배당에서 보증금이 전액 변제되지 아니하면 잔액을 매수인이 인수함. 통칭\"1동\"임."
+ },
+ {
+  "id": "daejeon-2025타경3989-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경3989",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "대전광역시 대덕구 덕암동 17-25",
+  "region": "대전",
+  "district": "대덕구",
+  "appraisalPrice": 1056270000,
+  "minPrice": 362300000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 36230000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 101.1,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-06",
+    "minPrice": 1056270000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 1056270000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 739388585,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 517571719,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각"
+ },
+ {
+  "id": "daejeon-2025타경4035-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경4035",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "대전광역시 중구 석교동 248-43",
+  "region": "대전",
+  "district": "중구",
+  "appraisalPrice": 393503000,
+  "minPrice": 94479000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 9447900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 4741,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-02",
+    "minPrice": 393503000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-06",
+    "minPrice": 393503000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 275451320,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 192815378,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 134970382,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-재매각으로, 매수신청보증금 최저매각가격의 20% -제시외 구조물(감정평가서상 ㄱ,ㄴ) 매각 제외."
+ },
+ {
+  "id": "daejeon-2025타경503168-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경503168",
+  "itemNo": "1",
+  "category": "상가",
+  "address": "대전광역시 동구 원동 60-4 1층109호",
+  "region": "대전",
+  "district": "동구",
+  "appraisalPrice": 151000000,
+  "minPrice": 36255000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 3625500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 22.01,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-02",
+    "minPrice": 151000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-06",
+    "minPrice": 151000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 105699927,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 73989898,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 51792893,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "목록2(112호), 목록3(113호) 및 인접상가 5개호가 일체로 이용중임."
+ },
+ {
+  "id": "daejeon-2025타경503168-2",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경503168",
+  "itemNo": "2",
+  "category": "상가",
+  "address": "대전광역시 동구 원동 60-4 1층112호",
+  "region": "대전",
+  "district": "동구",
+  "appraisalPrice": 151000000,
+  "minPrice": 36255000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 3625500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 22.01,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-02",
+    "minPrice": 151000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-06",
+    "minPrice": 151000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 105699927,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 73989898,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 51792893,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "목록1(109호), 목록3(113호) 및 인접상가 5개호가 일체로 이용중임."
+ },
+ {
+  "id": "daejeon-2025타경503168-3",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경503168",
+  "itemNo": "3",
+  "category": "상가",
+  "address": "대전광역시 동구 원동 60-4 1층113호",
+  "region": "대전",
+  "district": "동구",
+  "appraisalPrice": 151000000,
+  "minPrice": 36255000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 3625500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 22.01,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-02",
+    "minPrice": 151000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-06",
+    "minPrice": 151000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 105699927,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 73989898,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 51792893,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "목록1(109호), 목록2(112호) 및 인접상가 5개호가 일체로 이용중임."
+ },
+ {
+  "id": "daejeon-2025타경504144-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경504144",
+  "itemNo": "1",
+  "category": "오피스텔",
+  "address": "대전광역시 서구 둔산동 1369 넥서스밸리 비동 13층1320호",
+  "region": "대전",
+  "district": "서구",
+  "appraisalPrice": 49000000,
+  "minPrice": 11764000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 1176400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 24.11,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-02",
+    "minPrice": 49000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-06",
+    "minPrice": 49000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 34299344,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 24009082,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 16806036,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "재매각으로, 매수신청보증금 최저매각가격의 20%"
+ },
+ {
+  "id": "daejeon-2025타경969-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경969",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "대전광역시 동구 가오동 140-20",
+  "region": "대전",
+  "district": "동구",
+  "appraisalPrice": 293985000,
+  "minPrice": 24210000,
+  "priceRatio": 0.0824,
+  "failCount": 7,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 2421000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 695,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-03-19",
+    "minPrice": 293985000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-04-23",
+    "minPrice": 293985000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-28",
+    "minPrice": 205788372,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-02",
+    "minPrice": 144051071,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-06",
+    "minPrice": 100835197,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 70584251,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 49408705,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 34585904,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "daejeon-2026타경600320-3",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2026타경600320",
+  "itemNo": "3",
+  "category": "상가",
+  "address": "대전광역시 유성구 지족동 1023-2 사나래빌딩 4층401호",
+  "region": "대전",
+  "district": "유성구",
+  "appraisalPrice": 950000000,
+  "minPrice": 325850000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 32585000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 339.63,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-06",
+    "minPrice": 950000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 950000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 665000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 465500000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "재매각으로, 매수신청보증금 최저매각가격의 20%"
+ },
+ {
+  "id": "daejeon-2026타경600748-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2026타경600748",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "대전광역시 대덕구 비래동 123-30 비동 4층402호",
+  "region": "대전",
+  "district": "대덕구",
+  "appraisalPrice": 79000000,
+  "minPrice": 27097000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 2709700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 51,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-06",
+    "minPrice": 79000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 79000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 55300000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 38710000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "임차인 및 주택임차권의 승계인 서울보증보험주식회사의 배당받지 못하는 잔액에 대한 임차보증금반환청구권 포기 조건 매각임."
+ },
+ {
+  "id": "daejeon-2026타경600808-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2026타경600808",
+  "itemNo": "1",
+  "category": "오피스텔",
+  "address": "대전광역시 유성구 봉명동 448-5 리베라아이누리 12층1218호",
+  "region": "대전",
+  "district": "유성구",
+  "appraisalPrice": 69000000,
+  "minPrice": 23667000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 2366700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 28.6579,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-06",
+    "minPrice": 69000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 69000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 48300000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 33810000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "daejeon-2026타경600931-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2026타경600931",
+  "itemNo": "1",
+  "category": "아파트",
+  "address": "대전광역시 유성구 봉명동 640-6 라온팰리스 1동 11층1106호",
+  "region": "대전",
+  "district": "유성구",
+  "appraisalPrice": 118000000,
+  "minPrice": 40474000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 4047400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 29.64,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-06",
+    "minPrice": 118000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 118000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 82600000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 57820000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
  }
 ]

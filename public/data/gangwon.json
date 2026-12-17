@@ -118,6 +118,60 @@
   "specialNote": "일괄매각. 농지취득자격증명 필요(미제출시 보증금 몰수, 전용허가없이 현황이 변경된 경우 원상회복명령이 발하여 질 수 있다는 서면장의 회신서 제출됨), 전 및 답으로 사용되는 부분에 대하여 임차인 최** 도지관계에 있다는 진술이 있음(년 쌀3가마, 임대차관계에 대하여는 별도 확인 요함) 목록1-일부'전' 및 일부'휴경지및도로', 일부분은 도로 경사 법면의 일부분으로 사용 중인 것으로 목측됨 목록2-일부'전' 및'휴경지',일부분은 도로 경사 법면의 일부분으로 사용중인 것으로 목측됨,일부지상에 분묘1기 소재함(분묘기지권 성립여지 있음)"
  },
  {
+  "id": "gangwon-2024타경346-1",
+  "court": "원주지원",
+  "courtCode": "B000262",
+  "caseNo": "2024타경346",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "강원특별자치도 원주시 부론면 노림리 11-4",
+  "region": "강원",
+  "district": "원주시",
+  "appraisalPrice": 1152778000,
+  "minPrice": 276782000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-21",
+  "saleTime": "10:00",
+  "courtRoom": "경매101호법정",
+  "deposit": 27678200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 128,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-29",
+    "minPrice": 1152778000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-03",
+    "minPrice": 1152778000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-07",
+    "minPrice": 806944602,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-12",
+    "minPrice": 564861222,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-16",
+    "minPrice": 395402856,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 일괄매각 - 목록1~4, 6~19. 각 농지취득자격증명 필요(미제출시 보증금 몰수, 입찰기일 전 농지취득자격증명 신청이 가능하므로 해당 관서에 미리 발급 문의 바람) - 목록1,2,3,5,6,12,13,14,15,19. 현황은 도로 - 목록4. 등기부상 면적은 62㎡이나 토지대장상 69㎡로 상이함 - 목록10. 분묘 소재(분묘기지권 성립여지 있음)하며, 감정평가액(최저매각가격)은 감안한 가격임 - 목록10,11 현황 임야화(원상회복명령가능성 있음) - 목록16,17,18. 현황은 묵전(원상회복명령가능성 있음) - 목록19 현황 휴경지(원상회복명령가능성 있음) - 목록1,3,6,8,9,12,13,14,15 농지전용받은 필지로 전용자만 농지를 취득할 수 있음. 신규취득할 경우 전용 취소 또는 전용자 변경이 필요함(부론면 사실조회회신)"
+ },
+ {
   "id": "gangwon-2024타경53221-2",
   "court": "춘천지방법원",
   "courtCode": "B000260",
@@ -965,6 +1019,60 @@
   "specialNote": "- 농지취득자격증명 필요(미제출시 보증금 몰수, 입찰기일 전 농지취득자격증명 신청이 가능하므로 해당 관서에 미리 발급 문의) -원상회복명령 발하여질 가능성 있음 - 공부상 전이나 현황은 휴경지이고 지상에 분묘3기 소재(분묘기지권 성립여지 있음)하며, 감정평가액(최저매각가격)은 분묘로 인하여 제한받는 정도를 감안한 가격임"
  },
  {
+  "id": "gangwon-2025타경2619-1",
+  "court": "춘천지방법원",
+  "courtCode": "B000260",
+  "caseNo": "2025타경2619",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "강원특별자치도 춘천시 후평동 904-5",
+  "region": "강원",
+  "district": "춘천시",
+  "appraisalPrice": 111595000,
+  "minPrice": 26794000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-21",
+  "saleTime": "10:00",
+  "courtRoom": "경매법정(102호법정)",
+  "deposit": 2679400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 11.8,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-29",
+    "minPrice": 111595000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-03",
+    "minPrice": 111595000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-07",
+    "minPrice": 78116530,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-12",
+    "minPrice": 54681591,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-16",
+    "minPrice": 38277128,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각 공부 상 '대'이나 현황은 '잡종지'임"
+ },
+ {
   "id": "gangwon-2025타경2619-2",
   "court": "춘천지방법원",
   "courtCode": "B000260",
@@ -1012,6 +1120,60 @@
    {
     "date": "2026-11-16",
     "minPrice": 2798820,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "분묘소재여부는 별도확인 필요(분묘소재 시 분묘기지권 성립여지 있음)."
+ },
+ {
+  "id": "gangwon-2025타경2619-3",
+  "court": "춘천지방법원",
+  "courtCode": "B000260",
+  "caseNo": "2025타경2619",
+  "itemNo": "3",
+  "category": "토지",
+  "address": "강원특별자치도 홍천군 북방면 원소리 산179",
+  "region": "강원",
+  "district": "홍천군",
+  "appraisalPrice": 23742600,
+  "minPrice": 5701000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-21",
+  "saleTime": "10:00",
+  "courtRoom": "경매법정(102호법정)",
+  "deposit": 570100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 11306,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-29",
+    "minPrice": 23742600,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-03",
+    "minPrice": 23742600,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-07",
+    "minPrice": 16620113,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-12",
+    "minPrice": 11634284,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-16",
+    "minPrice": 8144142,
     "result": "유찰"
    }
   ],
@@ -1135,6 +1297,60 @@
   ],
   "historySource": "estimated",
   "specialNote": "농지취득자격증명 필요(미제출시 보증금 몰수). 현황 임야화된 휴경지이며 일부 구거임. 지상에 소재하는 활잡목 등 수목은 토지에 포함된 가격임. 특별매각조건 매수신청보증금 최저매각가격의 20%"
+ },
+ {
+  "id": "gangwon-2025타경50961-1",
+  "court": "춘천지방법원",
+  "courtCode": "B000260",
+  "caseNo": "2025타경50961",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "강원특별자치도 홍천군 두촌면 괘석리 313-1",
+  "region": "강원",
+  "district": "홍천군",
+  "appraisalPrice": 217944000,
+  "minPrice": 52329000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-21",
+  "saleTime": "10:00",
+  "courtRoom": "경매법정(102호법정)",
+  "deposit": 5232900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 3544,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-29",
+    "minPrice": 217944000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-03",
+    "minPrice": 217944000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-07",
+    "minPrice": 152561271,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-12",
+    "minPrice": 106793219,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-16",
+    "minPrice": 74755484,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각 농지취득자격증명 제출 필요(미제출시 보증금 몰수) 임야화된 휴경지임"
  },
  {
   "id": "gangwon-2025타경3701-2",

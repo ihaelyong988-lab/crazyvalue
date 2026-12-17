@@ -2341,6 +2341,114 @@
   "specialNote": "매수인에게 대항할 수 있는 임차인(임대차보증금 40,000,000원, 전입일자 2022.8.8. 확정일자 2022.8.8.)이 있으므로 배당에서 전액 변제되지 아니하면 잔액을 매수인이 인수함"
  },
  {
+  "id": "chungnam-2025타경76-1",
+  "court": "공주지원",
+  "courtCode": "B000284",
+  "caseNo": "2025타경76",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "충청남도 공주시 정안면 태성리 122",
+  "region": "충남",
+  "district": "공주시",
+  "appraisalPrice": 111117000,
+  "minPrice": 26679000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-22",
+  "saleTime": "10:00",
+  "courtRoom": "205호경매법정",
+  "deposit": 2667900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1217,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-30",
+    "minPrice": 111117000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-04",
+    "minPrice": 111117000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-08",
+    "minPrice": 77781760,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-13",
+    "minPrice": 54447134,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-17",
+    "minPrice": 38112926,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각. 농지취득자격증명 필요(미제출시 보증금 몰수)"
+ },
+ {
+  "id": "chungnam-2025타경76-3",
+  "court": "공주지원",
+  "courtCode": "B000284",
+  "caseNo": "2025타경76",
+  "itemNo": "3",
+  "category": "토지",
+  "address": "충청남도 공주시 정안면 태성리 218",
+  "region": "충남",
+  "district": "공주시",
+  "appraisalPrice": 9730000,
+  "minPrice": 2336000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-22",
+  "saleTime": "10:00",
+  "courtRoom": "205호경매법정",
+  "deposit": 233600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 278,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-30",
+    "minPrice": 9730000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-04",
+    "minPrice": 9730000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-08",
+    "minPrice": 6810874,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-13",
+    "minPrice": 4767523,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-17",
+    "minPrice": 3337205,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "농지취득자격증명 필요(미제출시 보증금 몰수)"
+ },
+ {
   "id": "chungnam-2024타경109646-1",
   "court": "천안지원",
   "courtCode": "B000283",
@@ -3200,5 +3308,162 @@
   ],
   "historySource": "estimated",
   "specialNote": "일괄매각. 제시외 건물 등 포함 목록 2. 건물 중 목조 시멘트 기와지붕 단층 주택 17.19㎡는 소재 불명으로 평가에서 제외. 계사 등 이동가능한 구조물 평가 및 매각에서 제외 공부상 '시멘트 기와지붕'이나 현황 '기와무늬 컬라강판지붕임'"
+ },
+ {
+  "id": "chungnam-2024타경123223-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2024타경123223",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "충청남도 금산군 부리면 창평리 854",
+  "region": "충남",
+  "district": "금산군",
+  "appraisalPrice": 2325003080,
+  "minPrice": 558232000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 55823200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 2054.6,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-02",
+    "minPrice": 2325003080,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-06",
+    "minPrice": 2325003080,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 1627501253,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 1139250244,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 797474728,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 일괄 매각 - 공장 및 광업재단 저당법 상 기계기구 매각 포함 - 감정평가서 기재 제시외 물건은 평가 및 매각에 포함"
+ },
+ {
+  "id": "chungnam-2026타경600186-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2026타경600186",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "충청남도 금산군 금산읍 중도리 553-5",
+  "region": "충남",
+  "district": "금산군",
+  "appraisalPrice": 92678000,
+  "minPrice": 22250000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 2225000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 162,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-02",
+    "minPrice": 92678000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-06",
+    "minPrice": 92678000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 64873151,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 45410192,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 31786424,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-일괄매각. -목록1 지분 매각(공유자 우선매수권 없음). -목록1 지상 제시외 컨테이너 구조물(감정평가서상 ㄹ) 매각 제외. -목록2 지상 제시외 건물(감정평가서상 ㄱ,ㄴ,ㄷ) 매각 제외, 최저매각가격은 제시외 건물로 인하여 제한받는 가격임."
+ },
+ {
+  "id": "chungnam-2026타경600507-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2026타경600507",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "충청남도 금산군 남일면 신동리 620",
+  "region": "충남",
+  "district": "금산군",
+  "appraisalPrice": 36435000,
+  "minPrice": 12496000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 1249600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1041,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-06",
+    "minPrice": 36435000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 36435000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 25503680,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 17852002,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "농지취득자격증명 제출 요함(미제출시 매수보증금 미반환)."
  }
 ]
