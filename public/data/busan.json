@@ -1,54 +1,5 @@
 [
  {
-  "id": "busan-2026타경52058-1",
-  "court": "수원지방법원",
-  "courtCode": "B000250",
-  "caseNo": "2026타경52058",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "사용본거지 : 부산광역시 사상구 가야대로 364-19 305호 (주례동, 유빌라테오피스텔)",
-  "region": "부산",
-  "district": "사상구",
-  "appraisalPrice": 12000000,
-  "minPrice": 4116000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-18",
-  "saleTime": "10:00",
-  "courtRoom": "제101호법정",
-  "deposit": 411600,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-07-31",
-    "minPrice": 12000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-04",
-    "minPrice": 12000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-09",
-    "minPrice": 8400000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-13",
-    "minPrice": 5880000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
   "id": "busan-2024타경112648-1",
   "court": "동부지원",
   "courtCode": "B000412",
