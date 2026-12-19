@@ -432,6 +432,60 @@
   "specialNote": "토지에 관하여 별도등기 있으나, 근저당권자인 국민은행이 말소신청 하겠다고 함.(2026.6.10.자 확인서 제출)"
  },
  {
+  "id": "gyeongnam-2021타경2894-43",
+  "court": "밀양지원",
+  "courtCode": "B000423",
+  "caseNo": "2021타경2894",
+  "itemNo": "43",
+  "category": "아파트",
+  "address": "경상남도 밀양시 하남읍 수산동촌3길 24 1동 10층1004호 (동촌아파트)",
+  "region": "경남",
+  "district": "밀양시",
+  "appraisalPrice": 47000000,
+  "minPrice": 11285000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-21",
+  "saleTime": "10:00",
+  "courtRoom": "제108호민사법정",
+  "deposit": 1128500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-29",
+    "minPrice": 47000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-03",
+    "minPrice": 47000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-07",
+    "minPrice": 32900219,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-12",
+    "minPrice": 23030306,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-16",
+    "minPrice": 16121321,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "토지에 관하여 별도등기 있으나, 근저당권자인 국민은행이 말소신청 하겠다고 함.(2026.6.10.자 확인서 제출)"
+ },
+ {
   "id": "gyeongnam-2023타경1840-1",
   "court": "밀양지원",
   "courtCode": "B000423",

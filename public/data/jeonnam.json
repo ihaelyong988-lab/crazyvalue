@@ -5197,6 +5197,55 @@
   "specialNote": null
  },
  {
+  "id": "jeonnam-2025타경34356-2",
+  "court": "광주지방법원",
+  "courtCode": "B000510",
+  "caseNo": "2025타경34356",
+  "itemNo": "2",
+  "category": "토지",
+  "address": "전라남도 화순군 동면 오동리 913-2",
+  "region": "전남",
+  "district": "화순군",
+  "appraisalPrice": 12726820,
+  "minPrice": 5703000,
+  "priceRatio": 0.4481,
+  "failCount": 3,
+  "saleDate": "2026-12-24",
+  "saleTime": "09:55",
+  "courtRoom": "입찰법정",
+  "deposit": 570300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 617,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-06",
+    "minPrice": 12726820,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-10",
+    "minPrice": 12726820,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 9739001,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 7452618,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-일괄매각 -지분매각, 특별매각조건 있음(공유자우선매수권 1회로 제한) -농지취득자격증명 필요(미제출시 보증금 미반환)"
+ },
+ {
   "id": "jeonnam-2025타경34377-1",
   "court": "광주지방법원",
   "courtCode": "B000510",
