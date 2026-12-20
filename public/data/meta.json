@@ -1,15 +1,15 @@
 {
- "crawledAt": "2026-12-20T06:59:52+09:00",
+ "crawledAt": "2026-12-21T06:07:40+09:00",
  "totalCount": 1000,
  "countsByRegion": {
-  "seoul": 44,
+  "seoul": 45,
   "busan": 33,
   "daegu": 31,
   "incheon": 0,
   "gwangju": 49,
   "daejeon": 25,
   "ulsan": 18,
-  "sejong": 46,
+  "sejong": 45,
   "gyeonggi": 290,
   "gangwon": 25,
   "chungbuk": 71,
@@ -20,51 +20,51 @@
   "gyeongnam": 127,
   "jeju": 13
  },
- "nextUpdateAt": "2026-12-21T03:00:00+09:00",
+ "nextUpdateAt": "2026-12-22T03:00:00+09:00",
  "newCount": 3,
  "scope": null,
- "aborted": true,
- "abortReason": "로봇탐지(ipcheck=false) — 즉시 중단",
- "abortedAtRequest": 1006,
- "totalRequests": 1006,
- "truncated": 5121,
+ "aborted": false,
+ "abortReason": null,
+ "abortedAtRequest": null,
+ "totalRequests": 163,
+ "truncated": 3063,
  "detailCoverage": {
-  "candidates": 6286,
-  "requested": 671,
-  "succeeded": 670
+  "candidates": 3063,
+  "requested": 0,
+  "succeeded": 0
  },
  "historySource": {
-  "real": 665,
-  "backcalc": 6383
+  "real": 0,
+  "backcalc": 3439
  },
- "dedupDropped": 6303,
+ "dedupDropped": 3005,
  "invalidDropped": 0,
- "cappedFrom": 6988,
+ "cappedFrom": 3430,
  "outputCap": 1000,
  "outputDateSpread": 4,
  "sourceLastSaleDate": "2026-12-24",
  "candidatesByRegion": {
-  "seoul": 167,
+  "seoul": 168,
   "busan": 110,
   "daegu": 75,
   "incheon": 3,
   "gwangju": 153,
   "daejeon": 53,
   "ulsan": 34,
-  "sejong": 66,
-  "gyeonggi": 839,
+  "sejong": 65,
+  "gyeonggi": 842,
   "gangwon": 98,
-  "chungbuk": 242,
+  "chungbuk": 244,
   "chungnam": 156,
-  "jeonbuk": 124,
-  "jeonnam": 348,
+  "jeonbuk": 125,
+  "jeonnam": 351,
   "gyeongbuk": 178,
   "gyeongnam": 236,
   "jeju": 114
  },
  "outputWindow": {
-  "start": "2026-12-20",
-  "end": "2026-12-27",
+  "start": "2026-12-21",
+  "end": "2026-12-28",
   "endInclusive": false
  },
  "outputSaleDateRange": {
@@ -74,149 +74,70 @@
  "collectionDiagnostics": {
   "version": 1,
   "searchWindow": {
-   "start": "2026-12-20",
-   "end": "2027-01-31",
+   "start": "2026-12-21",
+   "end": "2026-12-28",
    "endInclusive": true
   },
   "outputWindow": {
-   "start": "2026-12-20",
-   "end": "2026-12-27",
+   "start": "2026-12-21",
+   "end": "2026-12-28",
    "endInclusive": false
   },
   "scope": null,
   "totals": {
    "stages": {
-    "receiveRaw": 13348,
-    "dedup": 7105,
-    "mapped": 7048,
-    "invalid": 57,
-    "idDuplicates": 60,
-    "windowExcluded": 3992,
-    "candidates": 2996,
+    "receiveRaw": 6456,
+    "dedup": 3460,
+    "mapped": 3439,
+    "invalid": 21,
+    "idDuplicates": 9,
+    "windowExcluded": 425,
+    "candidates": 3005,
     "output": 1000
    },
    "saleDatesByStage": {
     "receiveRaw": {
      "2026-12-24": 767,
      "2026-12-22": 1953,
-     "2027-01-05": 1169,
-     "2027-01-04": 1631,
-     "2027-01-06": 556,
-     "2026-12-30": 295,
-     "2026-12-29": 890,
-     "2027-01-12": 489,
-     "2026-12-23": 912,
-     "2027-01-21": 2,
-     "2027-01-07": 475,
-     "2027-01-20": 122,
-     "2027-01-08": 410,
-     "2027-01-11": 530,
+     "2026-12-23": 911,
      "2026-12-21": 1927,
-     "2027-01-18": 135,
-     "2026-12-31": 139,
-     "2027-01-13": 48,
      "2026-12-28": 898
     },
     "dedup": {
      "2026-12-24": 433,
      "2026-12-22": 1138,
-     "2027-01-05": 682,
-     "2027-01-04": 803,
-     "2027-01-06": 245,
-     "2026-12-30": 208,
-     "2026-12-29": 487,
-     "2027-01-12": 212,
-     "2026-12-23": 483,
-     "2027-01-21": 1,
-     "2027-01-07": 266,
-     "2027-01-20": 56,
-     "2027-01-08": 195,
-     "2027-01-11": 262,
+     "2026-12-23": 482,
      "2026-12-21": 979,
-     "2027-01-18": 96,
-     "2026-12-31": 100,
-     "2027-01-13": 31,
      "2026-12-28": 428
     },
     "mapped": {
      "2026-12-24": 432,
      "2026-12-22": 1131,
-     "2027-01-05": 675,
-     "2027-01-04": 798,
-     "2027-01-06": 242,
-     "2026-12-30": 204,
-     "2026-12-29": 482,
-     "2027-01-12": 210,
-     "2026-12-23": 482,
-     "2027-01-21": 1,
-     "2027-01-07": 264,
-     "2027-01-20": 55,
-     "2027-01-08": 195,
-     "2027-01-11": 258,
+     "2026-12-23": 481,
      "2026-12-21": 969,
-     "2027-01-18": 95,
-     "2026-12-31": 98,
-     "2027-01-13": 31,
      "2026-12-28": 426
     },
     "invalid": {
      "2026-12-22": 7,
-     "2027-01-05": 7,
-     "2027-01-06": 3,
-     "2026-12-30": 4,
-     "2027-01-12": 2,
-     "2027-01-11": 4,
      "2026-12-23": 1,
-     "2026-12-29": 5,
      "2026-12-21": 10,
      "2026-12-28": 2,
-     "2027-01-04": 5,
-     "2027-01-07": 2,
-     "2027-01-18": 1,
-     "2027-01-20": 1,
-     "2026-12-24": 1,
-     "2026-12-31": 2
+     "2026-12-24": 1
     },
     "idDuplicates": {
-     "2026-12-22": 8,
-     "2027-01-05": 5,
-     "2027-01-07": 1,
-     "2027-01-12": 2,
-     "2026-12-21": 7,
-     "2027-01-11": 2,
-     "2027-01-06": 2,
-     "2027-01-04": 8,
+     "2026-12-21": 3,
      "2026-12-23": 1,
-     "2026-12-28": 2,
-     "2027-01-08": 7,
-     "2027-01-20": 1,
-     "2026-12-24": 2,
-     "2026-12-30": 4,
-     "2026-12-31": 5,
-     "2026-12-29": 3
+     "2026-12-28": 1,
+     "2026-12-22": 4
     },
     "windowExcluded": {
-     "2027-01-05": 670,
-     "2027-01-04": 790,
-     "2027-01-06": 240,
-     "2026-12-30": 200,
-     "2026-12-29": 479,
-     "2027-01-12": 208,
-     "2027-01-21": 1,
-     "2027-01-07": 263,
-     "2027-01-20": 54,
-     "2027-01-08": 188,
-     "2027-01-11": 256,
-     "2027-01-18": 95,
-     "2026-12-31": 93,
-     "2027-01-13": 31,
-     "2026-12-28": 424
+     "2026-12-28": 425
     },
     "candidates": {
-     "2026-12-24": 430,
-     "2026-12-22": 1123,
-     "2026-12-23": 481,
-     "2026-12-21": 962
+     "2026-12-24": 432,
+     "2026-12-22": 1127,
+     "2026-12-23": 480,
+     "2026-12-21": 966
     },
     "output": {
      "2026-12-21": 250,
@@ -226,10 +147,10 @@
     }
    },
    "mappingSources": {
-    "sidoPrefix": 7051,
+    "sidoPrefix": 3429,
     "sidoCode": 0,
-    "courtFallback": 35,
-    "unknown": 19
+    "courtFallback": 21,
+    "unknown": 10
    },
    "exclusionsByReason": {
     "missingIdentity": {
@@ -245,23 +166,13 @@
      "saleDates": {}
     },
     "priceContract": {
-     "count": 38,
+     "count": 11,
      "saleDates": {
       "2026-12-22": 6,
-      "2027-01-05": 7,
-      "2027-01-06": 3,
-      "2026-12-30": 4,
-      "2027-01-12": 2,
-      "2027-01-11": 3,
       "2026-12-23": 1,
-      "2026-12-29": 2,
       "2026-12-21": 2,
       "2026-12-28": 1,
-      "2027-01-04": 2,
-      "2027-01-07": 2,
-      "2027-01-20": 1,
-      "2026-12-24": 1,
-      "2026-12-31": 1
+      "2026-12-24": 1
      }
     },
     "missingSaleDate": {
@@ -273,16 +184,11 @@
      "saleDates": {}
     },
     "unmappedRegion": {
-     "count": 19,
+     "count": 10,
      "saleDates": {
       "2026-12-21": 8,
       "2026-12-28": 1,
-      "2027-01-04": 3,
-      "2027-01-18": 1,
-      "2027-01-11": 1,
-      "2026-12-22": 1,
-      "2026-12-31": 1,
-      "2026-12-29": 3
+      "2026-12-22": 1
      }
     },
     "missingDistrict": {
@@ -298,24 +204,12 @@
      "saleDates": {}
     },
     "duplicateId": {
-     "count": 60,
+     "count": 9,
      "saleDates": {
-      "2026-12-22": 8,
-      "2027-01-05": 5,
-      "2027-01-07": 1,
-      "2027-01-12": 2,
-      "2026-12-21": 7,
-      "2027-01-11": 2,
-      "2027-01-06": 2,
-      "2027-01-04": 8,
+      "2026-12-21": 3,
       "2026-12-23": 1,
-      "2026-12-28": 2,
-      "2027-01-08": 7,
-      "2027-01-20": 1,
-      "2026-12-24": 2,
-      "2026-12-30": 4,
-      "2026-12-31": 5,
-      "2026-12-29": 3
+      "2026-12-28": 1,
+      "2026-12-22": 4
      }
     },
     "beforeOutputWindow": {
@@ -323,23 +217,9 @@
      "saleDates": {}
     },
     "afterOutputWindow": {
-     "count": 3992,
+     "count": 425,
      "saleDates": {
-      "2027-01-05": 670,
-      "2027-01-04": 790,
-      "2027-01-06": 240,
-      "2026-12-30": 200,
-      "2026-12-29": 479,
-      "2027-01-12": 208,
-      "2027-01-21": 1,
-      "2027-01-07": 263,
-      "2027-01-20": 54,
-      "2027-01-08": 188,
-      "2027-01-11": 256,
-      "2027-01-18": 95,
-      "2026-12-31": 93,
-      "2027-01-13": 31,
-      "2026-12-28": 424
+      "2026-12-28": 425
      }
     },
     "scope": {
@@ -351,27 +231,13 @@
      "saleDates": {}
     },
     "cap": {
-     "count": 5988,
+     "count": 2430,
      "saleDates": {
-      "2026-12-22": 873,
-      "2026-12-24": 180,
-      "2027-01-05": 670,
-      "2027-01-04": 790,
-      "2027-01-06": 240,
-      "2026-12-30": 200,
-      "2026-12-29": 479,
-      "2027-01-12": 208,
-      "2026-12-23": 231,
-      "2027-01-21": 1,
-      "2027-01-07": 263,
-      "2027-01-20": 54,
-      "2027-01-08": 188,
-      "2027-01-11": 256,
-      "2026-12-21": 712,
-      "2027-01-18": 95,
-      "2026-12-31": 93,
-      "2027-01-13": 31,
-      "2026-12-28": 424
+      "2026-12-22": 877,
+      "2026-12-24": 182,
+      "2026-12-23": 230,
+      "2026-12-21": 716,
+      "2026-12-28": 425
      }
     },
     "other": {
@@ -383,82 +249,48 @@
   "byRegion": {
    "seoul": {
     "stages": {
-     "receiveRaw": 458,
-     "dedup": 408,
-     "mapped": 403,
-     "invalid": 5,
-     "idDuplicates": 2,
-     "windowExcluded": 234,
-     "candidates": 167,
-     "output": 44
+     "receiveRaw": 190,
+     "dedup": 170,
+     "mapped": 168,
+     "invalid": 2,
+     "idDuplicates": 0,
+     "windowExcluded": 0,
+     "candidates": 168,
+     "output": 45
     },
     "saleDatesByStage": {
      "receiveRaw": {
       "2026-12-24": 50,
       "2026-12-22": 139,
-      "2027-01-05": 134,
-      "2027-01-04": 63,
-      "2027-01-06": 63,
-      "2026-12-30": 3,
-      "2026-12-29": 3,
-      "2026-12-23": 1,
-      "2027-01-20": 1,
-      "2027-01-11": 1
+      "2026-12-23": 1
      },
      "dedup": {
       "2026-12-24": 44,
       "2026-12-22": 125,
-      "2027-01-05": 117,
-      "2027-01-04": 55,
-      "2027-01-06": 58,
-      "2026-12-30": 3,
-      "2026-12-29": 3,
-      "2026-12-23": 1,
-      "2027-01-20": 1,
-      "2027-01-11": 1
+      "2026-12-23": 1
      },
      "mapped": {
       "2026-12-24": 44,
       "2026-12-22": 123,
-      "2027-01-05": 116,
-      "2027-01-04": 55,
-      "2027-01-06": 56,
-      "2026-12-30": 3,
-      "2026-12-29": 3,
-      "2026-12-23": 1,
-      "2027-01-20": 1,
-      "2027-01-11": 1
+      "2026-12-23": 1
      },
      "invalid": {
-      "2026-12-22": 2,
-      "2027-01-05": 1,
-      "2027-01-06": 2
+      "2026-12-22": 2
      },
-     "idDuplicates": {
-      "2026-12-22": 1,
-      "2027-01-05": 1
-     },
-     "windowExcluded": {
-      "2027-01-05": 115,
-      "2027-01-04": 55,
-      "2027-01-06": 56,
-      "2026-12-30": 3,
-      "2026-12-29": 3,
-      "2027-01-20": 1,
-      "2027-01-11": 1
-     },
+     "idDuplicates": {},
+     "windowExcluded": {},
      "candidates": {
       "2026-12-24": 44,
-      "2026-12-22": 122,
+      "2026-12-22": 123,
       "2026-12-23": 1
      },
      "output": {
-      "2026-12-22": 18,
+      "2026-12-22": 19,
       "2026-12-24": 26
      }
     },
     "mappingSources": {
-     "sidoPrefix": 408,
+     "sidoPrefix": 170,
      "sidoCode": 0,
      "courtFallback": 0,
      "unknown": 0
@@ -477,11 +309,9 @@
       "saleDates": {}
      },
      "priceContract": {
-      "count": 5,
+      "count": 2,
       "saleDates": {
-       "2026-12-22": 2,
-       "2027-01-05": 1,
-       "2027-01-06": 2
+       "2026-12-22": 2
       }
      },
      "missingSaleDate": {
@@ -509,27 +339,16 @@
       "saleDates": {}
      },
      "duplicateId": {
-      "count": 2,
-      "saleDates": {
-       "2026-12-22": 1,
-       "2027-01-05": 1
-      }
+      "count": 0,
+      "saleDates": {}
      },
      "beforeOutputWindow": {
       "count": 0,
       "saleDates": {}
      },
      "afterOutputWindow": {
-      "count": 234,
-      "saleDates": {
-       "2027-01-05": 115,
-       "2027-01-04": 55,
-       "2027-01-06": 56,
-       "2026-12-30": 3,
-       "2026-12-29": 3,
-       "2027-01-20": 1,
-       "2027-01-11": 1
-      }
+      "count": 0,
+      "saleDates": {}
      },
      "scope": {
       "count": 0,
@@ -540,18 +359,11 @@
       "saleDates": {}
      },
      "cap": {
-      "count": 357,
+      "count": 123,
       "saleDates": {
        "2026-12-22": 104,
        "2026-12-24": 18,
-       "2027-01-05": 115,
-       "2027-01-04": 55,
-       "2027-01-06": 56,
-       "2026-12-30": 3,
-       "2026-12-29": 3,
-       "2026-12-23": 1,
-       "2027-01-20": 1,
-       "2027-01-11": 1
+       "2026-12-23": 1
       }
      },
      "other": {
@@ -562,12 +374,12 @@
    },
    "busan": {
     "stages": {
-     "receiveRaw": 323,
-     "dedup": 231,
-     "mapped": 230,
+     "receiveRaw": 251,
+     "dedup": 165,
+     "mapped": 164,
      "invalid": 1,
      "idDuplicates": 0,
-     "windowExcluded": 120,
+     "windowExcluded": 54,
      "candidates": 110,
      "output": 33
     },
@@ -576,21 +388,18 @@
       "2026-12-23": 2,
       "2026-12-21": 85,
       "2026-12-28": 112,
-      "2027-01-05": 72,
       "2026-12-22": 52
      },
      "dedup": {
       "2026-12-23": 2,
       "2026-12-21": 78,
       "2026-12-28": 54,
-      "2027-01-05": 66,
       "2026-12-22": 31
      },
      "mapped": {
       "2026-12-23": 2,
       "2026-12-21": 77,
       "2026-12-28": 54,
-      "2027-01-05": 66,
       "2026-12-22": 31
      },
      "invalid": {
@@ -598,8 +407,7 @@
      },
      "idDuplicates": {},
      "windowExcluded": {
-      "2026-12-28": 54,
-      "2027-01-05": 66
+      "2026-12-28": 54
      },
      "candidates": {
       "2026-12-23": 2,
@@ -612,7 +420,7 @@
      }
     },
     "mappingSources": {
-     "sidoPrefix": 230,
+     "sidoPrefix": 164,
      "sidoCode": 0,
      "courtFallback": 1,
      "unknown": 0
@@ -669,10 +477,9 @@
       "saleDates": {}
      },
      "afterOutputWindow": {
-      "count": 120,
+      "count": 54,
       "saleDates": {
-       "2026-12-28": 54,
-       "2027-01-05": 66
+       "2026-12-28": 54
       }
      },
      "scope": {
@@ -684,12 +491,11 @@
       "saleDates": {}
      },
      "cap": {
-      "count": 197,
+      "count": 131,
       "saleDates": {
        "2026-12-23": 2,
        "2026-12-21": 64,
        "2026-12-28": 54,
-       "2027-01-05": 66,
        "2026-12-22": 11
       }
      },
@@ -701,47 +507,34 @@
    },
    "daegu": {
     "stages": {
-     "receiveRaw": 200,
-     "dedup": 125,
-     "mapped": 125,
+     "receiveRaw": 107,
+     "dedup": 75,
+     "mapped": 75,
      "invalid": 0,
      "idDuplicates": 0,
-     "windowExcluded": 50,
+     "windowExcluded": 0,
      "candidates": 75,
      "output": 31
     },
     "saleDatesByStage": {
      "receiveRaw": {
       "2026-12-22": 74,
-      "2027-01-08": 29,
       "2026-12-21": 9,
-      "2026-12-23": 24,
-      "2027-01-13": 24,
-      "2027-01-05": 40
+      "2026-12-23": 24
      },
      "dedup": {
       "2026-12-22": 51,
-      "2027-01-08": 22,
       "2026-12-21": 8,
-      "2026-12-23": 16,
-      "2027-01-13": 11,
-      "2027-01-05": 17
+      "2026-12-23": 16
      },
      "mapped": {
       "2026-12-22": 51,
-      "2027-01-08": 22,
       "2026-12-21": 8,
-      "2026-12-23": 16,
-      "2027-01-13": 11,
-      "2027-01-05": 17
+      "2026-12-23": 16
      },
      "invalid": {},
      "idDuplicates": {},
-     "windowExcluded": {
-      "2027-01-08": 22,
-      "2027-01-13": 11,
-      "2027-01-05": 17
-     },
+     "windowExcluded": {},
      "candidates": {
       "2026-12-22": 51,
       "2026-12-21": 8,
@@ -754,7 +547,7 @@
      }
     },
     "mappingSources": {
-     "sidoPrefix": 124,
+     "sidoPrefix": 74,
      "sidoCode": 0,
      "courtFallback": 1,
      "unknown": 0
@@ -809,11 +602,376 @@
       "saleDates": {}
      },
      "afterOutputWindow": {
-      "count": 50,
+      "count": 0,
+      "saleDates": {}
+     },
+     "scope": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "limit": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "cap": {
+      "count": 44,
       "saleDates": {
-       "2027-01-08": 22,
-       "2027-01-13": 11,
-       "2027-01-05": 17
+       "2026-12-22": 34,
+       "2026-12-21": 5,
+       "2026-12-23": 5
+      }
+     },
+     "other": {
+      "count": 0,
+      "saleDates": {}
+     }
+    }
+   },
+   "incheon": {
+    "stages": {
+     "receiveRaw": 3,
+     "dedup": 3,
+     "mapped": 3,
+     "invalid": 0,
+     "idDuplicates": 0,
+     "windowExcluded": 0,
+     "candidates": 3,
+     "output": 0
+    },
+    "saleDatesByStage": {
+     "receiveRaw": {
+      "2026-12-23": 1,
+      "2026-12-22": 1,
+      "2026-12-21": 1
+     },
+     "dedup": {
+      "2026-12-23": 1,
+      "2026-12-22": 1,
+      "2026-12-21": 1
+     },
+     "mapped": {
+      "2026-12-23": 1,
+      "2026-12-22": 1,
+      "2026-12-21": 1
+     },
+     "invalid": {},
+     "idDuplicates": {},
+     "windowExcluded": {},
+     "candidates": {
+      "2026-12-23": 1,
+      "2026-12-22": 1,
+      "2026-12-21": 1
+     },
+     "output": {}
+    },
+    "mappingSources": {
+     "sidoPrefix": 3,
+     "sidoCode": 0,
+     "courtFallback": 0,
+     "unknown": 0
+    },
+    "exclusionsByReason": {
+     "missingIdentity": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingPrice": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "failCount": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "priceContract": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingSaleDate": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "expiredSaleDate": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "unmappedRegion": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingDistrict": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingCourt": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "schemaInvalid": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "duplicateId": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "beforeOutputWindow": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "afterOutputWindow": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "scope": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "limit": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "cap": {
+      "count": 3,
+      "saleDates": {
+       "2026-12-23": 1,
+       "2026-12-22": 1,
+       "2026-12-21": 1
+      }
+     },
+     "other": {
+      "count": 0,
+      "saleDates": {}
+     }
+    }
+   },
+   "gwangju": {
+    "stages": {
+     "receiveRaw": 215,
+     "dedup": 153,
+     "mapped": 153,
+     "invalid": 0,
+     "idDuplicates": 0,
+     "windowExcluded": 0,
+     "candidates": 153,
+     "output": 49
+    },
+    "saleDatesByStage": {
+     "receiveRaw": {
+      "2026-12-23": 40,
+      "2026-12-24": 75,
+      "2026-12-22": 100
+     },
+     "dedup": {
+      "2026-12-23": 31,
+      "2026-12-24": 38,
+      "2026-12-22": 84
+     },
+     "mapped": {
+      "2026-12-23": 31,
+      "2026-12-24": 38,
+      "2026-12-22": 84
+     },
+     "invalid": {},
+     "idDuplicates": {},
+     "windowExcluded": {},
+     "candidates": {
+      "2026-12-23": 31,
+      "2026-12-24": 38,
+      "2026-12-22": 84
+     },
+     "output": {
+      "2026-12-22": 3,
+      "2026-12-23": 16,
+      "2026-12-24": 30
+     }
+    },
+    "mappingSources": {
+     "sidoPrefix": 153,
+     "sidoCode": 0,
+     "courtFallback": 0,
+     "unknown": 0
+    },
+    "exclusionsByReason": {
+     "missingIdentity": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingPrice": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "failCount": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "priceContract": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingSaleDate": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "expiredSaleDate": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "unmappedRegion": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingDistrict": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingCourt": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "schemaInvalid": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "duplicateId": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "beforeOutputWindow": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "afterOutputWindow": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "scope": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "limit": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "cap": {
+      "count": 104,
+      "saleDates": {
+       "2026-12-22": 81,
+       "2026-12-24": 8,
+       "2026-12-23": 15
+      }
+     },
+     "other": {
+      "count": 0,
+      "saleDates": {}
+     }
+    }
+   },
+   "daejeon": {
+    "stages": {
+     "receiveRaw": 75,
+     "dedup": 54,
+     "mapped": 54,
+     "invalid": 0,
+     "idDuplicates": 0,
+     "windowExcluded": 1,
+     "candidates": 53,
+     "output": 25
+    },
+    "saleDatesByStage": {
+     "receiveRaw": {
+      "2026-12-23": 27,
+      "2026-12-24": 34,
+      "2026-12-22": 13,
+      "2026-12-28": 1
+     },
+     "dedup": {
+      "2026-12-23": 17,
+      "2026-12-24": 27,
+      "2026-12-22": 9,
+      "2026-12-28": 1
+     },
+     "mapped": {
+      "2026-12-23": 17,
+      "2026-12-24": 27,
+      "2026-12-22": 9,
+      "2026-12-28": 1
+     },
+     "invalid": {},
+     "idDuplicates": {},
+     "windowExcluded": {
+      "2026-12-28": 1
+     },
+     "candidates": {
+      "2026-12-23": 17,
+      "2026-12-24": 27,
+      "2026-12-22": 9
+     },
+     "output": {
+      "2026-12-22": 3,
+      "2026-12-23": 8,
+      "2026-12-24": 14
+     }
+    },
+    "mappingSources": {
+     "sidoPrefix": 54,
+     "sidoCode": 0,
+     "courtFallback": 0,
+     "unknown": 0
+    },
+    "exclusionsByReason": {
+     "missingIdentity": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingPrice": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "failCount": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "priceContract": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingSaleDate": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "expiredSaleDate": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "unmappedRegion": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingDistrict": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingCourt": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "schemaInvalid": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "duplicateId": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "beforeOutputWindow": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "afterOutputWindow": {
+      "count": 1,
+      "saleDates": {
+       "2026-12-28": 1
       }
      },
      "scope": {
@@ -825,14 +983,12 @@
       "saleDates": {}
      },
      "cap": {
-      "count": 94,
+      "count": 29,
       "saleDates": {
-       "2026-12-22": 34,
-       "2027-01-08": 22,
-       "2026-12-21": 5,
-       "2026-12-23": 5,
-       "2027-01-13": 11,
-       "2027-01-05": 17
+       "2026-12-23": 9,
+       "2026-12-24": 13,
+       "2026-12-22": 6,
+       "2026-12-28": 1
       }
      },
      "other": {
@@ -841,75 +997,427 @@
      }
     }
    },
-   "incheon": {
+   "ulsan": {
     "stages": {
-     "receiveRaw": 113,
+     "receiveRaw": 54,
+     "dedup": 34,
+     "mapped": 34,
+     "invalid": 0,
+     "idDuplicates": 0,
+     "windowExcluded": 0,
+     "candidates": 34,
+     "output": 18
+    },
+    "saleDatesByStage": {
+     "receiveRaw": {
+      "2026-12-23": 34,
+      "2026-12-24": 20
+     },
+     "dedup": {
+      "2026-12-23": 20,
+      "2026-12-24": 14
+     },
+     "mapped": {
+      "2026-12-23": 20,
+      "2026-12-24": 14
+     },
+     "invalid": {},
+     "idDuplicates": {},
+     "windowExcluded": {},
+     "candidates": {
+      "2026-12-23": 20,
+      "2026-12-24": 14
+     },
+     "output": {
+      "2026-12-23": 9,
+      "2026-12-24": 9
+     }
+    },
+    "mappingSources": {
+     "sidoPrefix": 34,
+     "sidoCode": 0,
+     "courtFallback": 0,
+     "unknown": 0
+    },
+    "exclusionsByReason": {
+     "missingIdentity": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingPrice": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "failCount": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "priceContract": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingSaleDate": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "expiredSaleDate": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "unmappedRegion": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingDistrict": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingCourt": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "schemaInvalid": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "duplicateId": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "beforeOutputWindow": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "afterOutputWindow": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "scope": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "limit": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "cap": {
+      "count": 16,
+      "saleDates": {
+       "2026-12-23": 11,
+       "2026-12-24": 5
+      }
+     },
+     "other": {
+      "count": 0,
+      "saleDates": {}
+     }
+    }
+   },
+   "sejong": {
+    "stages": {
+     "receiveRaw": 165,
+     "dedup": 66,
+     "mapped": 65,
+     "invalid": 1,
+     "idDuplicates": 0,
+     "windowExcluded": 0,
+     "candidates": 65,
+     "output": 45
+    },
+    "saleDatesByStage": {
+     "receiveRaw": {
+      "2026-12-24": 102,
+      "2026-12-23": 40,
+      "2026-12-22": 23
+     },
+     "dedup": {
+      "2026-12-24": 32,
+      "2026-12-23": 23,
+      "2026-12-22": 11
+     },
+     "mapped": {
+      "2026-12-24": 32,
+      "2026-12-23": 22,
+      "2026-12-22": 11
+     },
+     "invalid": {
+      "2026-12-23": 1
+     },
+     "idDuplicates": {},
+     "windowExcluded": {},
+     "candidates": {
+      "2026-12-24": 32,
+      "2026-12-23": 22,
+      "2026-12-22": 11
+     },
+     "output": {
+      "2026-12-22": 3,
+      "2026-12-23": 15,
+      "2026-12-24": 27
+     }
+    },
+    "mappingSources": {
+     "sidoPrefix": 66,
+     "sidoCode": 0,
+     "courtFallback": 0,
+     "unknown": 0
+    },
+    "exclusionsByReason": {
+     "missingIdentity": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingPrice": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "failCount": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "priceContract": {
+      "count": 1,
+      "saleDates": {
+       "2026-12-23": 1
+      }
+     },
+     "missingSaleDate": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "expiredSaleDate": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "unmappedRegion": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingDistrict": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingCourt": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "schemaInvalid": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "duplicateId": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "beforeOutputWindow": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "afterOutputWindow": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "scope": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "limit": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "cap": {
+      "count": 20,
+      "saleDates": {
+       "2026-12-24": 5,
+       "2026-12-22": 8,
+       "2026-12-23": 7
+      }
+     },
+     "other": {
+      "count": 0,
+      "saleDates": {}
+     }
+    }
+   },
+   "gyeonggi": {
+    "stages": {
+     "receiveRaw": 1363,
+     "dedup": 850,
+     "mapped": 847,
+     "invalid": 3,
+     "idDuplicates": 5,
+     "windowExcluded": 0,
+     "candidates": 842,
+     "output": 290
+    },
+    "saleDatesByStage": {
+     "receiveRaw": {
+      "2026-12-23": 399,
+      "2026-12-22": 534,
+      "2026-12-21": 137,
+      "2026-12-24": 293
+     },
+     "dedup": {
+      "2026-12-23": 226,
+      "2026-12-22": 367,
+      "2026-12-21": 87,
+      "2026-12-24": 170
+     },
+     "mapped": {
+      "2026-12-23": 226,
+      "2026-12-22": 365,
+      "2026-12-21": 87,
+      "2026-12-24": 169
+     },
+     "invalid": {
+      "2026-12-22": 2,
+      "2026-12-24": 1
+     },
+     "idDuplicates": {
+      "2026-12-21": 1,
+      "2026-12-22": 4
+     },
+     "windowExcluded": {},
+     "candidates": {
+      "2026-12-23": 226,
+      "2026-12-22": 361,
+      "2026-12-21": 86,
+      "2026-12-24": 169
+     },
+     "output": {
+      "2026-12-21": 24,
+      "2026-12-22": 84,
+      "2026-12-23": 117,
+      "2026-12-24": 65
+     }
+    },
+    "mappingSources": {
+     "sidoPrefix": 835,
+     "sidoCode": 0,
+     "courtFallback": 15,
+     "unknown": 0
+    },
+    "exclusionsByReason": {
+     "missingIdentity": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingPrice": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "failCount": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "priceContract": {
+      "count": 3,
+      "saleDates": {
+       "2026-12-22": 2,
+       "2026-12-24": 1
+      }
+     },
+     "missingSaleDate": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "expiredSaleDate": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "unmappedRegion": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingDistrict": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingCourt": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "schemaInvalid": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "duplicateId": {
+      "count": 5,
+      "saleDates": {
+       "2026-12-21": 1,
+       "2026-12-22": 4
+      }
+     },
+     "beforeOutputWindow": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "afterOutputWindow": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "scope": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "limit": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "cap": {
+      "count": 552,
+      "saleDates": {
+       "2026-12-22": 277,
+       "2026-12-23": 109,
+       "2026-12-21": 62,
+       "2026-12-24": 104
+      }
+     },
+     "other": {
+      "count": 0,
+      "saleDates": {}
+     }
+    }
+   },
+   "gangwon": {
+    "stages": {
+     "receiveRaw": 228,
      "dedup": 98,
      "mapped": 98,
      "invalid": 0,
      "idDuplicates": 0,
-     "windowExcluded": 95,
-     "candidates": 3,
-     "output": 0
+     "windowExcluded": 0,
+     "candidates": 98,
+     "output": 25
     },
     "saleDatesByStage": {
      "receiveRaw": {
-      "2026-12-30": 2,
-      "2026-12-23": 1,
-      "2027-01-04": 36,
-      "2027-01-05": 66,
-      "2027-01-21": 2,
-      "2027-01-12": 1,
-      "2027-01-07": 1,
-      "2027-01-11": 1,
-      "2026-12-22": 1,
-      "2027-01-06": 1,
-      "2026-12-21": 1
+      "2026-12-23": 8,
+      "2026-12-22": 5,
+      "2026-12-21": 215
      },
      "dedup": {
-      "2026-12-30": 2,
-      "2026-12-23": 1,
-      "2027-01-04": 30,
-      "2027-01-05": 58,
-      "2027-01-21": 1,
-      "2027-01-12": 1,
-      "2027-01-07": 1,
-      "2027-01-11": 1,
-      "2026-12-22": 1,
-      "2027-01-06": 1,
-      "2026-12-21": 1
+      "2026-12-23": 5,
+      "2026-12-22": 2,
+      "2026-12-21": 91
      },
      "mapped": {
-      "2026-12-30": 2,
-      "2026-12-23": 1,
-      "2027-01-04": 30,
-      "2027-01-05": 58,
-      "2027-01-21": 1,
-      "2027-01-12": 1,
-      "2027-01-07": 1,
-      "2027-01-11": 1,
-      "2026-12-22": 1,
-      "2027-01-06": 1,
-      "2026-12-21": 1
+      "2026-12-23": 5,
+      "2026-12-22": 2,
+      "2026-12-21": 91
      },
      "invalid": {},
      "idDuplicates": {},
-     "windowExcluded": {
-      "2026-12-30": 2,
-      "2027-01-04": 30,
-      "2027-01-05": 58,
-      "2027-01-21": 1,
-      "2027-01-12": 1,
-      "2027-01-07": 1,
-      "2027-01-11": 1,
-      "2027-01-06": 1
-     },
+     "windowExcluded": {},
      "candidates": {
-      "2026-12-23": 1,
-      "2026-12-22": 1,
-      "2026-12-21": 1
+      "2026-12-23": 5,
+      "2026-12-22": 2,
+      "2026-12-21": 91
      },
-     "output": {}
+     "output": {
+      "2026-12-21": 22,
+      "2026-12-23": 3
+     }
     },
     "mappingSources": {
      "sidoPrefix": 98,
@@ -967,17 +1475,8 @@
       "saleDates": {}
      },
      "afterOutputWindow": {
-      "count": 95,
-      "saleDates": {
-       "2026-12-30": 2,
-       "2027-01-04": 30,
-       "2027-01-05": 58,
-       "2027-01-21": 1,
-       "2027-01-12": 1,
-       "2027-01-07": 1,
-       "2027-01-11": 1,
-       "2027-01-06": 1
-      }
+      "count": 0,
+      "saleDates": {}
      },
      "scope": {
       "count": 0,
@@ -988,1034 +1487,11 @@
       "saleDates": {}
      },
      "cap": {
-      "count": 98,
+      "count": 73,
       "saleDates": {
-       "2026-12-30": 2,
-       "2026-12-23": 1,
-       "2027-01-04": 30,
-       "2027-01-05": 58,
-       "2027-01-21": 1,
-       "2027-01-12": 1,
-       "2027-01-07": 1,
-       "2027-01-11": 1,
-       "2026-12-22": 1,
-       "2027-01-06": 1,
-       "2026-12-21": 1
-      }
-     },
-     "other": {
-      "count": 0,
-      "saleDates": {}
-     }
-    }
-   },
-   "gwangju": {
-    "stages": {
-     "receiveRaw": 367,
-     "dedup": 281,
-     "mapped": 281,
-     "invalid": 0,
-     "idDuplicates": 0,
-     "windowExcluded": 128,
-     "candidates": 153,
-     "output": 49
-    },
-    "saleDatesByStage": {
-     "receiveRaw": {
-      "2026-12-30": 1,
-      "2026-12-23": 40,
-      "2027-01-07": 68,
-      "2026-12-24": 75,
-      "2026-12-22": 100,
-      "2026-12-29": 83
-     },
-     "dedup": {
-      "2026-12-30": 1,
-      "2026-12-23": 31,
-      "2027-01-07": 57,
-      "2026-12-24": 38,
-      "2026-12-22": 84,
-      "2026-12-29": 70
-     },
-     "mapped": {
-      "2026-12-30": 1,
-      "2026-12-23": 31,
-      "2027-01-07": 57,
-      "2026-12-24": 38,
-      "2026-12-22": 84,
-      "2026-12-29": 70
-     },
-     "invalid": {},
-     "idDuplicates": {},
-     "windowExcluded": {
-      "2026-12-30": 1,
-      "2027-01-07": 57,
-      "2026-12-29": 70
-     },
-     "candidates": {
-      "2026-12-23": 31,
-      "2026-12-24": 38,
-      "2026-12-22": 84
-     },
-     "output": {
-      "2026-12-22": 3,
-      "2026-12-23": 16,
-      "2026-12-24": 30
-     }
-    },
-    "mappingSources": {
-     "sidoPrefix": 281,
-     "sidoCode": 0,
-     "courtFallback": 0,
-     "unknown": 0
-    },
-    "exclusionsByReason": {
-     "missingIdentity": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingPrice": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "failCount": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "priceContract": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingSaleDate": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "expiredSaleDate": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "unmappedRegion": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingDistrict": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingCourt": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "schemaInvalid": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "duplicateId": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "beforeOutputWindow": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "afterOutputWindow": {
-      "count": 128,
-      "saleDates": {
-       "2026-12-30": 1,
-       "2027-01-07": 57,
-       "2026-12-29": 70
-      }
-     },
-     "scope": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "limit": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "cap": {
-      "count": 232,
-      "saleDates": {
-       "2026-12-30": 1,
-       "2027-01-07": 57,
-       "2026-12-22": 81,
-       "2026-12-24": 8,
-       "2026-12-23": 15,
-       "2026-12-29": 70
-      }
-     },
-     "other": {
-      "count": 0,
-      "saleDates": {}
-     }
-    }
-   },
-   "daejeon": {
-    "stages": {
-     "receiveRaw": 219,
-     "dedup": 109,
-     "mapped": 109,
-     "invalid": 0,
-     "idDuplicates": 0,
-     "windowExcluded": 56,
-     "candidates": 53,
-     "output": 25
-    },
-    "saleDatesByStage": {
-     "receiveRaw": {
-      "2026-12-23": 27,
-      "2027-01-08": 1,
-      "2026-12-24": 34,
-      "2026-12-22": 13,
-      "2027-01-05": 104,
-      "2026-12-31": 24,
-      "2027-01-04": 15,
-      "2026-12-28": 1
-     },
-     "dedup": {
-      "2026-12-23": 17,
-      "2027-01-08": 1,
-      "2026-12-24": 27,
-      "2026-12-22": 9,
-      "2027-01-05": 27,
-      "2026-12-31": 12,
-      "2027-01-04": 15,
-      "2026-12-28": 1
-     },
-     "mapped": {
-      "2026-12-23": 17,
-      "2027-01-08": 1,
-      "2026-12-24": 27,
-      "2026-12-22": 9,
-      "2027-01-05": 27,
-      "2026-12-31": 12,
-      "2027-01-04": 15,
-      "2026-12-28": 1
-     },
-     "invalid": {},
-     "idDuplicates": {},
-     "windowExcluded": {
-      "2027-01-08": 1,
-      "2027-01-05": 27,
-      "2026-12-31": 12,
-      "2027-01-04": 15,
-      "2026-12-28": 1
-     },
-     "candidates": {
-      "2026-12-23": 17,
-      "2026-12-24": 27,
-      "2026-12-22": 9
-     },
-     "output": {
-      "2026-12-22": 3,
-      "2026-12-23": 8,
-      "2026-12-24": 14
-     }
-    },
-    "mappingSources": {
-     "sidoPrefix": 105,
-     "sidoCode": 0,
-     "courtFallback": 4,
-     "unknown": 0
-    },
-    "exclusionsByReason": {
-     "missingIdentity": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingPrice": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "failCount": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "priceContract": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingSaleDate": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "expiredSaleDate": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "unmappedRegion": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingDistrict": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingCourt": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "schemaInvalid": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "duplicateId": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "beforeOutputWindow": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "afterOutputWindow": {
-      "count": 56,
-      "saleDates": {
-       "2027-01-08": 1,
-       "2027-01-05": 27,
-       "2026-12-31": 12,
-       "2027-01-04": 15,
-       "2026-12-28": 1
-      }
-     },
-     "scope": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "limit": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "cap": {
-      "count": 84,
-      "saleDates": {
-       "2026-12-23": 9,
-       "2027-01-08": 1,
-       "2026-12-24": 13,
-       "2026-12-22": 6,
-       "2027-01-05": 27,
-       "2026-12-31": 12,
-       "2027-01-04": 15,
-       "2026-12-28": 1
-      }
-     },
-     "other": {
-      "count": 0,
-      "saleDates": {}
-     }
-    }
-   },
-   "ulsan": {
-    "stages": {
-     "receiveRaw": 166,
-     "dedup": 88,
-     "mapped": 88,
-     "invalid": 0,
-     "idDuplicates": 0,
-     "windowExcluded": 54,
-     "candidates": 34,
-     "output": 18
-    },
-    "saleDatesByStage": {
-     "receiveRaw": {
-      "2027-01-06": 1,
-      "2027-01-04": 1,
-      "2027-01-05": 2,
-      "2026-12-23": 34,
-      "2026-12-29": 38,
-      "2026-12-24": 20,
-      "2027-01-12": 70
-     },
-     "dedup": {
-      "2027-01-06": 1,
-      "2027-01-04": 1,
-      "2027-01-05": 2,
-      "2026-12-23": 20,
-      "2026-12-29": 27,
-      "2026-12-24": 14,
-      "2027-01-12": 23
-     },
-     "mapped": {
-      "2027-01-06": 1,
-      "2027-01-04": 1,
-      "2027-01-05": 2,
-      "2026-12-23": 20,
-      "2026-12-29": 27,
-      "2026-12-24": 14,
-      "2027-01-12": 23
-     },
-     "invalid": {},
-     "idDuplicates": {},
-     "windowExcluded": {
-      "2027-01-06": 1,
-      "2027-01-04": 1,
-      "2027-01-05": 2,
-      "2026-12-29": 27,
-      "2027-01-12": 23
-     },
-     "candidates": {
-      "2026-12-23": 20,
-      "2026-12-24": 14
-     },
-     "output": {
-      "2026-12-23": 9,
-      "2026-12-24": 9
-     }
-    },
-    "mappingSources": {
-     "sidoPrefix": 88,
-     "sidoCode": 0,
-     "courtFallback": 0,
-     "unknown": 0
-    },
-    "exclusionsByReason": {
-     "missingIdentity": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingPrice": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "failCount": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "priceContract": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingSaleDate": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "expiredSaleDate": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "unmappedRegion": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingDistrict": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingCourt": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "schemaInvalid": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "duplicateId": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "beforeOutputWindow": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "afterOutputWindow": {
-      "count": 54,
-      "saleDates": {
-       "2027-01-06": 1,
-       "2027-01-04": 1,
-       "2027-01-05": 2,
-       "2026-12-29": 27,
-       "2027-01-12": 23
-      }
-     },
-     "scope": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "limit": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "cap": {
-      "count": 70,
-      "saleDates": {
-       "2027-01-06": 1,
-       "2027-01-04": 1,
-       "2027-01-05": 2,
-       "2026-12-23": 11,
-       "2026-12-29": 27,
-       "2026-12-24": 5,
-       "2027-01-12": 23
-      }
-     },
-     "other": {
-      "count": 0,
-      "saleDates": {}
-     }
-    }
-   },
-   "sejong": {
-    "stages": {
-     "receiveRaw": 231,
-     "dedup": 96,
-     "mapped": 95,
-     "invalid": 1,
-     "idDuplicates": 0,
-     "windowExcluded": 29,
-     "candidates": 66,
-     "output": 46
-    },
-    "saleDatesByStage": {
-     "receiveRaw": {
-      "2027-01-12": 1,
-      "2026-12-24": 102,
-      "2026-12-23": 41,
-      "2026-12-22": 23,
-      "2026-12-31": 33,
-      "2027-01-05": 27,
-      "2027-01-04": 4
-     },
-     "dedup": {
-      "2027-01-12": 1,
-      "2026-12-24": 32,
-      "2026-12-23": 24,
-      "2026-12-22": 11,
-      "2026-12-31": 11,
-      "2027-01-05": 13,
-      "2027-01-04": 4
-     },
-     "mapped": {
-      "2027-01-12": 1,
-      "2026-12-24": 32,
-      "2026-12-23": 23,
-      "2026-12-22": 11,
-      "2026-12-31": 11,
-      "2027-01-05": 13,
-      "2027-01-04": 4
-     },
-     "invalid": {
-      "2026-12-23": 1
-     },
-     "idDuplicates": {},
-     "windowExcluded": {
-      "2027-01-12": 1,
-      "2026-12-31": 11,
-      "2027-01-05": 13,
-      "2027-01-04": 4
-     },
-     "candidates": {
-      "2026-12-24": 32,
-      "2026-12-23": 23,
-      "2026-12-22": 11
-     },
-     "output": {
-      "2026-12-22": 3,
-      "2026-12-23": 16,
-      "2026-12-24": 27
-     }
-    },
-    "mappingSources": {
-     "sidoPrefix": 96,
-     "sidoCode": 0,
-     "courtFallback": 0,
-     "unknown": 0
-    },
-    "exclusionsByReason": {
-     "missingIdentity": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingPrice": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "failCount": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "priceContract": {
-      "count": 1,
-      "saleDates": {
-       "2026-12-23": 1
-      }
-     },
-     "missingSaleDate": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "expiredSaleDate": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "unmappedRegion": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingDistrict": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingCourt": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "schemaInvalid": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "duplicateId": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "beforeOutputWindow": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "afterOutputWindow": {
-      "count": 29,
-      "saleDates": {
-       "2027-01-12": 1,
-       "2026-12-31": 11,
-       "2027-01-05": 13,
-       "2027-01-04": 4
-      }
-     },
-     "scope": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "limit": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "cap": {
-      "count": 49,
-      "saleDates": {
-       "2027-01-12": 1,
-       "2026-12-24": 5,
-       "2026-12-31": 11,
-       "2027-01-05": 13,
-       "2027-01-04": 4,
-       "2026-12-22": 8,
-       "2026-12-23": 7
-      }
-     },
-     "other": {
-      "count": 0,
-      "saleDates": {}
-     }
-    }
-   },
-   "gyeonggi": {
-    "stages": {
-     "receiveRaw": 3381,
-     "dedup": 2043,
-     "mapped": 2027,
-     "invalid": 16,
-     "idDuplicates": 26,
-     "windowExcluded": 1162,
-     "candidates": 839,
-     "output": 290
-    },
-    "saleDatesByStage": {
-     "receiveRaw": {
-      "2027-01-06": 386,
-      "2026-12-30": 281,
-      "2026-12-29": 288,
-      "2026-12-23": 399,
-      "2027-01-12": 165,
-      "2026-12-22": 534,
-      "2027-01-07": 118,
-      "2027-01-20": 121,
-      "2027-01-08": 53,
-      "2027-01-11": 172,
-      "2027-01-05": 172,
-      "2026-12-21": 137,
-      "2027-01-18": 76,
-      "2027-01-04": 108,
-      "2026-12-24": 293,
-      "2026-12-31": 78
-     },
-     "dedup": {
-      "2027-01-06": 145,
-      "2026-12-30": 197,
-      "2026-12-29": 180,
-      "2026-12-23": 226,
-      "2027-01-12": 83,
-      "2026-12-22": 367,
-      "2027-01-07": 59,
-      "2027-01-20": 55,
-      "2027-01-08": 31,
-      "2027-01-11": 107,
-      "2027-01-05": 126,
-      "2026-12-21": 87,
-      "2027-01-18": 50,
-      "2027-01-04": 86,
-      "2026-12-24": 170,
-      "2026-12-31": 74
-     },
-     "mapped": {
-      "2027-01-06": 144,
-      "2026-12-30": 193,
-      "2026-12-29": 180,
-      "2026-12-23": 226,
-      "2027-01-12": 81,
-      "2026-12-22": 365,
-      "2027-01-07": 59,
-      "2027-01-20": 54,
-      "2027-01-08": 31,
-      "2027-01-11": 105,
-      "2027-01-05": 124,
-      "2026-12-21": 87,
-      "2027-01-18": 50,
-      "2027-01-04": 86,
-      "2026-12-24": 169,
-      "2026-12-31": 73
-     },
-     "invalid": {
-      "2026-12-30": 4,
-      "2027-01-12": 2,
-      "2026-12-22": 2,
-      "2027-01-05": 2,
-      "2027-01-11": 2,
-      "2027-01-06": 1,
-      "2027-01-20": 1,
-      "2026-12-24": 1,
-      "2026-12-31": 1
-     },
-     "idDuplicates": {
-      "2027-01-07": 1,
-      "2027-01-12": 2,
-      "2026-12-21": 1,
-      "2027-01-05": 2,
-      "2027-01-20": 1,
-      "2026-12-24": 2,
-      "2026-12-30": 4,
-      "2026-12-22": 5,
-      "2026-12-31": 5,
-      "2026-12-29": 3
-     },
-     "windowExcluded": {
-      "2027-01-06": 144,
-      "2026-12-30": 189,
-      "2026-12-29": 177,
-      "2027-01-12": 79,
-      "2027-01-07": 58,
-      "2027-01-20": 53,
-      "2027-01-08": 31,
-      "2027-01-11": 105,
-      "2027-01-05": 122,
-      "2027-01-18": 50,
-      "2027-01-04": 86,
-      "2026-12-31": 68
-     },
-     "candidates": {
-      "2026-12-23": 226,
-      "2026-12-22": 360,
-      "2026-12-21": 86,
-      "2026-12-24": 167
-     },
-     "output": {
-      "2026-12-21": 24,
-      "2026-12-22": 85,
-      "2026-12-23": 117,
-      "2026-12-24": 64
-     }
-    },
-    "mappingSources": {
-     "sidoPrefix": 2021,
-     "sidoCode": 0,
-     "courtFallback": 22,
-     "unknown": 0
-    },
-    "exclusionsByReason": {
-     "missingIdentity": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingPrice": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "failCount": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "priceContract": {
-      "count": 16,
-      "saleDates": {
-       "2026-12-30": 4,
-       "2027-01-12": 2,
-       "2026-12-22": 2,
-       "2027-01-05": 2,
-       "2027-01-11": 2,
-       "2027-01-06": 1,
-       "2027-01-20": 1,
-       "2026-12-24": 1,
-       "2026-12-31": 1
-      }
-     },
-     "missingSaleDate": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "expiredSaleDate": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "unmappedRegion": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingDistrict": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingCourt": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "schemaInvalid": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "duplicateId": {
-      "count": 26,
-      "saleDates": {
-       "2027-01-07": 1,
-       "2027-01-12": 2,
-       "2026-12-21": 1,
-       "2027-01-05": 2,
-       "2027-01-20": 1,
-       "2026-12-24": 2,
-       "2026-12-30": 4,
-       "2026-12-22": 5,
-       "2026-12-31": 5,
-       "2026-12-29": 3
-      }
-     },
-     "beforeOutputWindow": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "afterOutputWindow": {
-      "count": 1162,
-      "saleDates": {
-       "2027-01-06": 144,
-       "2026-12-30": 189,
-       "2026-12-29": 177,
-       "2027-01-12": 79,
-       "2027-01-07": 58,
-       "2027-01-20": 53,
-       "2027-01-08": 31,
-       "2027-01-11": 105,
-       "2027-01-05": 122,
-       "2027-01-18": 50,
-       "2027-01-04": 86,
-       "2026-12-31": 68
-      }
-     },
-     "scope": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "limit": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "cap": {
-      "count": 1711,
-      "saleDates": {
-       "2027-01-06": 144,
-       "2026-12-30": 189,
-       "2026-12-29": 177,
-       "2027-01-12": 79,
-       "2026-12-22": 275,
-       "2026-12-23": 109,
-       "2027-01-07": 58,
-       "2027-01-20": 53,
-       "2027-01-08": 31,
-       "2027-01-11": 105,
-       "2027-01-05": 122,
-       "2026-12-21": 62,
-       "2027-01-18": 50,
-       "2027-01-04": 86,
-       "2026-12-24": 103,
-       "2026-12-31": 68
-      }
-     },
-     "other": {
-      "count": 0,
-      "saleDates": {}
-     }
-    }
-   },
-   "gangwon": {
-    "stages": {
-     "receiveRaw": 1014,
-     "dedup": 373,
-     "mapped": 372,
-     "invalid": 1,
-     "idDuplicates": 3,
-     "windowExcluded": 271,
-     "candidates": 98,
-     "output": 25
-    },
-    "saleDatesByStage": {
-     "receiveRaw": {
-      "2027-01-12": 195,
-      "2026-12-23": 8,
-      "2027-01-06": 105,
-      "2026-12-30": 7,
-      "2026-12-22": 5,
-      "2026-12-21": 215,
-      "2027-01-04": 145,
-      "2027-01-11": 106,
-      "2026-12-29": 178,
-      "2027-01-05": 50
-     },
-     "dedup": {
-      "2027-01-12": 63,
-      "2026-12-23": 5,
-      "2027-01-06": 40,
-      "2026-12-30": 4,
-      "2026-12-22": 2,
-      "2026-12-21": 91,
-      "2027-01-04": 42,
-      "2027-01-11": 45,
-      "2026-12-29": 47,
-      "2027-01-05": 34
-     },
-     "mapped": {
-      "2027-01-12": 63,
-      "2026-12-23": 5,
-      "2027-01-06": 40,
-      "2026-12-30": 4,
-      "2026-12-22": 2,
-      "2026-12-21": 91,
-      "2027-01-04": 42,
-      "2027-01-11": 44,
-      "2026-12-29": 47,
-      "2027-01-05": 34
-     },
-     "invalid": {
-      "2027-01-11": 1
-     },
-     "idDuplicates": {
-      "2027-01-11": 1,
-      "2027-01-06": 2
-     },
-     "windowExcluded": {
-      "2027-01-12": 63,
-      "2027-01-06": 38,
-      "2026-12-30": 4,
-      "2027-01-04": 42,
-      "2027-01-11": 43,
-      "2026-12-29": 47,
-      "2027-01-05": 34
-     },
-     "candidates": {
-      "2026-12-23": 5,
-      "2026-12-22": 2,
-      "2026-12-21": 91
-     },
-     "output": {
-      "2026-12-21": 22,
-      "2026-12-23": 3
-     }
-    },
-    "mappingSources": {
-     "sidoPrefix": 372,
-     "sidoCode": 0,
-     "courtFallback": 1,
-     "unknown": 0
-    },
-    "exclusionsByReason": {
-     "missingIdentity": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingPrice": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "failCount": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "priceContract": {
-      "count": 1,
-      "saleDates": {
-       "2027-01-11": 1
-      }
-     },
-     "missingSaleDate": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "expiredSaleDate": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "unmappedRegion": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingDistrict": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingCourt": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "schemaInvalid": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "duplicateId": {
-      "count": 3,
-      "saleDates": {
-       "2027-01-11": 1,
-       "2027-01-06": 2
-      }
-     },
-     "beforeOutputWindow": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "afterOutputWindow": {
-      "count": 271,
-      "saleDates": {
-       "2027-01-12": 63,
-       "2027-01-06": 38,
-       "2026-12-30": 4,
-       "2027-01-04": 42,
-       "2027-01-11": 43,
-       "2026-12-29": 47,
-       "2027-01-05": 34
-      }
-     },
-     "scope": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "limit": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "cap": {
-      "count": 344,
-      "saleDates": {
-       "2027-01-12": 63,
        "2026-12-23": 2,
-       "2027-01-06": 38,
-       "2026-12-30": 4,
        "2026-12-22": 2,
-       "2027-01-04": 42,
-       "2026-12-21": 69,
-       "2027-01-11": 43,
-       "2026-12-29": 47,
-       "2027-01-05": 34
+       "2026-12-21": 69
       }
      },
      "other": {
@@ -2026,13 +1502,13 @@
    },
    "chungbuk": {
     "stages": {
-     "receiveRaw": 1076,
-     "dedup": 401,
-     "mapped": 400,
+     "receiveRaw": 697,
+     "dedup": 245,
+     "mapped": 244,
      "invalid": 1,
-     "idDuplicates": 5,
-     "windowExcluded": 153,
-     "candidates": 242,
+     "idDuplicates": 0,
+     "windowExcluded": 0,
+     "candidates": 244,
      "output": 71
     },
     "saleDatesByStage": {
@@ -2040,41 +1516,29 @@
       "2026-12-21": 241,
       "2026-12-23": 161,
       "2026-12-22": 219,
-      "2026-12-24": 76,
-      "2027-01-07": 74,
-      "2027-01-04": 305
+      "2026-12-24": 76
      },
      "dedup": {
       "2026-12-21": 86,
       "2026-12-23": 43,
       "2026-12-22": 82,
-      "2026-12-24": 34,
-      "2027-01-07": 27,
-      "2027-01-04": 129
+      "2026-12-24": 34
      },
      "mapped": {
       "2026-12-21": 86,
       "2026-12-23": 43,
       "2026-12-22": 81,
-      "2026-12-24": 34,
-      "2027-01-07": 27,
-      "2027-01-04": 129
+      "2026-12-24": 34
      },
      "invalid": {
       "2026-12-22": 1
      },
-     "idDuplicates": {
-      "2027-01-04": 3,
-      "2026-12-22": 2
-     },
-     "windowExcluded": {
-      "2027-01-07": 27,
-      "2027-01-04": 126
-     },
+     "idDuplicates": {},
+     "windowExcluded": {},
      "candidates": {
       "2026-12-21": 86,
       "2026-12-23": 43,
-      "2026-12-22": 79,
+      "2026-12-22": 81,
       "2026-12-24": 34
      },
      "output": {
@@ -2085,9 +1549,9 @@
      }
     },
     "mappingSources": {
-     "sidoPrefix": 399,
+     "sidoPrefix": 244,
      "sidoCode": 0,
-     "courtFallback": 2,
+     "courtFallback": 1,
      "unknown": 0
     },
     "exclusionsByReason": {
@@ -2134,22 +1598,16 @@
       "saleDates": {}
      },
      "duplicateId": {
-      "count": 5,
-      "saleDates": {
-       "2027-01-04": 3,
-       "2026-12-22": 2
-      }
+      "count": 0,
+      "saleDates": {}
      },
      "beforeOutputWindow": {
       "count": 0,
       "saleDates": {}
      },
      "afterOutputWindow": {
-      "count": 153,
-      "saleDates": {
-       "2027-01-07": 27,
-       "2027-01-04": 126
-      }
+      "count": 0,
+      "saleDates": {}
      },
      "scope": {
       "count": 0,
@@ -2160,13 +1618,11 @@
       "saleDates": {}
      },
      "cap": {
-      "count": 324,
+      "count": 173,
       "saleDates": {
-       "2026-12-22": 69,
+       "2026-12-22": 71,
        "2026-12-23": 22,
-       "2027-01-07": 27,
        "2026-12-24": 12,
-       "2027-01-04": 126,
        "2026-12-21": 68
       }
      },
@@ -2178,60 +1634,39 @@
    },
    "chungnam": {
     "stages": {
-     "receiveRaw": 889,
-     "dedup": 378,
-     "mapped": 374,
-     "invalid": 4,
-     "idDuplicates": 2,
-     "windowExcluded": 216,
+     "receiveRaw": 320,
+     "dedup": 157,
+     "mapped": 157,
+     "invalid": 0,
+     "idDuplicates": 1,
+     "windowExcluded": 0,
      "candidates": 156,
      "output": 58
     },
     "saleDatesByStage": {
      "receiveRaw": {
-      "2027-01-05": 203,
-      "2027-01-04": 157,
       "2026-12-24": 8,
       "2026-12-22": 197,
-      "2026-12-31": 3,
       "2026-12-23": 52,
-      "2026-12-29": 206,
       "2026-12-21": 63
      },
      "dedup": {
-      "2027-01-05": 75,
-      "2027-01-04": 43,
       "2026-12-24": 3,
       "2026-12-22": 100,
-      "2026-12-31": 2,
       "2026-12-23": 29,
-      "2026-12-29": 101,
       "2026-12-21": 25
      },
      "mapped": {
-      "2027-01-05": 73,
-      "2027-01-04": 43,
       "2026-12-24": 3,
       "2026-12-22": 100,
-      "2026-12-31": 2,
       "2026-12-23": 29,
-      "2026-12-29": 99,
       "2026-12-21": 25
      },
-     "invalid": {
-      "2026-12-29": 2,
-      "2027-01-05": 2
-     },
+     "invalid": {},
      "idDuplicates": {
-      "2026-12-23": 1,
-      "2027-01-05": 1
+      "2026-12-23": 1
      },
-     "windowExcluded": {
-      "2027-01-05": 72,
-      "2027-01-04": 43,
-      "2026-12-31": 2,
-      "2026-12-29": 99
-     },
+     "windowExcluded": {},
      "candidates": {
       "2026-12-24": 3,
       "2026-12-22": 100,
@@ -2246,9 +1681,9 @@
      }
     },
     "mappingSources": {
-     "sidoPrefix": 374,
+     "sidoPrefix": 154,
      "sidoCode": 0,
-     "courtFallback": 4,
+     "courtFallback": 3,
      "unknown": 0
     },
     "exclusionsByReason": {
@@ -2265,11 +1700,8 @@
       "saleDates": {}
      },
      "priceContract": {
-      "count": 4,
-      "saleDates": {
-       "2026-12-29": 2,
-       "2027-01-05": 2
-      }
+      "count": 0,
+      "saleDates": {}
      },
      "missingSaleDate": {
       "count": 0,
@@ -2296,10 +1728,9 @@
       "saleDates": {}
      },
      "duplicateId": {
-      "count": 2,
+      "count": 1,
       "saleDates": {
-       "2026-12-23": 1,
-       "2027-01-05": 1
+       "2026-12-23": 1
       }
      },
      "beforeOutputWindow": {
@@ -2307,13 +1738,8 @@
       "saleDates": {}
      },
      "afterOutputWindow": {
-      "count": 216,
-      "saleDates": {
-       "2027-01-05": 72,
-       "2027-01-04": 43,
-       "2026-12-31": 2,
-       "2026-12-29": 99
-      }
+      "count": 0,
+      "saleDates": {}
      },
      "scope": {
       "count": 0,
@@ -2324,14 +1750,10 @@
       "saleDates": {}
      },
      "cap": {
-      "count": 314,
+      "count": 98,
       "saleDates": {
-       "2027-01-05": 72,
-       "2027-01-04": 43,
-       "2026-12-31": 2,
        "2026-12-22": 66,
        "2026-12-23": 14,
-       "2026-12-29": 99,
        "2026-12-21": 18
       }
      },
@@ -2343,228 +1765,44 @@
    },
    "jeonbuk": {
     "stages": {
-     "receiveRaw": 975,
-     "dedup": 526,
-     "mapped": 524,
-     "invalid": 2,
-     "idDuplicates": 2,
-     "windowExcluded": 398,
-     "candidates": 124,
+     "receiveRaw": 530,
+     "dedup": 288,
+     "mapped": 287,
+     "invalid": 1,
+     "idDuplicates": 0,
+     "windowExcluded": 162,
+     "candidates": 125,
      "output": 26
     },
     "saleDatesByStage": {
      "receiveRaw": {
-      "2027-01-08": 1,
-      "2027-01-04": 137,
       "2026-12-28": 292,
-      "2027-01-11": 249,
-      "2026-12-21": 238,
-      "2027-01-18": 58
+      "2026-12-21": 238
      },
      "dedup": {
-      "2027-01-08": 1,
-      "2027-01-04": 85,
       "2026-12-28": 162,
-      "2027-01-11": 107,
-      "2026-12-21": 126,
-      "2027-01-18": 45
+      "2026-12-21": 126
      },
      "mapped": {
-      "2027-01-08": 1,
-      "2027-01-04": 84,
       "2026-12-28": 162,
-      "2027-01-11": 107,
-      "2026-12-21": 125,
-      "2027-01-18": 45
+      "2026-12-21": 125
      },
      "invalid": {
-      "2027-01-04": 1,
       "2026-12-21": 1
      },
-     "idDuplicates": {
-      "2027-01-11": 1,
-      "2026-12-21": 1
-     },
+     "idDuplicates": {},
      "windowExcluded": {
-      "2027-01-08": 1,
-      "2027-01-04": 84,
-      "2026-12-28": 162,
-      "2027-01-11": 106,
-      "2027-01-18": 45
+      "2026-12-28": 162
      },
      "candidates": {
-      "2026-12-21": 124
+      "2026-12-21": 125
      },
      "output": {
       "2026-12-21": 26
      }
     },
     "mappingSources": {
-     "sidoPrefix": 526,
-     "sidoCode": 0,
-     "courtFallback": 0,
-     "unknown": 0
-    },
-    "exclusionsByReason": {
-     "missingIdentity": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingPrice": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "failCount": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "priceContract": {
-      "count": 2,
-      "saleDates": {
-       "2027-01-04": 1,
-       "2026-12-21": 1
-      }
-     },
-     "missingSaleDate": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "expiredSaleDate": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "unmappedRegion": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingDistrict": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "missingCourt": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "schemaInvalid": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "duplicateId": {
-      "count": 2,
-      "saleDates": {
-       "2027-01-11": 1,
-       "2026-12-21": 1
-      }
-     },
-     "beforeOutputWindow": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "afterOutputWindow": {
-      "count": 398,
-      "saleDates": {
-       "2027-01-08": 1,
-       "2027-01-04": 84,
-       "2026-12-28": 162,
-       "2027-01-11": 106,
-       "2027-01-18": 45
-      }
-     },
-     "scope": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "limit": {
-      "count": 0,
-      "saleDates": {}
-     },
-     "cap": {
-      "count": 496,
-      "saleDates": {
-       "2027-01-08": 1,
-       "2027-01-04": 84,
-       "2026-12-28": 162,
-       "2027-01-11": 106,
-       "2026-12-21": 98,
-       "2027-01-18": 45
-      }
-     },
-     "other": {
-      "count": 0,
-      "saleDates": {}
-     }
-    }
-   },
-   "jeonnam": {
-    "stages": {
-     "receiveRaw": 1050,
-     "dedup": 606,
-     "mapped": 605,
-     "invalid": 1,
-     "idDuplicates": 6,
-     "windowExcluded": 251,
-     "candidates": 348,
-     "output": 82
-    },
-    "saleDatesByStage": {
-     "receiveRaw": {
-      "2026-12-28": 1,
-      "2027-01-07": 73,
-      "2026-12-22": 114,
-      "2026-12-24": 49,
-      "2026-12-23": 49,
-      "2026-12-29": 64,
-      "2026-12-21": 393,
-      "2027-01-04": 307
-     },
-     "dedup": {
-      "2026-12-28": 1,
-      "2027-01-07": 43,
-      "2026-12-22": 52,
-      "2026-12-24": 34,
-      "2026-12-23": 33,
-      "2026-12-29": 39,
-      "2026-12-21": 233,
-      "2027-01-04": 171
-     },
-     "mapped": {
-      "2026-12-28": 1,
-      "2027-01-07": 42,
-      "2026-12-22": 52,
-      "2026-12-24": 34,
-      "2026-12-23": 33,
-      "2026-12-29": 39,
-      "2026-12-21": 233,
-      "2027-01-04": 171
-     },
-     "invalid": {
-      "2027-01-07": 1
-     },
-     "idDuplicates": {
-      "2026-12-21": 4,
-      "2027-01-04": 2
-     },
-     "windowExcluded": {
-      "2026-12-28": 1,
-      "2027-01-07": 42,
-      "2026-12-29": 39,
-      "2027-01-04": 169
-     },
-     "candidates": {
-      "2026-12-22": 52,
-      "2026-12-24": 34,
-      "2026-12-23": 33,
-      "2026-12-21": 229
-     },
-     "output": {
-      "2026-12-21": 35,
-      "2026-12-22": 11,
-      "2026-12-23": 9,
-      "2026-12-24": 27
-     }
-    },
-    "mappingSources": {
-     "sidoPrefix": 606,
+     "sidoPrefix": 288,
      "sidoCode": 0,
      "courtFallback": 0,
      "unknown": 0
@@ -2585,7 +1823,7 @@
      "priceContract": {
       "count": 1,
       "saleDates": {
-       "2027-01-07": 1
+       "2026-12-21": 1
       }
      },
      "missingSaleDate": {
@@ -2613,23 +1851,17 @@
       "saleDates": {}
      },
      "duplicateId": {
-      "count": 6,
-      "saleDates": {
-       "2026-12-21": 4,
-       "2027-01-04": 2
-      }
+      "count": 0,
+      "saleDates": {}
      },
      "beforeOutputWindow": {
       "count": 0,
       "saleDates": {}
      },
      "afterOutputWindow": {
-      "count": 251,
+      "count": 162,
       "saleDates": {
-       "2026-12-28": 1,
-       "2027-01-07": 42,
-       "2026-12-29": 39,
-       "2027-01-04": 169
+       "2026-12-28": 162
       }
      },
      "scope": {
@@ -2641,16 +1873,10 @@
       "saleDates": {}
      },
      "cap": {
-      "count": 517,
+      "count": 261,
       "saleDates": {
-       "2026-12-28": 1,
-       "2027-01-07": 42,
-       "2026-12-22": 41,
-       "2026-12-23": 24,
-       "2026-12-24": 7,
-       "2026-12-29": 39,
-       "2027-01-04": 169,
-       "2026-12-21": 194
+       "2026-12-28": 162,
+       "2026-12-21": 99
       }
      },
      "other": {
@@ -2659,77 +1885,61 @@
      }
     }
    },
-   "gyeongbuk": {
+   "jeonnam": {
     "stages": {
-     "receiveRaw": 834,
-     "dedup": 389,
-     "mapped": 389,
+     "receiveRaw": 606,
+     "dedup": 353,
+     "mapped": 353,
      "invalid": 0,
-     "idDuplicates": 2,
-     "windowExcluded": 209,
-     "candidates": 178,
-     "output": 62
+     "idDuplicates": 1,
+     "windowExcluded": 1,
+     "candidates": 351,
+     "output": 82
     },
     "saleDatesByStage": {
      "receiveRaw": {
-      "2027-01-04": 157,
-      "2027-01-08": 89,
-      "2026-12-22": 199,
-      "2026-12-23": 57,
-      "2026-12-21": 149,
-      "2027-01-12": 46,
-      "2027-01-13": 24,
-      "2026-12-28": 82,
-      "2027-01-05": 31
+      "2026-12-28": 1,
+      "2026-12-22": 114,
+      "2026-12-24": 49,
+      "2026-12-23": 49,
+      "2026-12-21": 393
      },
      "dedup": {
-      "2027-01-04": 74,
-      "2027-01-08": 34,
-      "2026-12-22": 81,
-      "2026-12-23": 23,
-      "2026-12-21": 75,
-      "2027-01-12": 32,
-      "2027-01-13": 20,
-      "2026-12-28": 39,
-      "2027-01-05": 11
+      "2026-12-28": 1,
+      "2026-12-22": 52,
+      "2026-12-24": 34,
+      "2026-12-23": 33,
+      "2026-12-21": 233
      },
      "mapped": {
-      "2027-01-04": 74,
-      "2027-01-08": 34,
-      "2026-12-22": 81,
-      "2026-12-23": 23,
-      "2026-12-21": 75,
-      "2027-01-12": 32,
-      "2027-01-13": 20,
-      "2026-12-28": 39,
-      "2027-01-05": 11
+      "2026-12-28": 1,
+      "2026-12-22": 52,
+      "2026-12-24": 34,
+      "2026-12-23": 33,
+      "2026-12-21": 233
      },
      "invalid": {},
      "idDuplicates": {
-      "2026-12-21": 1,
-      "2027-01-05": 1
+      "2026-12-21": 1
      },
      "windowExcluded": {
-      "2027-01-04": 74,
-      "2027-01-08": 34,
-      "2027-01-12": 32,
-      "2027-01-13": 20,
-      "2026-12-28": 39,
-      "2027-01-05": 10
+      "2026-12-28": 1
      },
      "candidates": {
-      "2026-12-22": 81,
-      "2026-12-23": 23,
-      "2026-12-21": 74
+      "2026-12-22": 52,
+      "2026-12-24": 34,
+      "2026-12-23": 33,
+      "2026-12-21": 232
      },
      "output": {
-      "2026-12-21": 21,
-      "2026-12-22": 25,
-      "2026-12-23": 16
+      "2026-12-21": 35,
+      "2026-12-22": 11,
+      "2026-12-23": 10,
+      "2026-12-24": 26
      }
     },
     "mappingSources": {
-     "sidoPrefix": 389,
+     "sidoPrefix": 353,
      "sidoCode": 0,
      "courtFallback": 0,
      "unknown": 0
@@ -2776,10 +1986,9 @@
       "saleDates": {}
      },
      "duplicateId": {
-      "count": 2,
+      "count": 1,
       "saleDates": {
-       "2026-12-21": 1,
-       "2027-01-05": 1
+       "2026-12-21": 1
       }
      },
      "beforeOutputWindow": {
@@ -2787,14 +1996,9 @@
       "saleDates": {}
      },
      "afterOutputWindow": {
-      "count": 209,
+      "count": 1,
       "saleDates": {
-       "2027-01-04": 74,
-       "2027-01-08": 34,
-       "2027-01-12": 32,
-       "2027-01-13": 20,
-       "2026-12-28": 39,
-       "2027-01-05": 10
+       "2026-12-28": 1
       }
      },
      "scope": {
@@ -2806,17 +2010,147 @@
       "saleDates": {}
      },
      "cap": {
-      "count": 325,
+      "count": 270,
       "saleDates": {
-       "2027-01-04": 74,
-       "2027-01-08": 34,
+       "2026-12-28": 1,
+       "2026-12-22": 41,
+       "2026-12-23": 23,
+       "2026-12-24": 8,
+       "2026-12-21": 197
+      }
+     },
+     "other": {
+      "count": 0,
+      "saleDates": {}
+     }
+    }
+   },
+   "gyeongbuk": {
+    "stages": {
+     "receiveRaw": 487,
+     "dedup": 218,
+     "mapped": 218,
+     "invalid": 0,
+     "idDuplicates": 1,
+     "windowExcluded": 39,
+     "candidates": 178,
+     "output": 62
+    },
+    "saleDatesByStage": {
+     "receiveRaw": {
+      "2026-12-22": 199,
+      "2026-12-23": 57,
+      "2026-12-21": 149,
+      "2026-12-28": 82
+     },
+     "dedup": {
+      "2026-12-22": 81,
+      "2026-12-23": 23,
+      "2026-12-21": 75,
+      "2026-12-28": 39
+     },
+     "mapped": {
+      "2026-12-22": 81,
+      "2026-12-23": 23,
+      "2026-12-21": 75,
+      "2026-12-28": 39
+     },
+     "invalid": {},
+     "idDuplicates": {
+      "2026-12-21": 1
+     },
+     "windowExcluded": {
+      "2026-12-28": 39
+     },
+     "candidates": {
+      "2026-12-22": 81,
+      "2026-12-23": 23,
+      "2026-12-21": 74
+     },
+     "output": {
+      "2026-12-21": 21,
+      "2026-12-22": 25,
+      "2026-12-23": 16
+     }
+    },
+    "mappingSources": {
+     "sidoPrefix": 218,
+     "sidoCode": 0,
+     "courtFallback": 0,
+     "unknown": 0
+    },
+    "exclusionsByReason": {
+     "missingIdentity": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingPrice": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "failCount": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "priceContract": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingSaleDate": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "expiredSaleDate": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "unmappedRegion": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingDistrict": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "missingCourt": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "schemaInvalid": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "duplicateId": {
+      "count": 1,
+      "saleDates": {
+       "2026-12-21": 1
+      }
+     },
+     "beforeOutputWindow": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "afterOutputWindow": {
+      "count": 39,
+      "saleDates": {
+       "2026-12-28": 39
+      }
+     },
+     "scope": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "limit": {
+      "count": 0,
+      "saleDates": {}
+     },
+     "cap": {
+      "count": 155,
+      "saleDates": {
        "2026-12-21": 53,
        "2026-12-22": 56,
        "2026-12-23": 7,
-       "2027-01-12": 32,
-       "2027-01-13": 20,
-       "2026-12-28": 39,
-       "2027-01-05": 10
+       "2026-12-28": 39
       }
      },
      "other": {
@@ -2827,73 +2161,45 @@
    },
    "gyeongnam": {
     "stages": {
-     "receiveRaw": 1576,
-     "dedup": 683,
-     "mapped": 680,
-     "invalid": 3,
-     "idDuplicates": 12,
-     "windowExcluded": 432,
+     "receiveRaw": 966,
+     "dedup": 406,
+     "mapped": 405,
+     "invalid": 1,
+     "idDuplicates": 1,
+     "windowExcluded": 168,
      "candidates": 236,
      "output": 127
     },
     "saleDatesByStage": {
      "receiveRaw": {
-      "2026-12-30": 1,
-      "2027-01-04": 193,
-      "2026-12-29": 27,
       "2026-12-24": 60,
-      "2027-01-12": 11,
       "2026-12-23": 16,
       "2026-12-22": 93,
       "2026-12-21": 388,
-      "2026-12-28": 409,
-      "2027-01-08": 237,
-      "2027-01-07": 141
+      "2026-12-28": 409
      },
      "dedup": {
-      "2026-12-30": 1,
-      "2027-01-04": 65,
-      "2026-12-29": 17,
       "2026-12-24": 37,
-      "2027-01-12": 9,
       "2026-12-23": 12,
       "2026-12-22": 26,
       "2026-12-21": 161,
-      "2026-12-28": 170,
-      "2027-01-08": 106,
-      "2027-01-07": 79
+      "2026-12-28": 170
      },
      "mapped": {
-      "2026-12-30": 1,
-      "2027-01-04": 64,
-      "2026-12-29": 17,
       "2026-12-24": 37,
-      "2027-01-12": 9,
       "2026-12-23": 12,
       "2026-12-22": 26,
       "2026-12-21": 161,
-      "2026-12-28": 169,
-      "2027-01-08": 106,
-      "2027-01-07": 78
+      "2026-12-28": 169
      },
      "invalid": {
-      "2026-12-28": 1,
-      "2027-01-04": 1,
-      "2027-01-07": 1
+      "2026-12-28": 1
      },
      "idDuplicates": {
-      "2026-12-28": 2,
-      "2027-01-04": 3,
-      "2027-01-08": 7
+      "2026-12-28": 1
      },
      "windowExcluded": {
-      "2026-12-30": 1,
-      "2027-01-04": 61,
-      "2026-12-29": 17,
-      "2027-01-12": 9,
-      "2026-12-28": 167,
-      "2027-01-08": 99,
-      "2027-01-07": 78
+      "2026-12-28": 168
      },
      "candidates": {
       "2026-12-24": 37,
@@ -2909,7 +2215,7 @@
      }
     },
     "mappingSources": {
-     "sidoPrefix": 683,
+     "sidoPrefix": 406,
      "sidoCode": 0,
      "courtFallback": 0,
      "unknown": 0
@@ -2928,11 +2234,9 @@
       "saleDates": {}
      },
      "priceContract": {
-      "count": 3,
+      "count": 1,
       "saleDates": {
-       "2026-12-28": 1,
-       "2027-01-04": 1,
-       "2027-01-07": 1
+       "2026-12-28": 1
       }
      },
      "missingSaleDate": {
@@ -2960,11 +2264,9 @@
       "saleDates": {}
      },
      "duplicateId": {
-      "count": 12,
+      "count": 1,
       "saleDates": {
-       "2026-12-28": 2,
-       "2027-01-04": 3,
-       "2027-01-08": 7
+       "2026-12-28": 1
       }
      },
      "beforeOutputWindow": {
@@ -2972,15 +2274,9 @@
       "saleDates": {}
      },
      "afterOutputWindow": {
-      "count": 432,
+      "count": 168,
       "saleDates": {
-       "2026-12-30": 1,
-       "2027-01-04": 61,
-       "2026-12-29": 17,
-       "2027-01-12": 9,
-       "2026-12-28": 167,
-       "2027-01-08": 99,
-       "2027-01-07": 78
+       "2026-12-28": 168
       }
      },
      "scope": {
@@ -2992,19 +2288,13 @@
       "saleDates": {}
      },
      "cap": {
-      "count": 541,
+      "count": 277,
       "saleDates": {
-       "2026-12-30": 1,
-       "2027-01-04": 61,
-       "2026-12-29": 17,
-       "2027-01-12": 9,
        "2026-12-24": 9,
        "2026-12-23": 2,
        "2026-12-22": 18,
        "2026-12-21": 80,
-       "2026-12-28": 167,
-       "2027-01-08": 99,
-       "2027-01-07": 78
+       "2026-12-28": 168
       }
      },
      "other": {
@@ -3015,36 +2305,30 @@
    },
    "jeju": {
     "stages": {
-     "receiveRaw": 457,
-     "dedup": 251,
-     "mapped": 248,
-     "invalid": 3,
+     "receiveRaw": 189,
+     "dedup": 115,
+     "mapped": 114,
+     "invalid": 1,
      "idDuplicates": 0,
-     "windowExcluded": 134,
+     "windowExcluded": 0,
      "candidates": 114,
      "output": 13
     },
     "saleDatesByStage": {
      "receiveRaw": {
-      "2027-01-05": 268,
       "2026-12-22": 189
      },
      "dedup": {
-      "2027-01-05": 136,
       "2026-12-22": 115
      },
      "mapped": {
-      "2027-01-05": 134,
       "2026-12-22": 114
      },
      "invalid": {
-      "2026-12-22": 1,
-      "2027-01-05": 2
+      "2026-12-22": 1
      },
      "idDuplicates": {},
-     "windowExcluded": {
-      "2027-01-05": 134
-     },
+     "windowExcluded": {},
      "candidates": {
       "2026-12-22": 114
      },
@@ -3053,7 +2337,7 @@
      }
     },
     "mappingSources": {
-     "sidoPrefix": 251,
+     "sidoPrefix": 115,
      "sidoCode": 0,
      "courtFallback": 0,
      "unknown": 0
@@ -3072,10 +2356,9 @@
       "saleDates": {}
      },
      "priceContract": {
-      "count": 3,
+      "count": 1,
       "saleDates": {
-       "2026-12-22": 1,
-       "2027-01-05": 2
+       "2026-12-22": 1
       }
      },
      "missingSaleDate": {
@@ -3111,10 +2394,8 @@
       "saleDates": {}
      },
      "afterOutputWindow": {
-      "count": 134,
-      "saleDates": {
-       "2027-01-05": 134
-      }
+      "count": 0,
+      "saleDates": {}
      },
      "scope": {
       "count": 0,
@@ -3125,9 +2406,8 @@
       "saleDates": {}
      },
      "cap": {
-      "count": 235,
+      "count": 101,
       "saleDates": {
-       "2027-01-05": 134,
        "2026-12-22": 101
       }
      },
@@ -3139,10 +2419,10 @@
    },
    "unknown": {
     "stages": {
-     "receiveRaw": 19,
-     "dedup": 19,
+     "receiveRaw": 10,
+     "dedup": 10,
      "mapped": 0,
-     "invalid": 19,
+     "invalid": 10,
      "idDuplicates": 0,
      "windowExcluded": 0,
      "candidates": 0,
@@ -3152,33 +2432,18 @@
      "receiveRaw": {
       "2026-12-21": 8,
       "2026-12-28": 1,
-      "2027-01-04": 3,
-      "2027-01-18": 1,
-      "2027-01-11": 1,
-      "2026-12-22": 1,
-      "2026-12-31": 1,
-      "2026-12-29": 3
+      "2026-12-22": 1
      },
      "dedup": {
       "2026-12-21": 8,
       "2026-12-28": 1,
-      "2027-01-04": 3,
-      "2027-01-18": 1,
-      "2027-01-11": 1,
-      "2026-12-22": 1,
-      "2026-12-31": 1,
-      "2026-12-29": 3
+      "2026-12-22": 1
      },
      "mapped": {},
      "invalid": {
       "2026-12-21": 8,
       "2026-12-28": 1,
-      "2027-01-04": 3,
-      "2027-01-18": 1,
-      "2027-01-11": 1,
-      "2026-12-22": 1,
-      "2026-12-31": 1,
-      "2026-12-29": 3
+      "2026-12-22": 1
      },
      "idDuplicates": {},
      "windowExcluded": {},
@@ -3189,7 +2454,7 @@
      "sidoPrefix": 0,
      "sidoCode": 0,
      "courtFallback": 0,
-     "unknown": 19
+     "unknown": 10
     },
     "exclusionsByReason": {
      "missingIdentity": {
@@ -3217,16 +2482,11 @@
       "saleDates": {}
      },
      "unmappedRegion": {
-      "count": 19,
+      "count": 10,
       "saleDates": {
        "2026-12-21": 8,
        "2026-12-28": 1,
-       "2027-01-04": 3,
-       "2027-01-18": 1,
-       "2027-01-11": 1,
-       "2026-12-22": 1,
-       "2026-12-31": 1,
-       "2026-12-29": 3
+       "2026-12-22": 1
       }
      },
      "missingDistrict": {
@@ -3275,9 +2535,9 @@
  },
  "collectionCompleteness": {
   "complete": true,
-  "totalCnt": 13348,
-  "received": 13348,
-  "pageCount": 334,
+  "totalCnt": 6456,
+  "received": 6456,
+  "pageCount": 162,
   "retries": 0,
   "rejectedRows": 0
  }

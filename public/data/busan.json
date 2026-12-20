@@ -18,7 +18,7 @@
   "courtRoom": "제203호법정",
   "deposit": 136725700,
   "depositRate": 10,
-  "depositSource": "observed",
+  "depositSource": "estimated",
   "areaBuilding": 4959,
   "areaLand": null,
   "photoUrl": null,
@@ -195,34 +195,39 @@
   "courtRoom": "제203호법정",
   "deposit": 25162500,
   "depositRate": 10,
-  "depositSource": "observed",
+  "depositSource": "estimated",
   "areaBuilding": 233.1551,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-03-30",
+    "date": "2026-06-29",
+    "minPrice": 1048000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-03",
     "minPrice": 1048000000,
     "result": "유찰"
    },
    {
-    "date": "2026-07-20",
-    "minPrice": 733600000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-31",
-    "minPrice": 513520000,
+    "date": "2026-09-07",
+    "minPrice": 733600146,
     "result": "유찰"
    },
    {
     "date": "2026-10-12",
-    "minPrice": 359464000,
+    "minPrice": 513520204,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-16",
+    "minPrice": 359464214,
     "result": "유찰"
    }
   ],
-  "historySource": "observed",
+  "historySource": "estimated",
   "specialNote": null
  },
  {
@@ -244,34 +249,39 @@
   "courtRoom": "제203호법정",
   "deposit": 20432500,
   "depositRate": 10,
-  "depositSource": "observed",
+  "depositSource": "estimated",
   "areaBuilding": 189.2761,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-03-30",
+    "date": "2026-06-29",
+    "minPrice": 851000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-03",
     "minPrice": 851000000,
     "result": "유찰"
    },
    {
-    "date": "2026-07-20",
-    "minPrice": 595700000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-31",
-    "minPrice": 416990000,
+    "date": "2026-09-07",
+    "minPrice": 595699927,
     "result": "유찰"
    },
    {
     "date": "2026-10-12",
-    "minPrice": 291893000,
+    "minPrice": 416989898,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-16",
+    "minPrice": 291892893,
     "result": "유찰"
    }
   ],
-  "historySource": "observed",
+  "historySource": "estimated",
   "specialNote": null
  },
  {
