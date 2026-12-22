@@ -1512,55 +1512,6 @@
   "specialNote": "농지취득자격증명 필요"
  },
  {
-  "id": "jeonbuk-2025타경31112-2",
-  "court": "전주지방법원",
-  "courtCode": "B000520",
-  "caseNo": "2025타경31112",
-  "itemNo": "2",
-  "category": "단독다가구",
-  "address": "전북특별자치도 완주군 구이면 광곡리 451",
-  "region": "전북",
-  "district": "완주군",
-  "appraisalPrice": 228994200,
-  "minPrice": 78545000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-28",
-  "saleTime": "10:00",
-  "courtRoom": "제101호법정",
-  "deposit": 7854500,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 687,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-10",
-    "minPrice": 228994200,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 228994200,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-19",
-    "minPrice": 160295933,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 112207148,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-일괄매각. 제시외 건물(보일러실, 창고, 화장실) 포함 -목록2 일부 도로로 이용 중 -목록3은 지번 451번지에 소재"
- },
- {
   "id": "jeonbuk-2025타경31224-1",
   "court": "전주지방법원",
   "courtCode": "B000520",
@@ -2129,55 +2080,6 @@
   ],
   "historySource": "estimated",
   "specialNote": null
- },
- {
-  "id": "jeonbuk-2025타경31926-1",
-  "court": "전주지방법원",
-  "courtCode": "B000520",
-  "caseNo": "2025타경31926",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "전북특별자치도 전주시 완산구 평화동1가 산54",
-  "region": "전북",
-  "district": "전주시 완산구",
-  "appraisalPrice": 685767290,
-  "minPrice": 232632000,
-  "priceRatio": 0.3392,
-  "failCount": 3,
-  "saleDate": "2026-12-28",
-  "saleTime": "10:00",
-  "courtRoom": "제101호법정",
-  "deposit": 23263200,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 3633,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-10",
-    "minPrice": 685767290,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 685767290,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-19",
-    "minPrice": 478271309,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 333558407,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "일괄매각. 제시외 수목 포함 분묘 2기가 소재함"
  },
  {
   "id": "jeonbuk-2025타경31968-1",
