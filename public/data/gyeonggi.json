@@ -1,1376 +1,5 @@
 [
  {
-  "id": "gyeonggi-2024타경1642-1",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2024타경1642",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경기도 평택시 포승읍 방림리 358",
-  "region": "경기",
-  "district": "평택시",
-  "appraisalPrice": 1136550000,
-  "minPrice": 172323170,
-  "priceRatio": 0.1516,
-  "failCount": 5,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 17232400,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 902,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-25",
-    "minPrice": 1136550000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-29",
-    "minPrice": 1136550000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 779362620,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 534429715,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 366472696,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 251300093,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "지상 소재 수목(활잡목)은 토지가액에 포함하여 매각. 지상 소재 제시외 건물(목조 슬레이트지붕 단층 주택 약 58㎡)은 매각제외. 최저매각가격은 제시외 건물 소재로 인하여 제한받는 가격임. 공부상 지목은 '대'이나, 현황은 '자연림, 도로, 주거지'상태임."
- },
- {
-  "id": "gyeonggi-2024타경4665-1",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2024타경4665",
-  "itemNo": "1",
-  "category": "오피스텔",
-  "address": "경기도 평택시 고덕갈평6길 23 5층520호 (고덕동,서정타워2차)",
-  "region": "경기",
-  "district": "평택시",
-  "appraisalPrice": 225000000,
-  "minPrice": 54022500,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 5402300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 225000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 225000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 157500000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 110250000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 77175000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "gyeonggi-2024타경4665-2",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2024타경4665",
-  "itemNo": "2",
-  "category": "오피스텔",
-  "address": "경기도 평택시 고덕갈평6길 23 5층521호 (고덕동,서정타워2차)",
-  "region": "경기",
-  "district": "평택시",
-  "appraisalPrice": 225000000,
-  "minPrice": 54022500,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 5402300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 225000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 225000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 157500000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 110250000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 77175000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "gyeonggi-2024타경51303-2",
-  "court": "수원지방법원",
-  "courtCode": "B000250",
-  "caseNo": "2024타경51303",
-  "itemNo": "2",
-  "category": "토지",
-  "address": "경기도 화성시 정남면 백리 산67-10",
-  "region": "경기",
-  "district": "화성시",
-  "appraisalPrice": 14115000,
-  "minPrice": 2372000,
-  "priceRatio": 0.168,
-  "failCount": 5,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "광교신청사제101호법정",
-  "deposit": 237200,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 20067,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-25",
-    "minPrice": 14115000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-29",
-    "minPrice": 14115000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 9880243,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 6915991,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 4841068,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 3388659,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1. 지분매각, 공유자 우선매수신고 제한 있음(우선매수신청을 한 공유자는 당해 매각기일 종결 전까지 보증금을 제공하여야 하며, 매수신청권리를 행사하지 않은 경우에는 차회 기일부터는 우선권이 없음). 2. 분묘소재여부는 불분명함."
- },
- {
-  "id": "gyeonggi-2024타경56130-1",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2024타경56130",
-  "itemNo": "1",
-  "category": "다세대",
-  "address": "경기도 안성시 공도읍 산책길 33 1동 5층502호 (산에들에)",
-  "region": "경기",
-  "district": "안성시",
-  "appraisalPrice": 157000000,
-  "minPrice": 2173070,
-  "priceRatio": 0.0138,
-  "failCount": 12,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 217400,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2025-09-22",
-    "minPrice": 157000000,
-    "result": "신건"
-   },
-   {
-    "date": "2025-10-27",
-    "minPrice": 157000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2025-12-01",
-    "minPrice": 109899949,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-01-05",
-    "minPrice": 76929929,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-02-09",
-    "minPrice": 53850925,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-03-16",
-    "minPrice": 37695630,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-04-20",
-    "minPrice": 26386929,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-05-25",
-    "minPrice": 18470842,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-06-29",
-    "minPrice": 12929583,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 9050704,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 6335490,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 4434841,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 3104387,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "gyeonggi-2024타경91141-1",
-  "court": "수원지방법원",
-  "courtCode": "B000250",
-  "caseNo": "2024타경91141",
-  "itemNo": "1",
-  "category": "오피스텔",
-  "address": "경기도 수원시 권선구 서수원로 361 1층111호 (호매실동,에이스에비뉴더퍼스트)",
-  "region": "경기",
-  "district": "수원시 권선구",
-  "appraisalPrice": 1130000000,
-  "minPrice": 189919000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "광교신청사제101호법정",
-  "deposit": 18991900,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-25",
-    "minPrice": 1130000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-29",
-    "minPrice": 1130000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 790999917,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 553699883,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 387589878,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 271312886,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "재매각임. 매수신청보증금 최저매각가격의 20%"
- },
- {
-  "id": "gyeonggi-2025타경1002-1",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2025타경1002",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "경기도 평택시 모곡동 447-1 평택마제스트타워 3층305호",
-  "region": "경기",
-  "district": "평택시",
-  "appraisalPrice": 183000000,
-  "minPrice": 43938300,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 4393900,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 42,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 183000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 183000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 128100000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 89670000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 62769000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "gyeonggi-2025타경1101-1",
-  "court": "수원지방법원",
-  "courtCode": "B000250",
-  "caseNo": "2025타경1101",
-  "itemNo": "1",
-  "category": "오피스텔",
-  "address": "경기도 수원시 권선구 호매실동 1401 호매실중앙파크뷰주건축물제1동 5층504호",
-  "region": "경기",
-  "district": "수원시 권선구",
-  "appraisalPrice": 479000000,
-  "minPrice": 115007000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "광교신청사제101호법정",
-  "deposit": 11500700,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 68.25,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 479000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 479000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 335299344,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 234709082,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 164296036,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "공부상 용도 교육연구시설(학원)이며, 현황 'ART BLANC 미술학원'으로 이용중임."
- },
- {
-  "id": "gyeonggi-2025타경1101-2",
-  "court": "수원지방법원",
-  "courtCode": "B000250",
-  "caseNo": "2025타경1101",
-  "itemNo": "2",
-  "category": "오피스텔",
-  "address": "경기도 수원시 권선구 호매실동 1401 호매실중앙파크뷰주건축물제1동 5층505호",
-  "region": "경기",
-  "district": "수원시 권선구",
-  "appraisalPrice": 479000000,
-  "minPrice": 115007000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "광교신청사제101호법정",
-  "deposit": 11500700,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 68.25,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 479000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 479000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 335299344,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 234709082,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 164296036,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "공부상 용도 교육연구시설(학원)이며, 현황 '믹스짐 필라테스'로 이용중임."
- },
- {
-  "id": "gyeonggi-2025타경1101-3",
-  "court": "수원지방법원",
-  "courtCode": "B000250",
-  "caseNo": "2025타경1101",
-  "itemNo": "3",
-  "category": "오피스텔",
-  "address": "경기도 수원시 권선구 호매실동 1401 호매실중앙파크뷰주건축물제1동 5층521호",
-  "region": "경기",
-  "district": "수원시 권선구",
-  "appraisalPrice": 554000000,
-  "minPrice": 133015000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "광교신청사제101호법정",
-  "deposit": 13301500,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 75.98,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 554000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 554000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 387799708,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 271459592,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 190021571,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "공부상 용도 교육연구시설(학원)이며, 현황 '버나폰 보청기'로 이용중임."
- },
- {
-  "id": "gyeonggi-2025타경1200-7",
-  "court": "수원지방법원",
-  "courtCode": "B000250",
-  "caseNo": "2025타경1200",
-  "itemNo": "7",
-  "category": "다세대",
-  "address": "경기도 화성시 병점동 833-1 3층302호",
-  "region": "경기",
-  "district": "화성시",
-  "appraisalPrice": 120000000,
-  "minPrice": 28812000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "광교신청사제101호법정",
-  "deposit": 2881200,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 22.548,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 120000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 120000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 84000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 58800000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 41160000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "gyeonggi-2025타경41597-1",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2025타경41597",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경기도 평택시 현덕면 도대리 123-4",
-  "region": "경기",
-  "district": "평택시",
-  "appraisalPrice": 60009000,
-  "minPrice": 10085700,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 1008600,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 282,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-25",
-    "minPrice": 60009000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-29",
-    "minPrice": 60009000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 42006289,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 29404395,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 20583072,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 14408146,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "지분매각. 공유자의 우선매수청구는 1회로 제한함(공유자가 우선매수권을 행사하여 매수신고를 한 후 매각기일 종결 고지 전까지 보증금을 납부하지 아니하면 그 공유자는 이후의 매각기일에서는 우선매수권을 행사할 수 없음). 지상 임목은 토지가액에 포함하여 매각. 공부상 지목은 '임야'이나, 현황은 '임야, 전, 도로'로 이용중임."
- },
- {
-  "id": "gyeonggi-2025타경41597-2",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2025타경41597",
-  "itemNo": "2",
-  "category": "토지",
-  "address": "경기도 평택시 현덕면 도대리 산42-5",
-  "region": "경기",
-  "district": "평택시",
-  "appraisalPrice": 111108000,
-  "minPrice": 18673910,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 1867400,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 591,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-25",
-    "minPrice": 111108000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-29",
-    "minPrice": 111108000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 77775590,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 54442907,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 38110030,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 26677018,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "지상 임목은 토지가액에 포함하여 매각."
- },
- {
-  "id": "gyeonggi-2025타경41874-1",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2025타경41874",
-  "itemNo": "1",
-  "category": "상가",
-  "address": "경기도 평택시 비전동 994 용진프라자주건축물제1동 1층111호",
-  "region": "경기",
-  "district": "평택시",
-  "appraisalPrice": 368000000,
-  "minPrice": 61849760,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 6185000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 42,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-25",
-    "minPrice": 368000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-29",
-    "minPrice": 368000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 257600000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 180320000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 126224000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 88356800,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "경계구분 없이 인접 구분상가(제104호~제111호)와 일체로 이용되고 있음. 신청채권자가 2026.04.23.자 복원이 용이하다는 취지의 보정서를 제출함."
- },
- {
-  "id": "gyeonggi-2025타경42505-1",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2025타경42505",
-  "itemNo": "1",
-  "category": "아파트",
-  "address": "경기도 안성시 중리동 616 동광아파트 101동 15층1504호",
-  "region": "경기",
-  "district": "안성시",
-  "appraisalPrice": 160000000,
-  "minPrice": 38416000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 3841600,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 84.927,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 160000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 160000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 112000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 78400000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 54880000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "gyeonggi-2025타경42599-1",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2025타경42599",
-  "itemNo": "1",
-  "category": "오피스텔",
-  "address": "경기도 평택시 비전동 994 용진프라자주건축물제1동 1층106호",
-  "region": "경기",
-  "district": "평택시",
-  "appraisalPrice": 375000000,
-  "minPrice": 63026250,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 6302700,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 42,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-25",
-    "minPrice": 375000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-29",
-    "minPrice": 375000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 262500000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 183750000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 128625000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 90037500,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "gyeonggi-2025타경42714-1",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2025타경42714",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경기도 평택시 서탄면 마두리 43-6",
-  "region": "경기",
-  "district": "평택시",
-  "appraisalPrice": 247888440,
-  "minPrice": 59518010,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 5951900,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 10083,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 247888440,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 247888440,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 173521905,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 121465331,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 85025730,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "일괄매각. 목록1 분묘 수기 소재, 지상 소재 제시외 주택 및 창고(경량철골조 판넬지붕 약55㎡), 컨테이너박스 창고(약18㎡) 및 철파이프조 천막 지붕 창고(약40㎡)는 매각제외. 최저매각가격은 분묘 및 제시외 건물 소재로 인하여 제한받는 가격임. 공부상 지목은 '임야'이나, 현황은 '전' 등으로 이용중임. 목록2 농지취득자격증명 요함(미제출시 보증금 미반환). 목록1~3 지분매각. 공유자의 우선매수청구는 1회로 제한함(공유자가 우선매수권을 행사하여 매수신고를 한 후 매각기일 종결 고지 전까지 보증금을 납부하지 아니하면 그 공유자는 이후의 매각기일에서는 우선매수권을 행사할 수 없음)."
- },
- {
-  "id": "gyeonggi-2025타경43164-1",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2025타경43164",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경기도 평택시 청북읍 고렴리 5-1",
-  "region": "경기",
-  "district": "평택시",
-  "appraisalPrice": 54165000,
-  "minPrice": 13005010,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 1300600,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 695,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 54165000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 54165000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 37915495,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 26540843,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 18578588,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "일괄매각. 농지취득자격증명 요함(미제출시 보증금 미반환). 지분매각. 공유자의 우선매수청구는 1회로 제한함(공유자가 우선매수권을 행사하여 매수신고를 한 후 매각기일 종결 고지 전까지 보증금을 납부하지 아니하면 그 공유자는 이후의 매각기일에서는 우선매수권을 행사할 수 없음). 지상 활잡목은 지분비율로 토지가액에 포함하여 매각."
- },
- {
-  "id": "gyeonggi-2025타경43164-2",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2025타경43164",
-  "itemNo": "2",
-  "category": "토지",
-  "address": "경기도 평택시 청북읍 고렴리 산47-3",
-  "region": "경기",
-  "district": "평택시",
-  "appraisalPrice": 1039500,
-  "minPrice": 249570,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 25000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 99,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 1039500,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 1039500,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 727640,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 509341,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 356534,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "지분매각. 공유자의 우선매수청구는 1회로 제한함(공유자가 우선매수권을 행사하여 매수신고를 한 후 매각기일 종결 고지 전까지 보증금을 납부하지 아니하면 그 공유자는 이후의 매각기일에서는 우선매수권을 행사할 수 없음). 지상 활잡목은 지분비율로 토지가액에 포함하여 매각. 분묘 2기 소재."
- },
- {
-  "id": "gyeonggi-2025타경43175-1",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2025타경43175",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경기도 안성시 죽산면 칠장리 산82-28",
-  "region": "경기",
-  "district": "안성시",
-  "appraisalPrice": 291431000,
-  "minPrice": 69972580,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 6997300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 41633,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 291431000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 291431000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 204001698,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 142801187,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 99960830,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "지상 수목(소나무 및 활잡목)은 토지가액에 포함하여 매각. 맹지."
- },
- {
-  "id": "gyeonggi-2025타경51706-1",
-  "court": "수원지방법원",
-  "courtCode": "B000250",
-  "caseNo": "2025타경51706",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경기도 용인시 기흥구 공세동 142-5",
-  "region": "경기",
-  "district": "용인시 기흥구",
-  "appraisalPrice": 604944000,
-  "minPrice": 145246000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "광교신청사제101호법정",
-  "deposit": 14524600,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 306,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 604944000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 604944000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 423460031,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 296421484,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 207494662,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1. 일괄매각 2. 물건 1 은 공부상 답이나 건축허가지이고, 주거나지 상태임. 3. 물건 1 지상의 옹벽 등 토지의 부합물은 토지에 포함하여 감정평가됨. 4. 물건 2, 3 도로는 지분매각임."
- },
- {
-  "id": "gyeonggi-2025타경56116-1",
-  "court": "수원지방법원",
-  "courtCode": "B000250",
-  "caseNo": "2025타경56116",
-  "itemNo": "1",
-  "category": "상가",
-  "address": "경기도 화성시 오산동 982-1 이너매스여울숲 1층113호",
-  "region": "경기",
-  "district": "화성시",
-  "appraisalPrice": 1281000000,
-  "minPrice": 307568000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "광교신청사제101호법정",
-  "deposit": 30756800,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 43.2,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 1281000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 1281000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 896699927,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 627689898,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 439382893,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "gyeonggi-2025타경56116-3",
-  "court": "수원지방법원",
-  "courtCode": "B000250",
-  "caseNo": "2025타경56116",
-  "itemNo": "3",
-  "category": "상가",
-  "address": "경기도 화성시 오산동 982-1 이너매스여울숲 1층115호",
-  "region": "경기",
-  "district": "화성시",
-  "appraisalPrice": 979000000,
-  "minPrice": 235057000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "광교신청사제101호법정",
-  "deposit": 23505700,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 33.03,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 979000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 979000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 685299344,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 479709082,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 335796036,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "gyeonggi-2025타경756-1",
-  "court": "평택지원",
-  "courtCode": "B000253",
-  "caseNo": "2025타경756",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경기도 평택시 이충동 577-2",
-  "region": "경기",
-  "district": "평택시",
-  "appraisalPrice": 442519000,
-  "minPrice": 106248800,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-21",
-  "saleTime": "10:00",
-  "courtRoom": "1층경매법정",
-  "deposit": 10624900,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 529,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-29",
-    "minPrice": 442519000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-03",
-    "minPrice": 442519000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-07",
-    "minPrice": 309763291,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-12",
-    "minPrice": 216834298,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-16",
-    "minPrice": 151784004,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "일괄매각. 목록1 농지취득자격증명 요함(미제출시 보증금 미반환). 목록1 공부상 지목은 '전'이나, 현황은 '임야, 묵전'상태임. 목록1 지적도상 도로에 접해있으나, 현황은 '맹지'상태임. 목록2 지적 및 현황은 '맹지'상태임."
- },
- {
   "id": "gyeonggi-2022타경56861-1",
   "court": "수원지방법원",
   "courtCode": "B000250",
@@ -4038,6 +2667,60 @@
   "specialNote": null
  },
  {
+  "id": "gyeonggi-2025타경3408-1",
+  "court": "남양주지원",
+  "courtCode": "B214804",
+  "caseNo": "2025타경3408",
+  "itemNo": "1",
+  "category": "오피스텔",
+  "address": "경기도 남양주시 다산동 6192-1 힐스테이트지금디포레 주건축물제1동 3층3311호",
+  "region": "경기",
+  "district": "남양주시",
+  "appraisalPrice": 667000000,
+  "minPrice": 160147000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-22",
+  "saleTime": "10:30",
+  "courtRoom": "제101호경매법정",
+  "deposit": 16014700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 35.76,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-30",
+    "minPrice": 667000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-04",
+    "minPrice": 667000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-08",
+    "minPrice": 466900219,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-13",
+    "minPrice": 326830306,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-17",
+    "minPrice": 228781321,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
   "id": "gyeonggi-2025타경34499-1",
   "court": "부천지원",
   "courtCode": "B000241",
@@ -4164,6 +2847,114 @@
   ],
   "historySource": "estimated",
   "specialNote": "집합건축물대장상 용도는 일반음식점이나 현황 공실임"
+ },
+ {
+  "id": "gyeonggi-2025타경34612-1",
+  "court": "부천지원",
+  "courtCode": "B000241",
+  "caseNo": "2025타경34612",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "경기도 부천시 오정구 오정동 568-8 거성맨션17차 2층201호",
+  "region": "경기",
+  "district": "부천시 오정구",
+  "appraisalPrice": 145000000,
+  "minPrice": 34815000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-22",
+  "saleTime": "10:00",
+  "courtRoom": "별관122호법정",
+  "deposit": 3481500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 33.79,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-30",
+    "minPrice": 145000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-04",
+    "minPrice": 145000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-08",
+    "minPrice": 101500364,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-13",
+    "minPrice": 71050510,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-17",
+    "minPrice": 49735536,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "gyeonggi-2025타경34718-1",
+  "court": "부천지원",
+  "courtCode": "B000241",
+  "caseNo": "2025타경34718",
+  "itemNo": "1",
+  "category": "오피스텔",
+  "address": "경기도 김포시 구래동 6878-7 중일라크리움 14층1416호",
+  "region": "경기",
+  "district": "김포시",
+  "appraisalPrice": 121000000,
+  "minPrice": 29052000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-22",
+  "saleTime": "10:00",
+  "courtRoom": "별관122호법정",
+  "deposit": 2905200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 21.273,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-30",
+    "minPrice": 121000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-04",
+    "minPrice": 121000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-08",
+    "minPrice": 84699927,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-13",
+    "minPrice": 59289898,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-17",
+    "minPrice": 41502893,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
  },
  {
   "id": "gyeonggi-2025타경34828-1",
@@ -4341,6 +3132,60 @@
    {
     "date": "2026-11-17",
     "minPrice": 49221243,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "gyeonggi-2025타경35318-1",
+  "court": "부천지원",
+  "courtCode": "B000241",
+  "caseNo": "2025타경35318",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "경기도 부천시 원미구 중동 900-7 엘리타운 5층503호",
+  "region": "경기",
+  "district": "부천시 원미구",
+  "appraisalPrice": 291000000,
+  "minPrice": 69869000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-22",
+  "saleTime": "10:00",
+  "courtRoom": "별관122호법정",
+  "deposit": 6986900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 49.38,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-30",
+    "minPrice": 291000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-04",
+    "minPrice": 291000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-08",
+    "minPrice": 203699927,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-13",
+    "minPrice": 142589898,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-17",
+    "minPrice": 99812893,
     "result": "유찰"
    }
   ],
@@ -6211,65 +5056,6 @@
   ],
   "historySource": "estimated",
   "specialNote": null
- },
- {
-  "id": "gyeonggi-2025타경61045-2",
-  "court": "고양지원",
-  "courtCode": "B214807",
-  "caseNo": "2025타경61045",
-  "itemNo": "2",
-  "category": "토지",
-  "address": "경기도 파주시 파주읍 향양리 175",
-  "region": "경기",
-  "district": "파주시",
-  "appraisalPrice": 930885000,
-  "minPrice": 156450000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-22",
-  "saleTime": "10:00",
-  "courtRoom": "제101호입찰법정",
-  "deposit": 15645000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 3435,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-26",
-    "minPrice": 930885000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-30",
-    "minPrice": 930885000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-04",
-    "minPrice": 651616300,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-08",
-    "minPrice": 456129170,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-13",
-    "minPrice": 319288851,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-17",
-    "minPrice": 223501098,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1. 공부상 '전'이나 현황 '휴경지'로 보임 2. 농지취득자격증명 제출요(미제출시 보증금 미반환)"
  },
  {
   "id": "gyeonggi-2025타경624-1",
@@ -11380,65 +10166,6 @@
   "specialNote": null
  },
  {
-  "id": "gyeonggi-2025타경6970-1",
-  "court": "고양지원",
-  "courtCode": "B214807",
-  "caseNo": "2025타경6970",
-  "itemNo": "1",
-  "category": "다세대",
-  "address": "경기도 파주시 탄현면 대동리 106-10 101동 3층209호",
-  "region": "경기",
-  "district": "파주시",
-  "appraisalPrice": 469000000,
-  "minPrice": 78825000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-23",
-  "saleTime": "10:00",
-  "courtRoom": "제101호입찰법정",
-  "deposit": 7882500,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 3,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-05-27",
-    "minPrice": 469000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-07-01",
-    "minPrice": 469000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-05",
-    "minPrice": 328300142,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-09",
-    "minPrice": 229810198,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-14",
-    "minPrice": 160867208,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-18",
-    "minPrice": 112607094,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1. 복층구조의 연립주택으로 이용중(감정서의 내부구조도 참조) 2. LPG에 의한 개별난방임 3. 특별매각조건 매수신청보증금 최저매각가격의 20%"
- },
- {
   "id": "gyeonggi-2025타경70750-1",
   "court": "남양주지원",
   "courtCode": "B214804",
@@ -13766,55 +12493,6 @@
   "specialNote": "아파트내 상가건물로 공부상 213동이나 현장에는 표시가 없고, 102호라는 명패도 없음"
  },
  {
-  "id": "gyeonggi-2026타경89-1",
-  "court": "의정부지방법원",
-  "courtCode": "B000214",
-  "caseNo": "2026타경89",
-  "itemNo": "1",
-  "category": "다세대",
-  "address": "경기도 포천시 어룡동 195-10 엘리시아 104동 3층302호",
-  "region": "경기",
-  "district": "포천시",
-  "appraisalPrice": 121000000,
-  "minPrice": 41503000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-23",
-  "saleTime": "10:30",
-  "courtRoom": "제6호법정(제2별관101호)",
-  "deposit": 4150300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 48.86,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-05",
-    "minPrice": 121000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-09",
-    "minPrice": 121000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-14",
-    "minPrice": 84700000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-18",
-    "minPrice": 59290000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
   "id": "gyeonggi-2023타경71704-1",
   "court": "남양주지원",
   "courtCode": "B214804",
@@ -14553,6 +13231,50 @@
   "specialNote": "일괄매각 목록2-농지취득자격증명 제출요(미제출시 매수보증금 미반환)"
  },
  {
+  "id": "gyeonggi-2025타경2138-1",
+  "court": "고양지원",
+  "courtCode": "B214807",
+  "caseNo": "2025타경2138",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경기도 파주시 광탄면 창만리 198",
+  "region": "경기",
+  "district": "파주시",
+  "appraisalPrice": 600512000,
+  "minPrice": 287564000,
+  "priceRatio": 0.4789,
+  "failCount": 2,
+  "saleDate": "2026-12-24",
+  "saleTime": "10:00",
+  "courtRoom": "고양지원제101호입찰법정",
+  "deposit": 28756400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 3412,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-09-10",
+    "minPrice": 600512000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-10-15",
+    "minPrice": 600512000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-19",
+    "minPrice": 415554609,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "1. 연고미상의 분묘 2기 소재함. 최저매각가격은 분묘 소재로 인하여 제한받는 가격임. 2. 농지취득자격증명을 제출하여야 함.(매각결정기일까지 농지취득자격증명 미제출시 보증금을 매각대금으로 산입함)"
+ },
+ {
   "id": "gyeonggi-2025타경3354-1",
   "court": "남양주지원",
   "courtCode": "B214804",
@@ -15032,114 +13754,6 @@
   ],
   "historySource": "estimated",
   "specialNote": null
- },
- {
-  "id": "gyeonggi-2025타경52166-1",
-  "court": "안산지원",
-  "courtCode": "B250826",
-  "caseNo": "2025타경52166",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경기도 시흥시 조남동 306-462",
-  "region": "경기",
-  "district": "시흥시",
-  "appraisalPrice": 342125000,
-  "minPrice": 82143000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:30",
-  "courtRoom": "본관1층경매법정",
-  "deposit": 8214300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 4025,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-07-02",
-    "minPrice": 342125000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-06",
-    "minPrice": 342125000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 239486616,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 167640013,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 117347576,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "gyeonggi-2025타경52166-2",
-  "court": "안산지원",
-  "courtCode": "B250826",
-  "caseNo": "2025타경52166",
-  "itemNo": "2",
-  "category": "토지",
-  "address": "경기도 시흥시 조남동 306-384",
-  "region": "경기",
-  "district": "시흥시",
-  "appraisalPrice": 262128000,
-  "minPrice": 50547000,
-  "priceRatio": 0.1928,
-  "failCount": 4,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:30",
-  "courtRoom": "본관1층경매법정",
-  "deposit": 5054700,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 2064,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-07-02",
-    "minPrice": 262128000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-06",
-    "minPrice": 262128000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 173703635,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 115107706,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 76278104,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "토지 지상에 소재하는 연고미상의 분묘에 대한 분묘기지권의 성립여부는 불명 최저매각가격은 분묘의 소재로 인하여 제한받는 가격임(별첨 사실조회회신 참조)"
  },
  {
   "id": "gyeonggi-2025타경52561-1",
