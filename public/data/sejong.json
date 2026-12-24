@@ -1,47 +1,254 @@
 [
  {
-  "id": "sejong-2024타경101261-1",
+  "id": "sejong-2025타경3765-1",
   "court": "대전지방법원",
   "courtCode": "B000280",
-  "caseNo": "2024타경101261",
+  "caseNo": "2025타경3765",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "세종특별자치시 장군면 대교리 산6-26",
+  "region": "세종",
+  "district": "장군면",
+  "appraisalPrice": 4770714590,
+  "minPrice": 1636355000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2026-12-31",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 163635500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 12615,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-13",
+    "minPrice": 4770714590,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-17",
+    "minPrice": 4770714590,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-22",
+    "minPrice": 3339500142,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-26",
+    "minPrice": 2337650050,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각. 목록5 내지 13은 지분 매각임. 목록1은 분묘의 소재여부가 불분명함. 목록1, 3, 4의 수목 등은 토지감정평가에 포함됨. 목록3, 4는 공부상 지목이 \"대\"이나, 현황은 자연림 상태임. 목록5는 전체면적이, 목록6은 일부 면적이 하천법에 따른 \"하천구역\"에 저촉되는 바, 이를 고려하여 감정평가함. 목록7은 둘 이상의 용도지역에 걸쳐있는 토지이나, 계획관리지역의 면적 비율이 현저하게 낮아 주된 용도지역인 보전관리지역을 기준으로 감정평가함."
+ },
+ {
+  "id": "sejong-2025타경3817-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경3817",
+  "itemNo": "1",
+  "category": "상가",
+  "address": "세종특별자치시 보람동 705 강남프라자 3층301-2호",
+  "region": "세종",
+  "district": "보람동",
+  "appraisalPrice": 528100000,
+  "minPrice": 126797000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2026-12-31",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 12679700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 83.9,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-09",
+    "minPrice": 528100000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-13",
+    "minPrice": 528100000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-17",
+    "minPrice": 369670138,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-22",
+    "minPrice": 258769194,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-26",
+    "minPrice": 181138504,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각. 목록2는 목록1의 부속창고로 이용중임."
+ },
+ {
+  "id": "sejong-2025타경501979-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경501979",
+  "itemNo": "1",
+  "category": "상가",
+  "address": "세종특별자치시 소담동 3-3생활권씨5-4블럭 유림빌딩 1층111호",
+  "region": "세종",
+  "district": "소담동",
+  "appraisalPrice": 683000000,
+  "minPrice": 262500000,
+  "priceRatio": 0.3843,
+  "failCount": 7,
+  "saleDate": "2026-12-31",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 26250000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 40.16,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-03-26",
+    "minPrice": 683000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-04-30",
+    "minPrice": 683000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-04",
+    "minPrice": 595790208,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-09",
+    "minPrice": 519715918,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-13",
+    "minPrice": 453355279,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-17",
+    "minPrice": 395467988,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-22",
+    "minPrice": 344972116,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-26",
+    "minPrice": 300923878,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "등기사항증명서상 소재지는 \"소담동 3-3 생활권 씨5-4블럭\"이나, 건축물대장상 소재지는 \"소담동 527번지\"임. 현황조사시 건물내부에 관련 현수막이 붙어있었으나, 이 사건에 제출된 유치권 신고는 없음. 토지대금 완납으로 실체법상 대지사용권이 성립하여 매각 범위에 포함됨. 다만, 소유권이전등기청구권에 대한 압류 등으로 인해 사후 대지권 등기 절차의 이행 여부가 불확실한 바, 이러한 '절차적 이행 불능 및 법적 분쟁 리스크'를 감안하여 대지권 가액은 최저매각가격 산정에서 제외함. (최저매각가격은 건물만의 평가액임). 매수인은 대지권 등기를 위한 본안소송 및 압류 해제 등 제반 절차적 부담을 스스로의 책임과 비용으로 해결하는 조건으로 입찰해야 함."
+ },
+ {
+  "id": "sejong-2025타경503033-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경503033",
   "itemNo": "1",
   "category": "오피스텔",
-  "address": "세종특별자치시 한누리대로 321 8층819호 (나성동,에스알파크시티)",
+  "address": "세종특별자치시 어진동 649 호수의아침 12층1220호",
   "region": "세종",
-  "district": "한누리대로",
-  "appraisalPrice": 125000000,
-  "minPrice": 42875000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-24",
+  "district": "어진동",
+  "appraisalPrice": 100000000,
+  "minPrice": 2825000,
+  "priceRatio": 0.0283,
+  "failCount": 10,
+  "saleDate": "2026-12-31",
   "saleTime": "10:00",
   "courtRoom": "본관제106호법정",
-  "deposit": 4287500,
+  "deposit": 282500,
   "depositRate": 10,
   "depositSource": "estimated",
-  "areaBuilding": null,
+  "areaBuilding": 24.005,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-08-06",
-    "minPrice": 125000000,
+    "date": "2025-12-11",
+    "minPrice": 100000000,
     "result": "신건"
    },
    {
-    "date": "2026-09-10",
-    "minPrice": 125000000,
+    "date": "2026-01-15",
+    "minPrice": 100000000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-15",
-    "minPrice": 87500000,
+    "date": "2026-02-19",
+    "minPrice": 70000613,
     "result": "유찰"
    },
    {
-    "date": "2026-11-19",
-    "minPrice": 61250000,
+    "date": "2026-03-26",
+    "minPrice": 49000859,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-04-30",
+    "minPrice": 34300902,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-04",
+    "minPrice": 24010841,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-09",
+    "minPrice": 16807736,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-13",
+    "minPrice": 11765519,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-17",
+    "minPrice": 8235935,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-22",
+    "minPrice": 5765205,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-26",
+    "minPrice": 4035679,
     "result": "유찰"
    }
   ],
@@ -49,460 +256,289 @@
   "specialNote": null
  },
  {
-  "id": "sejong-2024타경105157-1",
+  "id": "sejong-2025타경503398-1",
   "court": "대전지방법원",
   "courtCode": "B000280",
-  "caseNo": "2024타경105157",
+  "caseNo": "2025타경503398",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "세종특별자치시 연서면 성제리 88-17",
+  "region": "세종",
+  "district": "연서면",
+  "appraisalPrice": 1344060000,
+  "minPrice": 225896000,
+  "priceRatio": 0.1681,
+  "failCount": 5,
+  "saleDate": "2026-12-31",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 22589600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 2565,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-04",
+    "minPrice": 1344060000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-09",
+    "minPrice": 1344060000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-13",
+    "minPrice": 940841863,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-17",
+    "minPrice": 658589209,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-22",
+    "minPrice": 461012379,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-26",
+    "minPrice": 322708618,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "을구 순위 1번 임차권에 따라 토지 일부가 현황 '선하지'로 이용 중임. 최저매각가격은 일부 토지가 '선하지'임을 감안한 가격임. 농지취득자격증명 제출 필요하며(미제출시 매수보증금 반환하지 않음), 전용허가를 얻지 않고 토지 현황이 변경된 경우 원상회복명령이 있을 수 있음. 특별매각조건 매수신청보증금 최저매각가격의 20%"
+ },
+ {
+  "id": "sejong-2025타경503735-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경503735",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "세종특별자치시 전동면 청송리 458-1",
+  "region": "세종",
+  "district": "전동면",
+  "appraisalPrice": 3979429000,
+  "minPrice": 954281000,
+  "priceRatio": 0.2398,
+  "failCount": 4,
+  "saleDate": "2026-12-31",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 95428100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 45,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-09",
+    "minPrice": 3979429000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-13",
+    "minPrice": 3979429000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-17",
+    "minPrice": 2784739914,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-22",
+    "minPrice": 1948715856,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-26",
+    "minPrice": 1363679770,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각. 제시외 건물 포함. 목록 4, 5, 7, 8은 공부상 목록 9, 10의 관련지번으로 등재된 토지로서 일부 토지가 법면 등으로 이용되는 등 가치를 달리하나, 일단지임을 감안하여 동일 단가로 감정평가함. 목록 6의 지상에 연고 미상의 분묘가 소재하며, 최저매각가격은 분묘 소재로 인하여 제한받는 가격임. 토지 지상의 수목 및 일부 식재된 조경수는 토지감정평가 및 최저매각가격에 포함됨."
+ },
+ {
+  "id": "sejong-2025타경503948-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경503948",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "세종특별자치시 전의면 유천리 401-3",
+  "region": "세종",
+  "district": "전의면",
+  "appraisalPrice": 345033000,
+  "minPrice": 57989000,
+  "priceRatio": 0.1681,
+  "failCount": 5,
+  "saleDate": "2026-12-31",
+  "saleTime": "10:00",
+  "courtRoom": "본관제106호법정",
+  "deposit": 5798900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 2949,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-04",
+    "minPrice": 345033000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-09",
+    "minPrice": 345033000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-13",
+    "minPrice": 241522520,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-17",
+    "minPrice": 169065358,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-22",
+    "minPrice": 118345466,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-26",
+    "minPrice": 82841628,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "토지이용계획확인서상 일부 \"하천 및 하천구역\"에 저촉됨. 공부상 지목 \"답\"이나, 현황 대부분은 \"답\", 일부는 \"전, 하천제방, 제방농로, 구거\"로 이용중임. 농지취득자격증명 제출 필요(미제출시 매수보증금 반환하지 않음)."
+ },
+ {
+  "id": "sejong-2025타경504026-1",
+  "court": "대전지방법원",
+  "courtCode": "B000280",
+  "caseNo": "2025타경504026",
   "itemNo": "1",
   "category": "상가",
-  "address": "세종특별자치시 보듬4로 9 카림애비뉴1동 1층1에프-27호 (도담동,도램마을11단지)",
+  "address": "세종특별자치시 고운동 1731 가락마을2단지 근린생활시설2동 지1층비-008호",
   "region": "세종",
-  "district": "보듬4로",
-  "appraisalPrice": 2582000000,
-  "minPrice": 619938000,
-  "priceRatio": 0.2401,
-  "failCount": 6,
-  "saleDate": "2026-12-24",
+  "district": "고운동",
+  "appraisalPrice": 440000000,
+  "minPrice": 73951000,
+  "priceRatio": 0.1681,
+  "failCount": 5,
+  "saleDate": "2026-12-31",
   "saleTime": "10:00",
   "courtRoom": "본관제106호법정",
-  "deposit": 61993800,
+  "deposit": 7395100,
   "depositRate": 10,
   "depositSource": "estimated",
-  "areaBuilding": null,
+  "areaBuilding": 40.5191,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-04-23",
-    "minPrice": 2582000000,
+    "date": "2026-06-04",
+    "minPrice": 440000000,
     "result": "신건"
    },
    {
-    "date": "2026-05-28",
-    "minPrice": 2582000000,
+    "date": "2026-07-09",
+    "minPrice": 440000000,
     "result": "유찰"
    },
    {
-    "date": "2026-07-02",
-    "minPrice": 2035580310,
+    "date": "2026-08-13",
+    "minPrice": 308000167,
     "result": "유찰"
    },
    {
-    "date": "2026-08-06",
-    "minPrice": 1604797520,
+    "date": "2026-09-17",
+    "minPrice": 215600233,
     "result": "유찰"
    },
    {
-    "date": "2026-09-10",
-    "minPrice": 1265179796,
+    "date": "2026-10-22",
+    "minPrice": 150920245,
     "result": "유찰"
    },
    {
-    "date": "2026-10-15",
-    "minPrice": 997434191,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 786350658,
+    "date": "2026-11-26",
+    "minPrice": 105644229,
     "result": "유찰"
    }
   ],
   "historySource": "estimated",
-  "specialNote": "- 일괄매각 - 목록1~4 : 경계벽이 없는 상태로서 일단의 근린생활시설(상호:더초이스커피)로 이용 중이었으나 현재 공실상태임 - 세종반도카림애비뉴관리단이 금 10,168,380원의 관리비채권에 대하여 권리신고 및 배당요구를 하였는바, 위 관리비채권이 전액 변제되지 않으면 이 중 공용부분 관리비는 매수인이 승계할 수 있음"
+  "specialNote": null
  },
  {
-  "id": "sejong-2024타경109135-1",
+  "id": "sejong-2025타경504050-1",
   "court": "대전지방법원",
   "courtCode": "B000280",
-  "caseNo": "2024타경109135",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "세종특별자치시 연서면 쌍전리 산6-1",
-  "region": "세종",
-  "district": "연서면",
-  "appraisalPrice": 2858999050,
-  "minPrice": 980636000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 98063600,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 5130,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-06",
-    "minPrice": 2858999050,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 2858999050,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 2001298876,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 1400908892,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-일괄매각, 지분매각(공유자 우선매수권 없음). -최저매각가격은 감정평가 이후 취하된 매각지분을 제외한 최종 매각지분을 감안한 평가액임. -목록3 지상 제시외 수목(감정평가서상 ㄱ) 매각 제외. -목록1~5 지상 자생 수목 및 목록2,9,10 지상 원상복구용 수목은 토지 포함 평가 및 매각 포함. -목록3 지적경계선상 분묘 소재하는 것으로 실측되므로 실제 편입여부에 대한 현황측량 요함, 분묘 소재시 분묘기지권이 성립할 여지 있음. -목록7은 건축허가 득한 후 토목공사 완료된 토지로 감안 평가함. -목록9 지상 컨테이너 매각 제외."
- },
- {
-  "id": "sejong-2024타경109135-2",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2024타경109135",
-  "itemNo": "2",
-  "category": "기타",
-  "address": "세종특별자치시 연서면 쌍전리 138",
-  "region": "세종",
-  "district": "연서면",
-  "appraisalPrice": 873642000,
-  "minPrice": 299658000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 29965800,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 2069,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-06",
-    "minPrice": 873642000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 873642000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 611548580,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 428083431,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-농지취득자격증명 제출 요함(미제출시 매수보증금 미반환). -지분매각(공유자 우선매수권 행사를 1회로 제한하는 특별매각조건 있음). -최저매각가격은 감정평가 이후 취하된 매각지분을 제외한 최종 매각지분을 감안한 평가액임. -지상 제시외 수목(감정평가서상 ㄴ) 매각 제외."
- },
- {
-  "id": "sejong-2024타경109135-3",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2024타경109135",
-  "itemNo": "3",
-  "category": "기타",
-  "address": "세종특별자치시 연서면 쌍전리 139-2",
-  "region": "세종",
-  "district": "연서면",
-  "appraisalPrice": 744896000,
-  "minPrice": 255498000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 25549800,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 5494,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-06",
-    "minPrice": 744896000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 744896000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 521426297,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 364997775,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-농지취득자격증명 제출 요함(미제출시 매수보증금 미반환). -지분매각(공유자 우선매수권 행사를 1회로 제한하는 특별매각조건 있음). -최저매각가격은 감정평가 이후 취하된 매각지분을 제외한 최종 매각지분을 감안한 평가액임. -지상 제시외 수목(감정평가서상 ㄷ) 매각 제외."
- },
- {
-  "id": "sejong-2024타경109135-4",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2024타경109135",
-  "itemNo": "4",
-  "category": "토지",
-  "address": "세종특별자치시 연서면 쌍전리 155-2",
-  "region": "세종",
-  "district": "연서면",
-  "appraisalPrice": 1125362000,
-  "minPrice": 385998000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 38599800,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 3898,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-06",
-    "minPrice": 1125362000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 1125362000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 787752607,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 551426270,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-농지취득자격증명 제출 요함(미제출시 매수보증금 미반환). -지분매각(공유자 우선매수권 행사를 1회로 제한하는 특별매각조건 있음). -최저매각가격은 감정평가 이후 취하된 매각지분을 제외한 최종 매각지분을 감안한 평가액임. -지적경계선상 분묘 소재하는 것으로 실측되므로 실제 편입여부에 대한 현황측량 요함, 분묘 소재시 분묘기지권이 성립할 여지 있음."
- },
- {
-  "id": "sejong-2024타경7246-1",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2024타경7246",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "세종특별자치시 장군면 봉안리 265-8",
-  "region": "세종",
-  "district": "장군면",
-  "appraisalPrice": 4703454800,
-  "minPrice": 1613284000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 161328400,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 133,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-06",
-    "minPrice": 4703454800,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 4703454800,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 3292417682,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 2304691903,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 일괄 매각. 목록1,2,5,6,9,13은 지분 매각(공유자 우선매수권 없음). -목록15 지상 정원수, 정원석, 잔디, 수도 시설 등은 토지 포함 평가. - 목록16에 부합된 제시외 건물(25타경502087 감정평가서상 ㄱ,ㄴ,ㄷ,ㄹ) 매각 포함. - 목록3,4는 제1종근린생활시설(소매점)이 건축인허가를 득한 상태임."
- },
- {
-  "id": "sejong-2025타경503899-1",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2025타경503899",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "세종특별자치시 장군면 도계리 46-4",
-  "region": "세종",
-  "district": "장군면",
-  "appraisalPrice": 1159827000,
-  "minPrice": 397819000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 39781900,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 423,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-06",
-    "minPrice": 1159827000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 1159827000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 811877770,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 568313648,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-일괄매각. -목록1,2는 건축허가 받은 상태로, 현재 유효여부, 향후 취소여부 등에 대해 관할관청에 확인 요함. -목록3,4는 도시계획도로에 저촉 및 현황 도로임을 감안 평가."
- },
- {
-  "id": "sejong-2026타경600038-1",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2026타경600038",
-  "itemNo": "1",
-  "category": "상가",
-  "address": "세종특별자치시 대평동 680 해피라움페스타 1층비141호",
-  "region": "세종",
-  "district": "대평동",
-  "appraisalPrice": 3100000000,
-  "minPrice": 1063300000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 106330000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 161.0313,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-06",
-    "minPrice": 3100000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 3100000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 2170000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 1519000000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "토지 별도등기 있음."
- },
- {
-  "id": "sejong-2026타경600429-1",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2026타경600429",
+  "caseNo": "2025타경504050",
   "itemNo": "1",
   "category": "오피스텔",
-  "address": "세종특별자치시 도담동 674 까사누보 4층416호",
+  "address": "세종특별자치시 도담동 660 세종한신휴시티 5층541호",
   "region": "세종",
   "district": "도담동",
-  "appraisalPrice": 112000000,
-  "minPrice": 26891000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-24",
+  "appraisalPrice": 93000000,
+  "minPrice": 15630000,
+  "priceRatio": 0.1681,
+  "failCount": 5,
+  "saleDate": "2026-12-31",
   "saleTime": "10:00",
   "courtRoom": "본관제106호법정",
-  "deposit": 2689100,
+  "deposit": 1563000,
   "depositRate": 10,
   "depositSource": "estimated",
-  "areaBuilding": 22.686,
+  "areaBuilding": 24.026,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-07-02",
-    "minPrice": 112000000,
+    "date": "2026-06-04",
+    "minPrice": 93000000,
     "result": "신건"
    },
    {
-    "date": "2026-08-06",
-    "minPrice": 112000000,
+    "date": "2026-07-09",
+    "minPrice": 93000000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-10",
-    "minPrice": 78399854,
+    "date": "2026-08-13",
+    "minPrice": 65099575,
     "result": "유찰"
    },
    {
-    "date": "2026-10-15",
-    "minPrice": 54879796,
+    "date": "2026-09-17",
+    "minPrice": 45569405,
     "result": "유찰"
    },
    {
-    "date": "2026-11-19",
-    "minPrice": 38415786,
+    "date": "2026-10-22",
+    "minPrice": 31898376,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-26",
+    "minPrice": 22328717,
     "result": "유찰"
    }
   ],
@@ -510,405 +546,96 @@
   "specialNote": null
  },
  {
-  "id": "sejong-2026타경600454-1",
+  "id": "sejong-2026타경600011-1",
   "court": "대전지방법원",
   "courtCode": "B000280",
-  "caseNo": "2026타경600454",
-  "itemNo": "1",
-  "category": "아파트",
-  "address": "세종특별자치시 도담동 666 라온프라이빗시티2 1동 8층828호",
-  "region": "세종",
-  "district": "도담동",
-  "appraisalPrice": 103000000,
-  "minPrice": 24730000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 2473000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 21.27,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-07-02",
-    "minPrice": 103000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-06",
-    "minPrice": 103000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 72099781,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 50469694,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 35328679,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "sejong-2026타경600525-1",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2026타경600525",
+  "caseNo": "2026타경600011",
   "itemNo": "1",
   "category": "토지",
-  "address": "세종특별자치시 장군면 대교리 산46-28",
+  "address": "세종특별자치시 연서면 신대리 296",
   "region": "세종",
-  "district": "장군면",
-  "appraisalPrice": 1859188000,
-  "minPrice": 446390000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2026-12-24",
+  "district": "연서면",
+  "appraisalPrice": 356354000,
+  "minPrice": 122230000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2026-12-31",
   "saleTime": "10:00",
   "courtRoom": "본관제106호법정",
-  "deposit": 44639000,
+  "deposit": 12223000,
   "depositRate": 10,
   "depositSource": "estimated",
   "areaBuilding": null,
-  "areaLand": 24463,
+  "areaLand": 799,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-07-02",
-    "minPrice": 1859188000,
+    "date": "2026-08-13",
+    "minPrice": 356354000,
     "result": "신건"
    },
    {
-    "date": "2026-08-06",
-    "minPrice": 1859188000,
+    "date": "2026-09-17",
+    "minPrice": 356354000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-10",
-    "minPrice": 1301430843,
+    "date": "2026-10-22",
+    "minPrice": 249448193,
     "result": "유찰"
    },
    {
-    "date": "2026-10-15",
-    "minPrice": 911001060,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 637700371,
+    "date": "2026-11-26",
+    "minPrice": 174614010,
     "result": "유찰"
    }
   ],
   "historySource": "estimated",
-  "specialNote": "-지적도상 맹지임. -자연림의 특성상 분묘소재 여지 있으며, 그에 따른 분묘기지권 성립여지 있음."
+  "specialNote": "1. 농지취득자격증명 제출 요함 (미제출시 매수보증금 반환하지 않음.) 토지현황이 변경된 경우 원상회복명령 발하여질 가능성 있음. 2. 본건 지상 제시외물건 (비닐하우스, 이동식화장실) 매각 제외"
  },
  {
-  "id": "sejong-2026타경600707-1",
+  "id": "sejong-2026타경600805-1",
   "court": "대전지방법원",
   "courtCode": "B000280",
-  "caseNo": "2026타경600707",
+  "caseNo": "2026타경600805",
   "itemNo": "1",
-  "category": "상가",
-  "address": "세종특별자치시 대평동 676 쁘띠테라스 1층108호",
+  "category": "기타",
+  "address": "세종특별자치시 어진동 669 세종파이낸스센터1 4층402-2호",
   "region": "세종",
-  "district": "대평동",
-  "appraisalPrice": 621000000,
-  "minPrice": 213003000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-24",
+  "district": "어진동",
+  "appraisalPrice": 345000000,
+  "minPrice": 169050000,
+  "priceRatio": 0.49,
+  "failCount": 2,
+  "saleDate": "2026-12-31",
   "saleTime": "10:00",
   "courtRoom": "본관제106호법정",
-  "deposit": 21300300,
+  "deposit": 16905000,
   "depositRate": 10,
   "depositSource": "estimated",
-  "areaBuilding": 45.2,
+  "areaBuilding": 61.26,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-08-06",
-    "minPrice": 621000000,
+    "date": "2026-09-17",
+    "minPrice": 345000000,
     "result": "신건"
    },
    {
-    "date": "2026-09-10",
-    "minPrice": 621000000,
+    "date": "2026-10-22",
+    "minPrice": 345000000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-15",
-    "minPrice": 434700000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 304290000,
+    "date": "2026-11-26",
+    "minPrice": 241500000,
     "result": "유찰"
    }
   ],
   "historySource": "estimated",
   "specialNote": null
- },
- {
-  "id": "sejong-2026타경600773-1",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2026타경600773",
-  "itemNo": "1",
-  "category": "상가",
-  "address": "세종특별자치시 소담동 541 타임빌딩 1층109호",
-  "region": "세종",
-  "district": "소담동",
-  "appraisalPrice": 692000000,
-  "minPrice": 237356000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 23735600,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 49.22,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-06",
-    "minPrice": 692000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 692000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 484400000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 339080000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "공실 상태임."
- },
- {
-  "id": "sejong-2026타경600773-2",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2026타경600773",
-  "itemNo": "2",
-  "category": "상가",
-  "address": "세종특별자치시 소담동 541 타임빌딩 1층112호",
-  "region": "세종",
-  "district": "소담동",
-  "appraisalPrice": 731000000,
-  "minPrice": 250733000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 25073300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 43.32,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-06",
-    "minPrice": 731000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 731000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 511700000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 358190000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-목록3(113호)과 벽체 구분 없이 일체인 상태임. -영업중단 상태이며 내부에 집기류 등이 적치되어 있음. -각 호별 위치,면적 등은 도면 등으로 특정가능함."
- },
- {
-  "id": "sejong-2026타경600773-3",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2026타경600773",
-  "itemNo": "3",
-  "category": "상가",
-  "address": "세종특별자치시 소담동 541 타임빌딩 1층113호",
-  "region": "세종",
-  "district": "소담동",
-  "appraisalPrice": 731000000,
-  "minPrice": 250733000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 25073300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 43.32,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-06",
-    "minPrice": 731000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 731000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 511700000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 358190000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-목록2(112호)와 벽체 구분 없이 일체인 상태임. -영업중단 상태이며 내부에 집기류 등이 적치되어 있음. -각 호별 위치,면적 등은 도면 등으로 특정가능함."
- },
- {
-  "id": "sejong-2026타경600773-4",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2026타경600773",
-  "itemNo": "4",
-  "category": "상가",
-  "address": "세종특별자치시 소담동 541 타임빌딩 4층403호",
-  "region": "세종",
-  "district": "소담동",
-  "appraisalPrice": 474000000,
-  "minPrice": 162582000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 16258200,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 90.45,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-06",
-    "minPrice": 474000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 474000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 331800000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 232260000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "공실 상태임."
- },
- {
-  "id": "sejong-2026타경600773-5",
-  "court": "대전지방법원",
-  "courtCode": "B000280",
-  "caseNo": "2026타경600773",
-  "itemNo": "5",
-  "category": "상가",
-  "address": "세종특별자치시 소담동 541 타임빌딩 4층408호",
-  "region": "세종",
-  "district": "소담동",
-  "appraisalPrice": 406000000,
-  "minPrice": 139258000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-24",
-  "saleTime": "10:00",
-  "courtRoom": "본관제106호법정",
-  "deposit": 13925800,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 86.64,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-06",
-    "minPrice": 406000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-10",
-    "minPrice": 406000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-15",
-    "minPrice": 284200000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-19",
-    "minPrice": 198940000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "공실 상태로, 내부에 일부 집기류 등이 적치되어 있음."
  }
 ]
