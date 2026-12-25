@@ -1,5 +1,5 @@
 {
- "crawledAt": "2026-12-25T07:47:10+09:00",
+ "crawledAt": "2026-12-26T07:29:18+09:00",
  "totalCount": 1000,
  "countsByRegion": {
   "seoul": 6,
@@ -20,8 +20,8 @@
   "gyeongnam": 178,
   "jeju": 0
  },
- "nextUpdateAt": "2026-12-26T03:00:00+09:00",
- "newCount": 201,
+ "nextUpdateAt": "2026-12-27T03:00:00+09:00",
+ "newCount": 0,
  "scope": null,
  "aborted": false,
  "abortReason": null,
@@ -63,8 +63,8 @@
   "jeju": 0
  },
  "outputWindow": {
-  "start": "2026-12-25",
-  "end": "2027-01-01",
+  "start": "2026-12-26",
+  "end": "2027-01-02",
   "endInclusive": false
  },
  "outputSaleDateRange": {
@@ -74,13 +74,13 @@
  "collectionDiagnostics": {
   "version": 1,
   "searchWindow": {
-   "start": "2026-12-25",
-   "end": "2027-01-01",
+   "start": "2026-12-26",
+   "end": "2027-01-02",
    "endInclusive": true
   },
   "outputWindow": {
-   "start": "2026-12-25",
-   "end": "2027-01-01",
+   "start": "2026-12-26",
+   "end": "2027-01-02",
    "endInclusive": false
   },
   "scope": null,
