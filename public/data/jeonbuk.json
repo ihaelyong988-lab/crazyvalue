@@ -230,34 +230,34 @@
   "courtRoom": "제101호법정",
   "deposit": 23049600,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-08-10",
-    "minPrice": 672000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
+    "date": "2025-11-10",
     "minPrice": 672000000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
+    "date": "2025-12-22",
     "minPrice": 470400000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
+    "date": "2026-05-11",
     "minPrice": 329280000,
     "result": "유찰"
+   },
+   {
+    "date": "2026-09-28",
+    "minPrice": 230496000,
+    "result": "변경"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "-현황 공실상태임 -주식회사 이원(대표이사 임근신)이 2024.8.26. 유치권신고(공사대금 344,817,000원 및 지연이자)를 하였으나 그 성립여부는 불분명함 -위 유치권신고에 대하여 신청채권자의 2024.10.24.자 유치권배제 신청서가 제출됨"
  },
  {
@@ -279,34 +279,34 @@
   "courtRoom": "제101호법정",
   "deposit": 48122900,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-08-10",
-    "minPrice": 1403000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
+    "date": "2025-11-10",
     "minPrice": 1403000000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
+    "date": "2025-12-22",
     "minPrice": 982100000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
+    "date": "2026-05-11",
     "minPrice": 687470000,
     "result": "유찰"
+   },
+   {
+    "date": "2026-09-28",
+    "minPrice": 481229000,
+    "result": "변경"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "-일괄매각 -현황 공실상태임 -내부벽체 없이 통벽 일체로 되어 있음 -주식회사 이원(대표이사 임근신)이 2024.8.26. 유치권신고(공사대금 344,817,000원 및 지연이자)를 하였으나 그 성립여부는 불분명함 -위 유치권신고에 대하여 신청채권자의 2024.10.24.자 유치권배제 신청서가 제출됨"
  },
  {
@@ -328,29 +328,24 @@
   "courtRoom": "제101호법정",
   "deposit": 24598000,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 86.43,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-09-14",
-    "minPrice": 502000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-10-19",
+    "date": "2026-09-28",
     "minPrice": 502000000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
+    "date": "2026-11-16",
     "minPrice": 351400000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": null
  },
  {
@@ -372,29 +367,24 @@
   "courtRoom": "제101호법정",
   "deposit": 2100900,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 1191,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-09-14",
-    "minPrice": 42876000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-10-19",
+    "date": "2026-09-28",
     "minPrice": 42876000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 30013029,
+    "date": "2026-11-16",
+    "minPrice": 30013000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "- 농지취득자격증명 제출 요함(미제출시 보증금 몰수)"
  },
  {
@@ -416,29 +406,24 @@
   "courtRoom": "제101호법정",
   "deposit": 743200,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 1861,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-09-14",
-    "minPrice": 15166900,
-    "result": "신건"
-   },
-   {
-    "date": "2026-10-19",
+    "date": "2026-09-28",
     "minPrice": 15166900,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 10616986,
+    "date": "2026-11-16",
+    "minPrice": 10617000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "1. 일괄매각, 본건 지상에 식재된 두충나무 포함 2. 목록1 농지취득자격증명 제출 요함(미제출시 보증금 몰수) 3. 맹지로서 인접임야를 통행 도보로 출입함"
  },
  {
@@ -460,29 +445,24 @@
   "courtRoom": "제101호법정",
   "deposit": 18980900,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 529.1,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-09-14",
-    "minPrice": 387365800,
-    "result": "신건"
-   },
-   {
-    "date": "2026-10-19",
+    "date": "2026-09-28",
     "minPrice": 387365800,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 271155887,
+    "date": "2026-11-16",
+    "minPrice": 271156000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "1. 일괄매각, 제시외건물(㉠,㉡) 및 제시외수목 등 포함 2. 제시외구축물(입간판)은 매각에서 제외함"
  },
  {
@@ -504,29 +484,24 @@
   "courtRoom": "제101호법정",
   "deposit": 9910600,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 2043,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-09-14",
-    "minPrice": 202257000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-10-19",
+    "date": "2026-09-28",
     "minPrice": 202257000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 141579950,
+    "date": "2026-11-16",
+    "minPrice": 141580000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "- 농지취득자격증명 제출 요함(미제출시 보증금 몰수)"
  },
  {
@@ -548,29 +523,24 @@
   "courtRoom": "제101호법정",
   "deposit": 65455400,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 2865,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-09-14",
-    "minPrice": 1335824000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-10-19",
+    "date": "2026-09-28",
     "minPrice": 1335824000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 935076971,
+    "date": "2026-11-16",
+    "minPrice": 935077000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "- 일괄매각, 목록6~11 농지취득자격증명 제출 요함(미제출시 보증금 몰수)"
  },
  {
@@ -2895,6 +2865,226 @@
   "specialNote": "1. 선체, 기관, 의장품 등 정상적인 작동여부는 미상으로 세부적 현상(주요부품에 대한 고장 등의 내부 기술적 사항) 및 작동사항(정상운행 가능여부) 등은 입찰시 별도 확인 요함. 2. 의장품 매각에 포함(첨부된 감정평가명세표 참고) 3. 집행관의 선박현황보고서에 의하면 기관실 밑에 계속 물이 차고 있어 수중모터를 사용하여 밖으로 물을 계속 퍼내고 있다는 진술이 기재되어 있으므로 입찰시 확인 요함."
  },
  {
+  "id": "jeonbuk-2025타경21614-1",
+  "court": "군산지원",
+  "courtCode": "B000521",
+  "caseNo": "2025타경21614",
+  "itemNo": "1",
+  "category": "아파트",
+  "address": "전북특별자치도 익산시 영등동 682 동신아파트 101동 10층1006호",
+  "region": "전북",
+  "district": "익산시",
+  "appraisalPrice": 65300000,
+  "minPrice": 31997000,
+  "priceRatio": 0.49,
+  "failCount": 2,
+  "saleDate": "2026-12-28",
+  "saleTime": "10:00",
+  "courtRoom": "101호입찰법정",
+  "deposit": 3199700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 49.86,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-09-14",
+    "minPrice": 65300000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-10-19",
+    "minPrice": 65300000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-23",
+    "minPrice": 45710000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "jeonbuk-2025타경21660-1",
+  "court": "군산지원",
+  "courtCode": "B000521",
+  "caseNo": "2025타경21660",
+  "itemNo": "1",
+  "category": "단독다가구",
+  "address": "전북특별자치도 군산시 조촌동 789-4",
+  "region": "전북",
+  "district": "군산시",
+  "appraisalPrice": 140201000,
+  "minPrice": 68699000,
+  "priceRatio": 0.49,
+  "failCount": 2,
+  "saleDate": "2026-12-28",
+  "saleTime": "10:00",
+  "courtRoom": "101호입찰법정",
+  "deposit": 6869900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 78.3,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-09-14",
+    "minPrice": 140201000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-10-19",
+    "minPrice": 140201000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-23",
+    "minPrice": 98141064,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-일괄매각, 제시외 건물 포함"
+ },
+ {
+  "id": "jeonbuk-2025타경21702-1",
+  "court": "군산지원",
+  "courtCode": "B000521",
+  "caseNo": "2025타경21702",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "전북특별자치도 익산시 함라면 함열리 산74-1",
+  "region": "전북",
+  "district": "익산시",
+  "appraisalPrice": 40066310,
+  "minPrice": 19632000,
+  "priceRatio": 0.49,
+  "failCount": 2,
+  "saleDate": "2026-12-28",
+  "saleTime": "10:00",
+  "courtRoom": "101호입찰법정",
+  "deposit": 1963200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 10969,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-09-14",
+    "minPrice": 40066310,
+    "result": "신건"
+   },
+   {
+    "date": "2026-10-19",
+    "minPrice": 40066310,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-23",
+    "minPrice": 28046066,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-일괄매각 -지분 매각(공유자 우선매수권 행사는 1회에 한함) -목록1의 공부상 지목은 '임야'이나 현황 일부 '전 및 도로'임"
+ },
+ {
+  "id": "jeonbuk-2025타경21711-1",
+  "court": "군산지원",
+  "courtCode": "B000521",
+  "caseNo": "2025타경21711",
+  "itemNo": "1",
+  "category": "단독다가구",
+  "address": "전북특별자치도 익산시 신용동 856-4",
+  "region": "전북",
+  "district": "익산시",
+  "appraisalPrice": 12562165,
+  "minPrice": 6156000,
+  "priceRatio": 0.49,
+  "failCount": 2,
+  "saleDate": "2026-12-28",
+  "saleTime": "10:00",
+  "courtRoom": "101호입찰법정",
+  "deposit": 615600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 281,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-09-14",
+    "minPrice": 12562165,
+    "result": "신건"
+   },
+   {
+    "date": "2026-10-19",
+    "minPrice": 12562165,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-23",
+    "minPrice": 8793901,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-일괄매각, 제시외 건물 포함 -지분 매각(공유자 우선매수권 행사는 1회에 한함) -목록2의 공부상 면적은 '27㎡'이나 현황 개략 실측은 '48㎡'임"
+ },
+ {
+  "id": "jeonbuk-2025타경21723-1",
+  "court": "군산지원",
+  "courtCode": "B000521",
+  "caseNo": "2025타경21723",
+  "itemNo": "1",
+  "category": "아파트",
+  "address": "전북특별자치도 익산시 부송동 216-2 부송우남아파트 103동 3층303호",
+  "region": "전북",
+  "district": "익산시",
+  "appraisalPrice": 80200000,
+  "minPrice": 39298000,
+  "priceRatio": 0.49,
+  "failCount": 2,
+  "saleDate": "2026-12-28",
+  "saleTime": "10:00",
+  "courtRoom": "101호입찰법정",
+  "deposit": 3929800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 60,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-09-14",
+    "minPrice": 80200000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-10-19",
+    "minPrice": 80200000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-23",
+    "minPrice": 56140000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-신청채권자 서울보증보험 주식회사로부터 2026. 4. 2.자에 '임차보증금에 대하여 우선변제권만 주장하고 대항력은 포기하며, 보증금 전액을 변제받지 못하더라도 임차권등기 말소에 동의한다'는 내용의 확약서가 제출됨."
+ },
+ {
   "id": "jeonbuk-2025타경31021-4",
   "court": "전주지방법원",
   "courtCode": "B000520",
@@ -2913,54 +3103,49 @@
   "courtRoom": "제101호법정",
   "deposit": 155400,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 536,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
+    "date": "2026-02-02",
+    "minPrice": 18867200,
+    "result": "유찰"
+   },
+   {
     "date": "2026-03-23",
-    "minPrice": 18867200,
-    "result": "신건"
-   },
-   {
-    "date": "2026-04-27",
-    "minPrice": 18867200,
+    "minPrice": 13207000,
     "result": "유찰"
    },
    {
-    "date": "2026-06-01",
-    "minPrice": 13207289,
+    "date": "2026-05-11",
+    "minPrice": 9245000,
     "result": "유찰"
    },
    {
-    "date": "2026-07-06",
-    "minPrice": 9245276,
+    "date": "2026-06-22",
+    "minPrice": 6472000,
     "result": "유찰"
    },
    {
     "date": "2026-08-10",
-    "minPrice": 6471815,
+    "minPrice": 4530000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-14",
-    "minPrice": 4530356,
+    "date": "2026-09-28",
+    "minPrice": 3171000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 3171309,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 2219958,
+    "date": "2026-11-16",
+    "minPrice": 2220000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "농지취득자격증명 필요"
  },
  {
@@ -2982,65 +3167,99 @@
   "courtRoom": "제101호법정",
   "deposit": 3394800,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 3,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-01-12",
-    "minPrice": 201986650,
-    "result": "신건"
-   },
-   {
-    "date": "2026-02-16",
+    "date": "2025-09-22",
     "minPrice": 201986650,
     "result": "유찰"
    },
    {
-    "date": "2026-03-23",
-    "minPrice": 165678506,
+    "date": "2025-11-10",
+    "minPrice": 141391000,
     "result": "유찰"
    },
    {
-    "date": "2026-04-27",
-    "minPrice": 135896938,
+    "date": "2025-12-22",
+    "minPrice": 98974000,
     "result": "유찰"
    },
    {
-    "date": "2026-06-01",
-    "minPrice": 111468761,
+    "date": "2026-02-02",
+    "minPrice": 69282000,
     "result": "유찰"
    },
    {
-    "date": "2026-07-06",
-    "minPrice": 91431676,
+    "date": "2026-05-11",
+    "minPrice": 201986650,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-22",
+    "minPrice": 141391000,
     "result": "유찰"
    },
    {
     "date": "2026-08-10",
-    "minPrice": 74996359,
+    "minPrice": 98974000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-14",
-    "minPrice": 61515376,
+    "date": "2026-09-28",
+    "minPrice": 69282000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 50457669,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 41387643,
+    "date": "2026-11-16",
+    "minPrice": 48497000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "일괄매각. 제시외 건물 포함"
+ },
+ {
+  "id": "jeonbuk-2025타경31413-1",
+  "court": "전주지방법원",
+  "courtCode": "B000520",
+  "caseNo": "2025타경31413",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "전북특별자치도 임실군 오수면 금암리 127",
+  "region": "전북",
+  "district": "임실군",
+  "appraisalPrice": 3407980810,
+  "minPrice": 1669911000,
+  "priceRatio": 0.49,
+  "failCount": 2,
+  "saleDate": "2026-12-28",
+  "saleTime": "10:00",
+  "courtRoom": "제101호법정",
+  "deposit": 166991100,
+  "depositRate": 10,
+  "depositSource": "observed",
+  "areaBuilding": 866,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-09-28",
+    "minPrice": 3407980810,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-16",
+    "minPrice": 2385587000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "observed",
+  "specialNote": "1. 일괄매각, 제시외 건물 등(㉠~㈄) 및 기계기구 포함 2. 공장 및 광업재단 저당법 제6조 목록 제2017-47호, 제2018-98호, 제2018-192호는 제2017-46호와 중복임 3. 공장 및 광업재단 저당법 제6조 목록 제2020-244호는 확인불명으로 감정에서 제외됨 4. 목록8 의 지목은 '도로'이나 현황은 '공업용지'임 5. 주식회사 케이에스식품(대표이사 문혜린)으로부터 복전비용, 한국전력공사 보증료 등 필요비 및 유익비 등 합계 금 736,192,138원에 대하여 유치권신고서(2026.9.16.접수) 및 유치권신고보충서(2026.9.21.접수, 매각목적물 내 제3자 소유 냉동제품 약 40톤이 존치되어 있다는 주장 포함)가 제출되었으나 그 성립여부는 불분명함(2026.9.22. 추가기재)"
  },
  {
   "id": "jeonbuk-2025타경31505-1",
@@ -3061,39 +3280,34 @@
   "courtRoom": "제101호법정",
   "deposit": 278100,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 724,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-07-06",
+    "date": "2026-06-22",
     "minPrice": 11584000,
-    "result": "신건"
+    "result": "유찰"
    },
    {
     "date": "2026-08-10",
-    "minPrice": 11584000,
+    "minPrice": 8109000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-14",
-    "minPrice": 8108568,
+    "date": "2026-09-28",
+    "minPrice": 5676000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 5675835,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 3972971,
+    "date": "2026-11-16",
+    "minPrice": 3973000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "-지분매각(공유자 우선매수신고는 1회에 한함) -지상에 소재하는 소유자 미상의 제시외 건물(무허가건물/주택(장기간 공가))은 매각에서 제외함 -지분평가(소유권행사를 제한받는 경우 : ￦9,170,660)"
  },
  {
@@ -3115,45 +3329,84 @@
   "courtRoom": "제101호법정",
   "deposit": 467400,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 6467,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-06-01",
+    "date": "2026-05-11",
     "minPrice": 27808100,
-    "result": "신건"
+    "result": "유찰"
    },
    {
-    "date": "2026-07-06",
-    "minPrice": 27808100,
+    "date": "2026-06-22",
+    "minPrice": 19466000,
     "result": "유찰"
    },
    {
     "date": "2026-08-10",
-    "minPrice": 19465914,
+    "minPrice": 13626000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-14",
-    "minPrice": 13626310,
+    "date": "2026-09-28",
+    "minPrice": 9538000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 9538537,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 6677059,
+    "date": "2026-11-16",
+    "minPrice": 6677000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "-농지취득자격증명 제출 요함(미제출시 보증금 몰수) -맹지로서, 인접지를 통하여 진・출입함 -일부가 위성 지도상 묘지로 추정, 분묘기지권 성립여부 불분명(감정평가서 참조)"
+ },
+ {
+  "id": "jeonbuk-2025타경31604-1",
+  "court": "전주지방법원",
+  "courtCode": "B000520",
+  "caseNo": "2025타경31604",
+  "itemNo": "1",
+  "category": "아파트",
+  "address": "전북특별자치도 전주시 덕진구 우아동3가 599 우신아파트 7동 5층509호",
+  "region": "전북",
+  "district": "전주시 덕진구",
+  "appraisalPrice": 110000000,
+  "minPrice": 53900000,
+  "priceRatio": 0.49,
+  "failCount": 2,
+  "saleDate": "2026-12-28",
+  "saleTime": "10:00",
+  "courtRoom": "제101호법정",
+  "deposit": 5390000,
+  "depositRate": 10,
+  "depositSource": "observed",
+  "areaBuilding": 58.86,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-22",
+    "minPrice": 110000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-10",
+    "minPrice": 77000000,
+    "result": "변경"
+   },
+   {
+    "date": "2026-11-16",
+    "minPrice": 77000000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "observed",
+  "specialNote": null
  },
  {
   "id": "jeonbuk-2025타경31650-1",
@@ -3174,34 +3427,29 @@
   "courtRoom": "제101호법정",
   "deposit": 13514200,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 448.34,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-08-10",
-    "minPrice": 394000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
+    "date": "2026-02-02",
     "minPrice": 394000000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
+    "date": "2026-03-23",
     "minPrice": 275800000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
+    "date": "2026-05-11",
     "minPrice": 193060000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": null
  },
  {
@@ -3223,7 +3471,7 @@
   "courtRoom": "제101호법정",
   "deposit": 4394700,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 601,
   "areaLand": null,
   "photoUrl": null,
@@ -3232,25 +3480,20 @@
    {
     "date": "2026-08-10",
     "minPrice": 128125260,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 128125260,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 89687706,
+    "date": "2026-09-28",
+    "minPrice": 89688000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 62781412,
+    "date": "2026-11-16",
+    "minPrice": 62782000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "- 일괄매각, 제시외 건물 포함"
  },
  {
@@ -3272,7 +3515,7 @@
   "courtRoom": "제101호법정",
   "deposit": 6599500,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 1868,
   "photoUrl": null,
@@ -3281,25 +3524,20 @@
    {
     "date": "2026-08-10",
     "minPrice": 192404000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 192404000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 134683091,
+    "date": "2026-09-28",
+    "minPrice": 134683000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 94278368,
+    "date": "2026-11-16",
+    "minPrice": 94278000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "- 농지취득자격증명 제출 요함(미제출시 보증금 몰수)"
  },
  {
@@ -3321,7 +3559,7 @@
   "courtRoom": "제101호법정",
   "deposit": 415500,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 982,
   "photoUrl": null,
@@ -3330,25 +3568,20 @@
    {
     "date": "2026-08-10",
     "minPrice": 12111330,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 12111330,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 8478485,
+    "date": "2026-09-28",
+    "minPrice": 8478000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 5935327,
+    "date": "2026-11-16",
+    "minPrice": 5935000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "- 지분매각임(공유자우선매수권행사는 1회에 한함) - 농지취득자격증명 제출 요함(미제출시 보증금 몰수) - 한전 철탑 및 선하지임"
  },
  {
@@ -3370,49 +3603,44 @@
   "courtRoom": "제101호법정",
   "deposit": 2353000,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 42,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-04-27",
-    "minPrice": 200000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-01",
+    "date": "2026-03-23",
     "minPrice": 200000000,
     "result": "유찰"
    },
    {
-    "date": "2026-07-06",
-    "minPrice": 140000198,
+    "date": "2026-05-11",
+    "minPrice": 140000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-22",
+    "minPrice": 98000000,
     "result": "유찰"
    },
    {
     "date": "2026-08-10",
-    "minPrice": 98000278,
+    "minPrice": 68600000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-14",
-    "minPrice": 68600292,
+    "date": "2026-09-28",
+    "minPrice": 48020000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 48020272,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 33614238,
+    "date": "2026-11-16",
+    "minPrice": 33614000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": null
  },
  {
@@ -3434,49 +3662,44 @@
   "courtRoom": "제101호법정",
   "deposit": 2353000,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 42,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-04-27",
-    "minPrice": 200000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-06-01",
+    "date": "2026-03-23",
     "minPrice": 200000000,
     "result": "유찰"
    },
    {
-    "date": "2026-07-06",
-    "minPrice": 140000198,
+    "date": "2026-05-11",
+    "minPrice": 140000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-22",
+    "minPrice": 98000000,
     "result": "유찰"
    },
    {
     "date": "2026-08-10",
-    "minPrice": 98000278,
+    "minPrice": 68600000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-14",
-    "minPrice": 68600292,
+    "date": "2026-09-28",
+    "minPrice": 48020000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 48020272,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 33614238,
+    "date": "2026-11-16",
+    "minPrice": 33614000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": null
  },
  {
@@ -3498,39 +3721,39 @@
   "courtRoom": "제101호법정",
   "deposit": 3937600,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 80.07,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-07-06",
+    "date": "2026-03-23",
     "minPrice": 164000000,
-    "result": "신건"
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-11",
+    "minPrice": 114800000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-22",
+    "minPrice": 80360000,
+    "result": "유찰"
    },
    {
     "date": "2026-08-10",
-    "minPrice": 164000000,
+    "minPrice": 56252000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-14",
-    "minPrice": 114799708,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-19",
-    "minPrice": 80359592,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 56251571,
-    "result": "유찰"
+    "date": "2026-09-28",
+    "minPrice": 39376000,
+    "result": "변경"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": null
  },
  {
@@ -3552,7 +3775,7 @@
   "courtRoom": "제101호법정",
   "deposit": 456500,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 1210,
   "photoUrl": null,
@@ -3561,25 +3784,20 @@
    {
     "date": "2026-08-10",
     "minPrice": 13310000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 13310000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 9316776,
+    "date": "2026-09-28",
+    "minPrice": 9317000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 6521586,
+    "date": "2026-11-16",
+    "minPrice": 6522000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "1. 지분매각임(공유자우선매수권행사는 1회에 한함) 2. 농지취득자격증명 필요(미제출시 보증금 미반환) 3. 공부상 지목이 전이나, 현황 일부는 묘지로 이용 중임"
  },
  {
@@ -3601,7 +3819,7 @@
   "courtRoom": "제101호법정",
   "deposit": 250000,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 178,
   "areaLand": null,
   "photoUrl": null,
@@ -3610,25 +3828,20 @@
    {
     "date": "2026-08-10",
     "minPrice": 7288390,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 7288390,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 5101929,
+    "date": "2026-09-28",
+    "minPrice": 5102000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 3571389,
+    "date": "2026-11-16",
+    "minPrice": 3571000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "- 일괄매각 - 지분매각임(공유자우선매수권행사는 1회에 한함) - 농지취득자격증명 제출 요함(미제출시 보증금 몰수)"
  },
  {
@@ -3650,7 +3863,7 @@
   "courtRoom": "제101호법정",
   "deposit": 113400,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 139,
   "areaLand": null,
   "photoUrl": null,
@@ -3659,25 +3872,20 @@
    {
     "date": "2026-08-10",
     "minPrice": 3305850,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 3305850,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 2314159,
+    "date": "2026-09-28",
+    "minPrice": 2314000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 1619955,
+    "date": "2026-11-16",
+    "minPrice": 1620000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "- 일괄매각 - 지분매각임(공유자우선매수권행사는 1회에 한함)"
  },
  {
@@ -3699,7 +3907,7 @@
   "courtRoom": "제101호법정",
   "deposit": 1546400,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 499,
   "areaLand": null,
   "photoUrl": null,
@@ -3708,25 +3916,20 @@
    {
     "date": "2026-08-10",
     "minPrice": 45083490,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 45083490,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 31558690,
+    "date": "2026-09-28",
+    "minPrice": 31558000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 22091256,
+    "date": "2026-11-16",
+    "minPrice": 22091000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "- 일괄매각, 제시외 건물 포함 - 지분매각임(공유자우선매수권행사는 1회에 한함) - 지상에 해체 및 철거가 용이한 쇠파이프 구조물이 소재함"
  },
  {
@@ -3748,39 +3951,34 @@
   "courtRoom": "제101호법정",
   "deposit": 893200,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 46,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-07-06",
+    "date": "2026-06-22",
     "minPrice": 37200000,
-    "result": "신건"
+    "result": "유찰"
    },
    {
     "date": "2026-08-10",
-    "minPrice": 37200000,
+    "minPrice": 26040000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-14",
-    "minPrice": 26040204,
+    "date": "2026-09-28",
+    "minPrice": 18228000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 18228286,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 12759900,
+    "date": "2026-11-16",
+    "minPrice": 12760000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": null
  },
  {
@@ -3802,44 +4000,39 @@
   "courtRoom": "제101호법정",
   "deposit": 109700,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 261,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-06-01",
+    "date": "2026-05-11",
     "minPrice": 6525000,
-    "result": "신건"
+    "result": "유찰"
    },
    {
-    "date": "2026-07-06",
-    "minPrice": 6525000,
+    "date": "2026-06-22",
+    "minPrice": 4568000,
     "result": "유찰"
    },
    {
     "date": "2026-08-10",
-    "minPrice": 4567786,
+    "minPrice": 3198000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-14",
-    "minPrice": 3197650,
+    "date": "2026-09-28",
+    "minPrice": 2239000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 2238495,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 1567045,
+    "date": "2026-11-16",
+    "minPrice": 1567000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "농지취득자격증명 필요"
  },
  {
@@ -4513,44 +4706,39 @@
   "courtRoom": "제101호법정",
   "deposit": 1175100,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 7812,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-06-01",
-    "minPrice": 82416600,
-    "result": "신건"
+    "date": "2026-05-11",
+    "minPrice": 69917400,
+    "result": "유찰"
    },
    {
-    "date": "2026-07-06",
-    "minPrice": 82416600,
+    "date": "2026-06-22",
+    "minPrice": 48942000,
     "result": "유찰"
    },
    {
     "date": "2026-08-10",
-    "minPrice": 55824741,
+    "minPrice": 34259000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-14",
-    "minPrice": 37812792,
+    "date": "2026-09-28",
+    "minPrice": 23981000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 25612429,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 17348535,
+    "date": "2026-11-16",
+    "minPrice": 16787000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "- 지분매각(공유자우선매수신고는 1회에 한함) - 인접 도로상태는 맹지임 - 최저매각가격은 지상의 분묘소재 등으로 소유권 제한 가격임"
  },
  {
@@ -4572,54 +4760,49 @@
   "courtRoom": "제101호법정",
   "deposit": 4422500,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 59.74,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-03-23",
-    "minPrice": 537000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-04-27",
+    "date": "2025-08-11",
     "minPrice": 537000000,
     "result": "유찰"
    },
    {
-    "date": "2026-06-01",
-    "minPrice": 375900900,
+    "date": "2025-09-22",
+    "minPrice": 375900000,
     "result": "유찰"
    },
    {
-    "date": "2026-07-06",
-    "minPrice": 263131260,
+    "date": "2025-11-10",
+    "minPrice": 263130000,
     "result": "유찰"
    },
    {
-    "date": "2026-08-10",
-    "minPrice": 184192322,
+    "date": "2025-12-22",
+    "minPrice": 184191000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-14",
-    "minPrice": 128934934,
+    "date": "2026-05-11",
+    "minPrice": 128934000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 90254670,
+    "date": "2026-09-28",
+    "minPrice": 90254000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 63178420,
+    "date": "2026-11-16",
+    "minPrice": 63178000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": null
  },
  {
@@ -4641,34 +4824,29 @@
   "courtRoom": "제101호법정",
   "deposit": 268191700,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 779.04,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-08-10",
-    "minPrice": 7819000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
+    "date": "2026-03-23",
     "minPrice": 7819000000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
+    "date": "2026-05-11",
     "minPrice": 5473300000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
+    "date": "2026-11-16",
     "minPrice": 3831310000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "일괄매각"
  },
  {
@@ -4690,44 +4868,39 @@
   "courtRoom": "제101호법정",
   "deposit": 11630400,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 52.65,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-06-01",
+    "date": "2026-05-11",
     "minPrice": 692000000,
-    "result": "신건"
+    "result": "유찰"
    },
    {
-    "date": "2026-07-06",
-    "minPrice": 692000000,
+    "date": "2026-06-22",
+    "minPrice": 484400000,
     "result": "유찰"
    },
    {
     "date": "2026-08-10",
-    "minPrice": 484399633,
+    "minPrice": 339080000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-14",
-    "minPrice": 339079487,
+    "date": "2026-09-28",
+    "minPrice": 237356000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 237355461,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 166148697,
+    "date": "2026-11-16",
+    "minPrice": 166149000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "일괄매각"
  },
  {
@@ -4749,7 +4922,7 @@
   "courtRoom": "제101호법정",
   "deposit": 3029100,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 147,
   "areaLand": null,
   "photoUrl": null,
@@ -4758,25 +4931,20 @@
    {
     "date": "2026-08-10",
     "minPrice": 88311340,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 88311340,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 61818081,
+    "date": "2026-09-28",
+    "minPrice": 61818000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 43272757,
+    "date": "2026-11-16",
+    "minPrice": 43273000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "- 일괄매각, 제시외 건물 포함 - 건물 기호2-가) 및 제시외건물 ㄱ)은 현황 타인소유의 인접 토지(김제시 성덕면 남포리 291-8) 지상에 걸쳐서 소재함"
  },
  {
@@ -4798,7 +4966,7 @@
   "courtRoom": "제101호법정",
   "deposit": 1925400,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 1782,
   "photoUrl": null,
@@ -4807,25 +4975,20 @@
    {
     "date": "2026-08-10",
     "minPrice": 56133000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 56133000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 39293359,
+    "date": "2026-09-28",
+    "minPrice": 39293000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 27505533,
+    "date": "2026-11-16",
+    "minPrice": 27505000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "농지취득자격증명 제출 필요(미제출시 보증금 몰수)"
  },
  {
@@ -4847,39 +5010,34 @@
   "courtRoom": "제101호법정",
   "deposit": 8549900,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 654,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-07-06",
-    "minPrice": 356100000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-10",
+    "date": "2026-03-23",
     "minPrice": 356100000,
     "result": "유찰"
    },
    {
-    "date": "2026-09-14",
-    "minPrice": 249269555,
+    "date": "2026-05-11",
+    "minPrice": 249270000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 174488378,
+    "date": "2026-06-22",
+    "minPrice": 174489000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 122141646,
+    "date": "2026-11-16",
+    "minPrice": 122142000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "일괄매각 목록10-농지취득자격증명 필요"
  },
  {
@@ -4901,7 +5059,7 @@
   "courtRoom": "제101호법정",
   "deposit": 5145000,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 239.755,
   "areaLand": null,
   "photoUrl": null,
@@ -4910,25 +5068,20 @@
    {
     "date": "2026-08-10",
     "minPrice": 150000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 150000000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
+    "date": "2026-09-28",
     "minPrice": 105000000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
+    "date": "2026-11-16",
     "minPrice": 73500000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": null
  },
  {
@@ -4950,39 +5103,34 @@
   "courtRoom": "제101호법정",
   "deposit": 18199600,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 54.3075,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-07-06",
+    "date": "2026-03-23",
     "minPrice": 758000000,
-    "result": "신건"
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-11",
+    "minPrice": 530600000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-22",
+    "minPrice": 371420000,
+    "result": "유찰"
    },
    {
     "date": "2026-08-10",
-    "minPrice": 758000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 530600146,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-19",
-    "minPrice": 371420204,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 259994214,
+    "minPrice": 259994000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "일괄매각"
  },
  {
@@ -5004,39 +5152,34 @@
   "courtRoom": "제101호법정",
   "deposit": 11981000,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": 71.5031,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-07-06",
+    "date": "2026-03-23",
     "minPrice": 499000000,
-    "result": "신건"
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-11",
+    "minPrice": 349300000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-22",
+    "minPrice": 244510000,
+    "result": "유찰"
    },
    {
     "date": "2026-08-10",
-    "minPrice": 499000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 349300073,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-19",
-    "minPrice": 244510102,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-23",
-    "minPrice": 171157107,
+    "minPrice": 171157000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": null
  },
  {
@@ -5107,7 +5250,7 @@
   "courtRoom": "제101호법정",
   "deposit": 68508000,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 5660,
   "photoUrl": null,
@@ -5115,26 +5258,21 @@
   "history": [
    {
     "date": "2026-08-10",
-    "minPrice": 2006371850,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 2006371850,
+    "minPrice": 1997315850,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 1402344494,
+    "date": "2026-09-28",
+    "minPrice": 1398121000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 980162316,
+    "date": "2026-11-16",
+    "minPrice": 978685000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "일괄매각. 제시외 수목 포함 목록1,2-분묘 수기가 소재함"
  },
  {
@@ -5725,29 +5863,29 @@
   "courtRoom": "제101호법정",
   "deposit": 1019300,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 1190,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-09-14",
-    "minPrice": 21896000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-10-19",
-    "minPrice": 21896000,
+    "date": "2026-06-22",
+    "minPrice": 20801200,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 14939409,
+    "date": "2026-08-10",
+    "minPrice": 14561000,
     "result": "유찰"
+   },
+   {
+    "date": "2026-09-28",
+    "minPrice": 10193000,
+    "result": "변경"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "1.지분매각(공유자 우선매수권 행사 1회로 제한) 2.연고자 미상의 분묘 수기가 소재함 3.지상에 이동이 용이한 컨테이너 창고가 소재(매각제외)"
  },
  {
@@ -5769,7 +5907,7 @@
   "courtRoom": "제101호법정",
   "deposit": 1135900,
   "depositRate": 10,
-  "depositSource": "estimated",
+  "depositSource": "observed",
   "areaBuilding": null,
   "areaLand": 774,
   "photoUrl": null,
@@ -5778,25 +5916,20 @@
    {
     "date": "2026-08-10",
     "minPrice": 33115030,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-14",
-    "minPrice": 33115030,
     "result": "유찰"
    },
    {
-    "date": "2026-10-19",
-    "minPrice": 23180892,
+    "date": "2026-09-28",
+    "minPrice": 23181000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-23",
-    "minPrice": 16226883,
+    "date": "2026-11-16",
+    "minPrice": 16227000,
     "result": "유찰"
    }
   ],
-  "historySource": "estimated",
+  "historySource": "observed",
   "specialNote": "일괄매각 농지취득자격증명 필요"
  }
 ]
