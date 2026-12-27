@@ -18,24 +18,29 @@
   "courtRoom": "경매입찰법정(제6호)",
   "deposit": 392000,
   "depositRate": 10,
-  "depositSource": "observed",
+  "depositSource": "estimated",
   "areaBuilding": null,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-10-15",
+    "date": "2026-09-16",
+    "minPrice": 8000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-10-21",
     "minPrice": 8000000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-19",
+    "date": "2026-11-25",
     "minPrice": 5600000,
     "result": "유찰"
    }
   ],
-  "historySource": "observed",
+  "historySource": "estimated",
   "specialNote": null
  },
  {
@@ -57,29 +62,34 @@
   "courtRoom": "경매입찰법정(제6호)",
   "deposit": 1372000,
   "depositRate": 10,
-  "depositSource": "observed",
+  "depositSource": "estimated",
   "areaBuilding": null,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-09-10",
+    "date": "2026-08-12",
+    "minPrice": 40000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-16",
     "minPrice": 40000000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-15",
+    "date": "2026-10-21",
     "minPrice": 28000000,
     "result": "유찰"
    },
    {
-    "date": "2026-11-19",
+    "date": "2026-11-25",
     "minPrice": 19600000,
     "result": "유찰"
    }
   ],
-  "historySource": "observed",
+  "historySource": "estimated",
   "specialNote": null
  }
 ]
