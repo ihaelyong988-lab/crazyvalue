@@ -202,85 +202,6 @@
   "specialNote": "-일괄매각 가동호 건물(단독주택)은 공부상 '대곡리 119-29, 119-33' 양 지상 소재이나 현황은 '대곡리 119-29' 단일 지상에 소재함 -목록1,2,3,11은 지분매각임 -목록7,8,9,12는 농지취득증명서 제출요함(미제출시 보증금 미반환) -목록8,12 공부상 '전'이나 현황은 '도로'로 이용중임 목록10 지상에 소재하는 수목은 토지가격에 포함하여 평가함"
  },
  {
-  "id": "chungbuk-2024타경33432-9",
-  "court": "충주지원",
-  "courtCode": "B000271",
-  "caseNo": "2024타경33432",
-  "itemNo": "9",
-  "category": "상가",
-  "address": "충청북도 음성군 맹동면 장성3길 13-5 3층301호 (스카이타워)",
-  "region": "충북",
-  "district": "음성군",
-  "appraisalPrice": 344000000,
-  "minPrice": 46171000,
-  "priceRatio": 0.1342,
-  "failCount": 9,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "제3호법정",
-  "deposit": 4617100,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-01-19",
-    "minPrice": 344000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-02-23",
-    "minPrice": 344000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-03-30",
-    "minPrice": 275200067,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-05-04",
-    "minPrice": 220160108,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-06-08",
-    "minPrice": 176128129,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-07-13",
-    "minPrice": 140902538,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-17",
-    "minPrice": 112722058,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 90177668,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 72142152,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 57713736,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 당해 목적물의 전유부분 면적이 '등기부상 130.08㎡ 및 대지권비율 1103.4분의 42.3188'이나 2026. 9. 21. 음성군의 정보공개 내용에 의하면 전유부 합병에 따른 면적 변경으로 '건축물대장 및 현황은 157.92㎡ 및 대지권비율 1103.4분의 51.376㎡'로 확인되므로 이에 따른 부동산표시변경등기 절차 등은 매수시 반드시 확인 바람."
- },
- {
   "id": "chungbuk-2024타경3561-1",
   "court": "충주지원",
   "courtCode": "B000271",
@@ -3791,6 +3712,104 @@
   ],
   "historySource": "estimated",
   "specialNote": "1.일괄매각 2.목록1은 일부 선하지인 바, 위성사진 등을 참고로 개략적인 면적산출 후 공법상 이용상의 제한을 감안하여 감정평가함(감정평가서 참조) 3. 본건 남측에 목측으로 확인 가능한 담장 소재하나 정확한 지적, 경계확인이 어려워 감안하지 않고 감정평가함(감정평가서 참조) 4.본건 지상에 소재하는 제시외 건물 기호㉠㉡㉢㉣은 매각대상 아님(감정평가서 참조). 제시외 건물을 위한 법정지상권 성립여부 불분명. 5.현황조사보고서의 목록1의 제시외 컨테이너 2조 및 컨테이너 기존 벽체이용 철골조 천막 조립식판넬 지붕, 목조 조립식판넬 창고 2조, 목조 대문, 지하수 펌프시설 관정, 목조 지붕 비가림막 및 차양, 목조 지붕 계수대, 인공으로 만든 계곡 폭포, 목조 다리 소재하나 매각대상 아님. 6. 본건 지상에 제시외 분묘 수기(평장묘)소재하며 분묘기지권성립여부 불분명(현황조사보고서 및 감정평가서 참조) 7.목록1)지상소재 매각 대상 아닌 관정(현황조사보고서의 \"지하수 펌프시설 관정\"을 지칭하는 것으로 보임)은 항공사진상 목록2)지상에 소재하는 \"관수시설\"로 정착물이 아니므로 감정평가에서 제외(감정평가서 참조)."
+ },
+ {
+  "id": "chungbuk-2025타경5417-4",
+  "court": "제천지원",
+  "courtCode": "B000272",
+  "caseNo": "2025타경5417",
+  "itemNo": "4",
+  "category": "토지",
+  "address": "충청북도 제천시 한수면 송계리 920",
+  "region": "충북",
+  "district": "제천시",
+  "appraisalPrice": 51612000,
+  "minPrice": 23122000,
+  "priceRatio": 0.448,
+  "failCount": 3,
+  "saleDate": "2027-01-04",
+  "saleTime": "10:00",
+  "courtRoom": "경매법정",
+  "deposit": 2312200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1564,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-17",
+    "minPrice": 51612000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-21",
+    "minPrice": 51612000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-26",
+    "minPrice": 39491981,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-30",
+    "minPrice": 30218100,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "1.농지취득자격증명서 필요(미제출시 매수보증금 몰수) 2.지목 \"전\"이나 현황 묵전상태임. 3.지적상 맹지임. 인접지를 통해 접근가능(감정평가서 참조)"
+ },
+ {
+  "id": "chungbuk-2025타경5417-5",
+  "court": "제천지원",
+  "courtCode": "B000272",
+  "caseNo": "2025타경5417",
+  "itemNo": "5",
+  "category": "토지",
+  "address": "충청북도 제천시 한수면 송계리 916",
+  "region": "충북",
+  "district": "제천시",
+  "appraisalPrice": 26499000,
+  "minPrice": 11871000,
+  "priceRatio": 0.448,
+  "failCount": 3,
+  "saleDate": "2027-01-04",
+  "saleTime": "10:00",
+  "courtRoom": "경매법정",
+  "deposit": 1187100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 803,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-17",
+    "minPrice": 26499000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-21",
+    "minPrice": 26499000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-26",
+    "minPrice": 20275991,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-30",
+    "minPrice": 15514390,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "1.농지취득자격증명서 필요(미제출시 매수보증금 몰수) 2.지목 \"전\"이나 현황 묵전상태임. 3.지적상 맹지임. 인접지를 통해 접근가능(감정평가서 참조)"
  },
  {
   "id": "chungbuk-2025타경5451-1",

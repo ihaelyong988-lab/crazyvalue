@@ -1548,60 +1548,6 @@
   "specialNote": null
  },
  {
-  "id": "gyeongbuk-2025타경612-1",
-  "court": "포항지원",
-  "courtCode": "B000317",
-  "caseNo": "2025타경612",
-  "itemNo": "1",
-  "category": "오피스텔",
-  "address": "경상북도 포항시 북구 덕산동 122-5",
-  "region": "경북",
-  "district": "포항시 북구",
-  "appraisalPrice": 956502850,
-  "minPrice": 229655000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "제3호법정",
-  "deposit": 22965500,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 366.3,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-07-13",
-    "minPrice": 956502850,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-17",
-    "minPrice": 956502850,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 669551022,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 468685035,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 328079048,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "일괄매각. 제시외 건물 포함. 목록2: 3층은 공부상 면적이 96.43㎡이나 실제 일부 멸실되어 46.75㎡(실측면적)임."
- },
- {
   "id": "gyeongbuk-2026타경23-1",
   "court": "포항지원",
   "courtCode": "B000317",
@@ -1845,55 +1791,6 @@
   ],
   "historySource": "estimated",
   "specialNote": "채권자는 매수인에 대해 배당받지 못하는 잔액에 대한 임대차보증금 반환청구권을 포기하고, 임차권등기를 말소하는 것을 조건으로 매각"
- },
- {
-  "id": "gyeongbuk-2026타경3031-1",
-  "court": "포항지원",
-  "courtCode": "B000317",
-  "caseNo": "2026타경3031",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경상북도 포항시 북구 청하면 고현리 280",
-  "region": "경북",
-  "district": "포항시 북구",
-  "appraisalPrice": 335360000,
-  "minPrice": 115028000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "제3호법정",
-  "deposit": 11502800,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 4192,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 335360000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 335360000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 234751673,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 164325943,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "농지취득자격증명 제출요(미제출시 보증금 미반환)"
  },
  {
   "id": "gyeongbuk-2026타경3036-1",
@@ -2188,5 +2085,472 @@
   ],
   "historySource": "estimated",
   "specialNote": null
+ },
+ {
+  "id": "gyeongbuk-2024타경41977-1",
+  "court": "대구서부지원",
+  "courtCode": "B000320",
+  "caseNo": "2024타경41977",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상북도 성주군 용암면 용정리 422",
+  "region": "경북",
+  "district": "성주군",
+  "appraisalPrice": 43648000,
+  "minPrice": 862000,
+  "priceRatio": 0.0197,
+  "failCount": 11,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "1층입찰법정",
+  "deposit": 86200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1567,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2025-11-11",
+    "minPrice": 43648000,
+    "result": "신건"
+   },
+   {
+    "date": "2025-12-16",
+    "minPrice": 43648000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-01-20",
+    "minPrice": 30550175,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-02-24",
+    "minPrice": 21382726,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 14966230,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 10475187,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 7331809,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 5131691,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 3591781,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 2513965,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 1759578,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 1231567,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "맹지. 지분매각임. 공유자 우선매수권 있음(행사제한 1회)."
+ },
+ {
+  "id": "gyeongbuk-2025타경31765-1",
+  "court": "대구서부지원",
+  "courtCode": "B000320",
+  "caseNo": "2025타경31765",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상북도 성주군 초전면 칠선리 434",
+  "region": "경북",
+  "district": "성주군",
+  "appraisalPrice": 39620000,
+  "minPrice": 3262000,
+  "priceRatio": 0.0823,
+  "failCount": 7,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "1층입찰법정",
+  "deposit": 326200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1415,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-03-31",
+    "minPrice": 39620000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 39620000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 27732935,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 19412308,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 13588094,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 9511300,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 6657654,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 4660179,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "지적도상 맹지. 연고자 미상의 분묘 2기 소재하며 분묘기지권 성립 여지 있음. 농지취득자격증명 제출 필요(매각결정기일까지 미제출 시 매수신청보증금을 반환하지 아니함)"
+ },
+ {
+  "id": "gyeongbuk-2025타경32292-1",
+  "court": "대구서부지원",
+  "courtCode": "B000320",
+  "caseNo": "2025타경32292",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상북도 성주군 대가면 금산리 산76-2",
+  "region": "경북",
+  "district": "성주군",
+  "appraisalPrice": 38716500,
+  "minPrice": 6506000,
+  "priceRatio": 0.168,
+  "failCount": 5,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "1층입찰법정",
+  "deposit": 650600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 14610,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-09",
+    "minPrice": 38716500,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 38716500,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 27100649,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 18969823,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 13278434,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 9294595,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "지분매각, 공유자의 우선매수신고는 1회에 한하여 행사할 수 있음(공유자가 우선매수권 신고 후 매각기일까지 매각보증금을 미납하여 실효되는 경우에는 그 공유자는 이후 매각기일부터는 우선매수권을 행사할 수 없음). 연고미상의 분묘가 존재하며 분묘기지권 성립 여지 있음."
+ },
+ {
+  "id": "gyeongbuk-2025타경3880-1",
+  "court": "대구서부지원",
+  "courtCode": "B000320",
+  "caseNo": "2025타경3880",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "경상북도 성주군 성주읍 경산리 403-2",
+  "region": "경북",
+  "district": "성주군",
+  "appraisalPrice": 153590250,
+  "minPrice": 51781000,
+  "priceRatio": 0.3371,
+  "failCount": 3,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "1층입찰법정",
+  "deposit": 5178100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 30,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-18",
+    "minPrice": 153590250,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 153590250,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 106897097,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 74399184,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각. 제시외 건물 포함. 목록1, 4는 지분매각. 목록1,4 토지(일부) 현황 도로며 감안하여 평가. 목록3 공부상 기와지붕이나 실제 강판기와지붕. 목록4 지상 매각대상이 아닌 타인소유 건물(토지사용권리관계 불분명)이 존재하며 이를 감안하여 토지 평가."
+ },
+ {
+  "id": "gyeongbuk-2026타경3180-1",
+  "court": "대구서부지원",
+  "courtCode": "B000320",
+  "caseNo": "2026타경3180",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "사용본거지 : 경북 고령군 개진면 개진산단길 40-47 (양전리 293)",
+  "region": "경북",
+  "district": "고령군",
+  "appraisalPrice": 25000000,
+  "minPrice": 6002000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "1층입찰법정",
+  "deposit": 600200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-14",
+    "minPrice": 25000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 25000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 17499636,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 12249490,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 8574464,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "gyeongbuk-2026타경3251-1",
+  "court": "대구서부지원",
+  "courtCode": "B000320",
+  "caseNo": "2026타경3251",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상북도 성주군 선남면 취곡리 223-2",
+  "region": "경북",
+  "district": "성주군",
+  "appraisalPrice": 174420000,
+  "minPrice": 59825000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "1층입찰법정",
+  "deposit": 5982500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 513,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-18",
+    "minPrice": 174420000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 174420000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 122093279,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 85464790,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "gyeongbuk-2026타경56-1",
+  "court": "대구서부지원",
+  "courtCode": "B000320",
+  "caseNo": "2026타경56",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "경상북도 성주군 수륜면 백운리 887",
+  "region": "경북",
+  "district": "성주군",
+  "appraisalPrice": 596391000,
+  "minPrice": 204561000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "1층입찰법정",
+  "deposit": 20456100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 990,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-18",
+    "minPrice": 596391000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 596391000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 417472943,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 292230530,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각. 목록3~6과 관련하여 농지취득자격증명 제출 필요(미제출시 매수보증금 미반환). 이동 및 철거 용이한 농막, 비닐하우스 지상 구조물은 매각 제외. 목록3 지목은 '답'이나 '전'으로 이용 중임. 목록4 지목은 '답'이나 현황은 '전' 및 일부 '도로'(감안가)"
+ },
+ {
+  "id": "gyeongbuk-2026타경62-1",
+  "court": "대구서부지원",
+  "courtCode": "B000320",
+  "caseNo": "2026타경62",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "경상북도 고령군 덕곡면 노리 508-7",
+  "region": "경북",
+  "district": "고령군",
+  "appraisalPrice": 597342900,
+  "minPrice": 204888000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "1층입찰법정",
+  "deposit": 20488800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 690,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-18",
+    "minPrice": 597342900,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 597342900,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 418139612,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 292697436,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각. 제시외 건물 포함. 토지의 각종 조경시설 등은 평가에 포함. 목록3, 4의 지목은 답이나 현황은 답기타(주거용)임. 목록3, 4 토지와 관련하여 농지취득자격증명 제출 필요(미제출시 매수보증금 미반환). 목록5 토지 일부는 도로기타(주거용)으로 이용중. 제시외 목록5-1 차고 일부는 대상토지 외 지상에 소재함."
  }
 ]

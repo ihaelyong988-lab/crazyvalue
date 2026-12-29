@@ -1,162 +1,5 @@
 [
  {
-  "id": "seoul-2026타경10321-1",
-  "court": "천안지원",
-  "courtCode": "B000283",
-  "caseNo": "2026타경10321",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "사용본거지 : 서울 중구 청구로24길 12-4 (신당동)",
-  "region": "서울",
-  "district": "중구",
-  "appraisalPrice": 23000000,
-  "minPrice": 7889000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-29",
-  "saleTime": "10:00",
-  "courtRoom": "제101호법정(3번출입구)",
-  "deposit": 788900,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-11",
-    "minPrice": 23000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-15",
-    "minPrice": 23000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-20",
-    "minPrice": 16100000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-24",
-    "minPrice": 11270000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "주행거리 155,025km"
- },
- {
-  "id": "seoul-2026타경50898-1",
-  "court": "안산지원",
-  "courtCode": "B250826",
-  "caseNo": "2026타경50898",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "사용본거지 : 서울특별시 송파구 양산로 40-14 (거여동)",
-  "region": "서울",
-  "district": "송파구",
-  "appraisalPrice": 35000000,
-  "minPrice": 12005000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2026-12-29",
-  "saleTime": "10:30",
-  "courtRoom": "본관1층경매법정",
-  "deposit": 1200500,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-11",
-    "minPrice": 35000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-15",
-    "minPrice": 35000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-20",
-    "minPrice": 24500000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-24",
-    "minPrice": 17150000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1. 자동차등록원부상 용도는 '자가용(88머7444)' 이나 종전 등록번호인 '경기 89바8754'는 차량 용도가 영업용인바, 용도 변경여부 등 재확인요하며 종전 번호판 미반환. 2. 본 차량은 2016. 11. 3.자로 구조변경(물품적재장치)되었고, 변경후 내역은 윙바디(양방향 메인형항온항습기 끝단표시등)임."
- },
- {
-  "id": "seoul-2026타경70239-1",
-  "court": "의정부지방법원",
-  "courtCode": "B000214",
-  "caseNo": "2026타경70239",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "소재지 : 서울 동대문구 천호대로91길 12, 4층(장안동)",
-  "region": "서울",
-  "district": "동대문구",
-  "appraisalPrice": 55000000,
-  "minPrice": 9244000,
-  "priceRatio": 0.1681,
-  "failCount": 5,
-  "saleDate": "2026-12-29",
-  "saleTime": "10:30",
-  "courtRoom": "6호입찰법정",
-  "deposit": 924400,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-06-02",
-    "minPrice": 55000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-07-07",
-    "minPrice": 55000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-08-11",
-    "minPrice": 38500125,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-15",
-    "minPrice": 26950175,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-20",
-    "minPrice": 18865184,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-24",
-    "minPrice": 13205671,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
   "id": "seoul-2025타경73876-1",
   "court": "의정부지방법원",
   "courtCode": "B000214",
@@ -1425,6 +1268,2655 @@
    {
     "date": "2026-11-30",
     "minPrice": 150016187,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경51884-1",
+  "court": "서울동부지방법원",
+  "courtCode": "B000211",
+  "caseNo": "2025타경51884",
+  "itemNo": "1",
+  "category": "아파트",
+  "address": "서울특별시 강동구 길동 414-5 골드클래스 9층903호",
+  "region": "서울",
+  "district": "강동구",
+  "appraisalPrice": 607000000,
+  "minPrice": 248627000,
+  "priceRatio": 0.4096,
+  "failCount": 4,
+  "saleDate": "2027-01-04",
+  "saleTime": "10:00",
+  "courtRoom": "101호입찰법정",
+  "deposit": 24862700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 59.91,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-13",
+    "minPrice": 607000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-17",
+    "minPrice": 607000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-21",
+    "minPrice": 485599902,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-26",
+    "minPrice": 388479844,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-11-30",
+    "minPrice": 310783812,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "감정평가서상 본건에 대한 관리비는 수개월간 미납된 것으로 탐문조사됨"
+ },
+ {
+  "id": "seoul-2023타경5885-1",
+  "court": "서울북부지방법원",
+  "courtCode": "B000213",
+  "caseNo": "2023타경5885",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 중랑구 상봉중앙로6가길 6 4층401호 (상봉동,어반힐상봉)",
+  "region": "서울",
+  "district": "중랑구",
+  "appraisalPrice": 298060000,
+  "minPrice": 25603000,
+  "priceRatio": 0.0859,
+  "failCount": 11,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "제101호입찰법정",
+  "deposit": 2560300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2025-11-11",
+    "minPrice": 298060000,
+    "result": "신건"
+   },
+   {
+    "date": "2025-12-16",
+    "minPrice": 298060000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-01-20",
+    "minPrice": 238447865,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-02-24",
+    "minPrice": 190758185,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 152606461,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 122085100,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 97668025,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 78134376,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 62507465,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 50005944,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 40004733,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 32003768,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "제시외 건물 포함"
+ },
+ {
+  "id": "seoul-2024타경108897-1",
+  "court": "서울북부지방법원",
+  "courtCode": "B000213",
+  "caseNo": "2024타경108897",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 강북구 삼양로 627 5층501호 (우이동,무지개그린아트)",
+  "region": "서울",
+  "district": "강북구",
+  "appraisalPrice": 236000000,
+  "minPrice": 12974000,
+  "priceRatio": 0.055,
+  "failCount": 13,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "제101호입찰법정",
+  "deposit": 1297400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2025-09-02",
+    "minPrice": 236000000,
+    "result": "신건"
+   },
+   {
+    "date": "2025-10-07",
+    "minPrice": 236000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-11-11",
+    "minPrice": 188799734,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-12-16",
+    "minPrice": 151039575,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-01-20",
+    "minPrice": 120831490,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-02-24",
+    "minPrice": 96665056,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 77331936,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 61865462,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 49492300,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 39593784,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 31674983,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 25339951,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 20271932,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 16217523,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2024타경113257-1",
+  "court": "서울북부지방법원",
+  "courtCode": "B000213",
+  "caseNo": "2024타경113257",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 강북구 인수봉로23가길 3 102동 2층106호 (수유동,에스에이치스카이)",
+  "region": "서울",
+  "district": "강북구",
+  "appraisalPrice": 260000000,
+  "minPrice": 7318000,
+  "priceRatio": 0.0281,
+  "failCount": 16,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "제101호입찰법정",
+  "deposit": 731800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2025-05-20",
+    "minPrice": 260000000,
+    "result": "신건"
+   },
+   {
+    "date": "2025-06-24",
+    "minPrice": 260000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-07-29",
+    "minPrice": 207999379,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-09-02",
+    "minPrice": 166399007,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-10-07",
+    "minPrice": 133118808,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-11-11",
+    "minPrice": 106494729,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-12-16",
+    "minPrice": 85195529,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-01-20",
+    "minPrice": 68156220,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-02-24",
+    "minPrice": 54524813,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 43619720,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 34895672,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 27916454,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 22333097,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 17866424,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 14293097,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 11434443,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 9147527,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2024타경118123-1",
+  "court": "서울중앙지방법원",
+  "courtCode": "B000210",
+  "caseNo": "2024타경118123",
+  "itemNo": "1",
+  "category": "단독다가구",
+  "address": "서울특별시 관악구 봉천동 1529-16",
+  "region": "서울",
+  "district": "관악구",
+  "appraisalPrice": 1797400000,
+  "minPrice": 241241000,
+  "priceRatio": 0.1342,
+  "failCount": 9,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "경매법정(4별관211호)",
+  "deposit": 24124100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 125.5,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-01-20",
+    "minPrice": 1797400000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-02-24",
+    "minPrice": 1797400000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 1437918712,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 1150333940,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 920266328,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 736212403,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 588969395,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 471175094,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 376939738,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 301551520,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각. 제시외 건물 포함 특별매각조건 매수신청보증금 최저매각가격의 20%"
+ },
+ {
+  "id": "seoul-2024타경119439-1",
+  "court": "서울북부지방법원",
+  "courtCode": "B000213",
+  "caseNo": "2024타경119439",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 강북구 노해로13길 37-9 2층203호 (수유동,예움하우스)",
+  "region": "서울",
+  "district": "강북구",
+  "appraisalPrice": 210000000,
+  "minPrice": 5911000,
+  "priceRatio": 0.0281,
+  "failCount": 16,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "제101호입찰법정",
+  "deposit": 591100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2025-05-20",
+    "minPrice": 210000000,
+    "result": "신건"
+   },
+   {
+    "date": "2025-06-24",
+    "minPrice": 210000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-07-29",
+    "minPrice": 168000045,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-09-02",
+    "minPrice": 134400072,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-10-07",
+    "minPrice": 107520087,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-11-11",
+    "minPrice": 86016093,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-12-16",
+    "minPrice": 68812893,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-01-20",
+    "minPrice": 55050329,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-02-24",
+    "minPrice": 44040275,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 35232230,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 28185791,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 22548639,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 18038916,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 14431137,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 11544913,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 9235933,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 7388748,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2024타경1699-1",
+  "court": "서울북부지방법원",
+  "courtCode": "B000213",
+  "caseNo": "2024타경1699",
+  "itemNo": "1",
+  "category": "상가",
+  "address": "서울특별시 성북구 동소문로20나길 47 지하2층비207호 (동선동1가,코아루센타시아)",
+  "region": "서울",
+  "district": "성북구",
+  "appraisalPrice": 499600000,
+  "minPrice": 163709000,
+  "priceRatio": 0.3277,
+  "failCount": 5,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "제101호입찰법정",
+  "deposit": 16370900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-09",
+    "minPrice": 499600000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 499600000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 399680035,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 319744056,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 255795267,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 204636232,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2024타경2612-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2024타경2612",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 은평구 연서로15길 28 2층202호 (구산동,가온리즈빌)",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 185000000,
+  "minPrice": 31038000,
+  "priceRatio": 0.1678,
+  "failCount": 8,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 3103800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-02-24",
+    "minPrice": 185000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 185000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 148000090,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 118400143,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 94720172,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 75776184,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 60620984,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 48496816,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 38797476,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2024타경2920-1",
+  "court": "서울북부지방법원",
+  "courtCode": "B000213",
+  "caseNo": "2024타경2920",
+  "itemNo": "1",
+  "category": "상가",
+  "address": "서울특별시 성북구 동소문로20나길 47 지하2층비208호 (동선동1가,코아루센타시아)",
+  "region": "서울",
+  "district": "성북구",
+  "appraisalPrice": 154000000,
+  "minPrice": 50462000,
+  "priceRatio": 0.3277,
+  "failCount": 5,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "제101호입찰법정",
+  "deposit": 5046200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-09",
+    "minPrice": 154000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 154000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 123199648,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 98559437,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 78847325,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 63077680,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2024타경2920-2",
+  "court": "서울북부지방법원",
+  "courtCode": "B000213",
+  "caseNo": "2024타경2920",
+  "itemNo": "2",
+  "category": "상가",
+  "address": "서울특별시 성북구 동소문로20나길 47 지하2층비209호 (동선동1가,코아루센타시아)",
+  "region": "서울",
+  "district": "성북구",
+  "appraisalPrice": 169000000,
+  "minPrice": 55378000,
+  "priceRatio": 0.3277,
+  "failCount": 5,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "제101호입찰법정",
+  "deposit": 5537800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-09",
+    "minPrice": 169000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 169000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 135200039,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 108160062,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 86528075,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 69222480,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2024타경2920-3",
+  "court": "서울북부지방법원",
+  "courtCode": "B000213",
+  "caseNo": "2024타경2920",
+  "itemNo": "3",
+  "category": "상가",
+  "address": "서울특별시 성북구 동소문로20나길 47 지하2층비210호 (동선동1가,코아루센타시아)",
+  "region": "서울",
+  "district": "성북구",
+  "appraisalPrice": 117000000,
+  "minPrice": 38338000,
+  "priceRatio": 0.3277,
+  "failCount": 5,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "제101호입찰법정",
+  "deposit": 3833800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-09",
+    "minPrice": 117000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 117000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 93599727,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 74879562,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 59903475,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 47922640,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2024타경3787-1",
+  "court": "서울북부지방법원",
+  "courtCode": "B000213",
+  "caseNo": "2024타경3787",
+  "itemNo": "1",
+  "category": "상가",
+  "address": "서울특별시 성북구 동소문로20나길 47 지하2층비201-1호 (동선동1가,코아루센타시아)",
+  "region": "서울",
+  "district": "성북구",
+  "appraisalPrice": 2170000000,
+  "minPrice": 568853000,
+  "priceRatio": 0.2621,
+  "failCount": 10,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "제101호입찰법정",
+  "deposit": 56885300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2025-12-16",
+    "minPrice": 2170000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-01-20",
+    "minPrice": 2170000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-02-24",
+    "minPrice": 1898076734,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 1660228243,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 1452184609,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 1270210977,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 1111040508,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 971815732,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 850037249,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 743518860,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 650348317,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2024타경50369-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2024타경50369",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 은평구 역말로9길 24-26 3층303호 (대조동,대고샤인빌)",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 417000000,
+  "minPrice": 69961000,
+  "priceRatio": 0.1678,
+  "failCount": 14,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 6996100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2025-07-29",
+    "minPrice": 417000000,
+    "result": "신건"
+   },
+   {
+    "date": "2025-09-02",
+    "minPrice": 417000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-10-07",
+    "minPrice": 367078467,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-11-11",
+    "minPrice": 323133335,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-12-16",
+    "minPrice": 284449134,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-01-20",
+    "minPrice": 250396048,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-02-24",
+    "minPrice": 220419658,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 194031919,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 170803211,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 150355350,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 132355423,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 116510373,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 102562228,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 90283898,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 79475479,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2024타경60434-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2024타경60434",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 은평구 갈현로16길 14-4 비동 2층201호 (구산동,벨에어하우스)",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 321000000,
+  "minPrice": 105186000,
+  "priceRatio": 0.3277,
+  "failCount": 5,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 10518600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-09",
+    "minPrice": 321000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 321000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 256800352,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 205440562,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 164352675,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 131482320,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경102818-1",
+  "court": "서울중앙지방법원",
+  "courtCode": "B000210",
+  "caseNo": "2025타경102818",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 관악구 봉천동 180-41 지하층101호",
+  "region": "서울",
+  "district": "관악구",
+  "appraisalPrice": 145000000,
+  "minPrice": 30408000,
+  "priceRatio": 0.2097,
+  "failCount": 7,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "경매법정(4별관211호)",
+  "deposit": 3040800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 39.26,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-03-31",
+    "minPrice": 145000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 145000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 115999616,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 92799386,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 74239263,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 59391214,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 47512814,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 38010126,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경103127-1",
+  "court": "서울중앙지방법원",
+  "courtCode": "B000210",
+  "caseNo": "2025타경103127",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 중구 오장동 145-1 오렌지카운티을지로 13층1305호",
+  "region": "서울",
+  "district": "중구",
+  "appraisalPrice": 250000000,
+  "minPrice": 65536000,
+  "priceRatio": 0.2621,
+  "failCount": 6,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "경매법정(4별관211호)",
+  "deposit": 6553600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 14.37,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-05",
+    "minPrice": 250000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 250000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 200000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 160000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 128000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 102400000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 81920000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경12390-1",
+  "court": "서울북부지방법원",
+  "courtCode": "B000213",
+  "caseNo": "2025타경12390",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 성북구 정릉동 192-237 천우네오젠 3층305호",
+  "region": "서울",
+  "district": "성북구",
+  "appraisalPrice": 232000000,
+  "minPrice": 24910000,
+  "priceRatio": 0.1074,
+  "failCount": 10,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "제101호입찰법정",
+  "deposit": 2491000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 29.1,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2025-12-16",
+    "minPrice": 232000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-01-20",
+    "minPrice": 232000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-02-24",
+    "minPrice": 185599396,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 148479034,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 118782841,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 95025964,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 76020524,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 60816221,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 48652819,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 38922128,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 31137601,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경1276-1",
+  "court": "서울북부지방법원",
+  "courtCode": "B000213",
+  "caseNo": "2025타경1276",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 성북구 정릉동 402-120 2층202호",
+  "region": "서울",
+  "district": "성북구",
+  "appraisalPrice": 175000000,
+  "minPrice": 18790000,
+  "priceRatio": 0.1074,
+  "failCount": 10,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "제101호입찰법정",
+  "deposit": 1879000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 46.35,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2025-12-16",
+    "minPrice": 175000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-01-20",
+    "minPrice": 175000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-02-24",
+    "minPrice": 139999641,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 111999426,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 89599311,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 71679265,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 57343265,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 45874494,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 36699501,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 29359526,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 23487560,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경12795-1",
+  "court": "서울북부지방법원",
+  "courtCode": "B000213",
+  "caseNo": "2025타경12795",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 중랑구 상봉동 119-12 해피리움 6층 602호",
+  "region": "서울",
+  "district": "중랑구",
+  "appraisalPrice": 304000000,
+  "minPrice": 51002000,
+  "priceRatio": 0.1678,
+  "failCount": 8,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "제101호입찰법정",
+  "deposit": 5100200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 25.9,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-02-24",
+    "minPrice": 304000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 304000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 243199561,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 194559297,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 155647157,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 124517501,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 99613821,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 79690913,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 63752615,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경2121-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2025타경2121",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "서울특별시 은평구 녹번동 91-7 시니어캐슬 클라시온 11층1104호",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 806000000,
+  "minPrice": 211288000,
+  "priceRatio": 0.2621,
+  "failCount": 6,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 21128800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 45.87,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-05",
+    "minPrice": 806000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 806000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 644799967,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 515839948,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 412671937,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 330137533,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 264110013,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경2422-1",
+  "court": "서울북부지방법원",
+  "courtCode": "B000213",
+  "caseNo": "2025타경2422",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 강북구 수유동 58-54 하늘미소 102동 3층303호",
+  "region": "서울",
+  "district": "강북구",
+  "appraisalPrice": 323000000,
+  "minPrice": 67738000,
+  "priceRatio": 0.2097,
+  "failCount": 7,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "제101호입찰법정",
+  "deposit": 6773800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 51.95,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-03-31",
+    "minPrice": 323000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 323000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 258399995,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 206719992,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 165375990,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 132300789,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 105840629,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 84672502,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경347-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2025타경347",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 은평구 구산동 24-5 카리스글로리아 3층302호",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 275000000,
+  "minPrice": 36910000,
+  "priceRatio": 0.1342,
+  "failCount": 9,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 3691000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 42.9,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-01-20",
+    "minPrice": 275000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-02-24",
+    "minPrice": 275000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 220000083,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 176000132,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 140800159,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 112640169,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 90112169,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 72089762,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 57671832,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 46137483,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경51143-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2025타경51143",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 은평구 구산동 309-18 삼성하이빌 2층201호",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 216000000,
+  "minPrice": 28990000,
+  "priceRatio": 0.1342,
+  "failCount": 9,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 2899000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 43.5,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-01-20",
+    "minPrice": 216000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-02-24",
+    "minPrice": 216000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 172799318,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 138238909,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 110590691,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 88472204,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 70777484,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 56621764,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 45297232,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 36237643,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경51188-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2025타경51188",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 서대문구 연희동 410-26 1층103호",
+  "region": "서울",
+  "district": "서대문구",
+  "appraisalPrice": 146000000,
+  "minPrice": 15677000,
+  "priceRatio": 0.1074,
+  "failCount": 10,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 1567700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 14.14,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2025-12-16",
+    "minPrice": 146000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-01-20",
+    "minPrice": 146000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-02-24",
+    "minPrice": 116800275,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 93440440,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 74752528,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 59802164,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 47841844,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 38273565,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 30618924,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 24495197,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 19596204,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경51513-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2025타경51513",
+  "itemNo": "1",
+  "category": "단독다가구",
+  "address": "서울특별시 용산구 용산동2가 5-1425",
+  "region": "서울",
+  "district": "용산구",
+  "appraisalPrice": 77663930,
+  "minPrice": 25449000,
+  "priceRatio": 0.3277,
+  "failCount": 5,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 2544900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 118.6,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-09",
+    "minPrice": 77663930,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 77663930,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 62131185,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 49704980,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 39764010,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 31811229,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "1. 공유자의 우선매수신고는 1회에 한하여 행사할 수 있음. 2. 일괄 매각, 제시외 건물 포함."
+ },
+ {
+  "id": "seoul-2025타경51809-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2025타경51809",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "서울특별시 은평구 녹번동 91-7 시니어캐슬 클라시온 6층607호",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 990000000,
+  "minPrice": 166094000,
+  "priceRatio": 0.1678,
+  "failCount": 8,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 16609400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 56.34,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-02-24",
+    "minPrice": 990000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 990000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 791999739,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 633599582,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 506879498,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 405503465,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 324402665,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 259522046,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 207617568,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경52013-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2025타경52013",
+  "itemNo": "1",
+  "category": "오피스텔",
+  "address": "서울특별시 은평구 녹번동 91-7 시니어캐슬 클라시온 4층405호",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 808000000,
+  "minPrice": 169450000,
+  "priceRatio": 0.2097,
+  "failCount": 7,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 16945000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 45.87,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-03-31",
+    "minPrice": 808000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 808000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 646400065,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 517120103,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 413696124,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 330956932,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 264765572,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 211812479,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경52058-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2025타경52058",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "서울특별시 서대문구 홍은동 396-21 래디앙3차 4층401호",
+  "region": "서울",
+  "district": "서대문구",
+  "appraisalPrice": 304000000,
+  "minPrice": 63753000,
+  "priceRatio": 0.2097,
+  "failCount": 7,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 6375300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 42.365,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-03-31",
+    "minPrice": 304000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 304000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 243199771,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 194559633,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 155647560,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 124517930,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 99614250,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 79691325,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경52097-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2025타경52097",
+  "itemNo": "1",
+  "category": "오피스텔",
+  "address": "서울특별시 마포구 신공덕동 1-48 갑을명가시티2 9층905호",
+  "region": "서울",
+  "district": "마포구",
+  "appraisalPrice": 131000000,
+  "minPrice": 27473000,
+  "priceRatio": 0.2097,
+  "failCount": 7,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 2747300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 16.76,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-03-31",
+    "minPrice": 131000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 131000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 104800168,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 83840269,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 67072323,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 53657945,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 42926425,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 34341195,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경52149-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2025타경52149",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "서울특별시 은평구 녹번동 91-7 시니어캐슬 클라시온 9층911호",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 1043000000,
+  "minPrice": 273416000,
+  "priceRatio": 0.2621,
+  "failCount": 6,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 27341600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 56.34,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-05",
+    "minPrice": 1043000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 1043000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 834399902,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 667519844,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 534015812,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 427212600,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 341770040,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경52201-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2025타경52201",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "서울특별시 은평구 녹번동 91-7 시니어캐슬 클라시온 2층203호",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 807000000,
+  "minPrice": 211550000,
+  "priceRatio": 0.2621,
+  "failCount": 6,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 21155000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 45.87,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-05",
+    "minPrice": 807000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 807000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 645599894,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 516479831,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 413183797,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 330546983,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 264437543,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경52466-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2025타경52466",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "서울특별시 은평구 녹번동 91-7 시니어캐슬 클라시온 2층201호",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 1170000000,
+  "minPrice": 306709000,
+  "priceRatio": 0.2621,
+  "failCount": 6,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 30670900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 67.47,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-05",
+    "minPrice": 1170000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 1170000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 936000264,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 748800423,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 599040508,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 479232542,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 383386142,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2025타경743-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2025타경743",
+  "itemNo": "1",
+  "category": "상가",
+  "address": "서울특별시 은평구 응암동 365-38 다베로 1층102호",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 135000000,
+  "minPrice": 18120000,
+  "priceRatio": 0.1342,
+  "failCount": 9,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 1812000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 28.26,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-01-20",
+    "minPrice": 135000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-02-24",
+    "minPrice": 135000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-03-31",
+    "minPrice": 108000402,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-05",
+    "minPrice": 86400643,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 69120771,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 55296823,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 44237623,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 35390230,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 28312289,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 22649916,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2026타경30-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2026타경30",
+  "itemNo": "1",
+  "category": "오피스텔",
+  "address": "서울특별시 은평구 대조동 241 베르디움스테이1 401동 1층133호",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 720000000,
+  "minPrice": 235930000,
+  "priceRatio": 0.3277,
+  "failCount": 5,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 23593000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 43.82,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-09",
+    "minPrice": 720000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 720000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 576000195,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 460800312,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 368640375,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 294912400,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2026타경50154-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2026타경50154",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "서울특별시 은평구 녹번동 91-7 시니어캐슬 클라시온 8층804호",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 812000000,
+  "minPrice": 212861000,
+  "priceRatio": 0.2621,
+  "failCount": 6,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 21286100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 45.87,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-05",
+    "minPrice": 812000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-09",
+    "minPrice": 812000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 649600037,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 519680059,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 415744070,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 332595275,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 266076235,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "seoul-2026타경50349-1",
+  "court": "서울서부지방법원",
+  "courtCode": "B000215",
+  "caseNo": "2026타경50349",
+  "itemNo": "1",
+  "category": "아파트",
+  "address": "서울특별시 은평구 갈현동 548 (유)갈현상가 8층810호",
+  "region": "서울",
+  "district": "은평구",
+  "appraisalPrice": 120000000,
+  "minPrice": 39322000,
+  "priceRatio": 0.3277,
+  "failCount": 5,
+  "saleDate": "2027-01-05",
+  "saleTime": "10:00",
+  "courtRoom": "신관제209호경매법정",
+  "deposit": 3932200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 16.768,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-09",
+    "minPrice": 120000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-14",
+    "minPrice": 120000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-18",
+    "minPrice": 96000195,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-22",
+    "minPrice": 76800312,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-27",
+    "minPrice": 61440375,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-01",
+    "minPrice": 49152400,
     "result": "유찰"
    }
   ],
