@@ -404,60 +404,6 @@
   "specialNote": "-농지취득자격증명원 제출필요(미제출시 보증금 몰수). -분묘 2기 소재하며 최저매각가격은 이를 감안한 가격임."
  },
  {
-  "id": "gyeongnam-2025타경10620-1",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2025타경10620",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경상남도 밀양시 부북면 제대리 733",
-  "region": "경남",
-  "district": "밀양시",
-  "appraisalPrice": 684110000,
-  "minPrice": 164255000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 16425500,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 2590,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-07-13",
-    "minPrice": 684110000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-17",
-    "minPrice": 684110000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 478877138,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 335214093,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 234649932,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "제시외 수목(1-1) 포함. 농지취득자격증명원 제출필요(미제출시 보증금 몰수)."
- },
- {
   "id": "gyeongnam-2025타경1431-1",
   "court": "밀양지원",
   "courtCode": "B000423",
@@ -1004,55 +950,6 @@
   "specialNote": "-일괄매각. 제시외 건물(1-1~1-5) 포함. -[목록2] 건물 중 '목조 기와지붕 단층주택'은 공부상 면적과 실제 면적이 다소 상이하여 실측 면적으로 평가하였으며, 정확한 면적 등은 측량을 요함. -재매각임. 매수신청보증금은 최저매각가격의 20%임."
  },
  {
-  "id": "gyeongnam-2025타경2458-1",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2025타경2458",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "경상남도 밀양시 산외면 엄광리 1186-1",
-  "region": "경남",
-  "district": "밀양시",
-  "appraisalPrice": 1943343900,
-  "minPrice": 666567000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 66656700,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 557,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 1943343900,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 1943343900,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 1360340759,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 952238551,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-일괄매각. 제시외 수목(1-1), 제시외 건물(7-1, 8-1) 및 제시외 물건(1-2, 13-1) 각 포함. -목록[6~8,10,11,13,14] 택지 조성이 완료된 상태로서 건축신고를 득한 것으로 조사되며, 자세한 내용은 주무관서의 확인을 요함. -[목록15~17] 지분매각임. -[목록17] 공부상 '임야'이나 현황 '도로'임."
- },
- {
   "id": "gyeongnam-2026타경10006-1",
   "court": "밀양지원",
   "courtCode": "B000423",
@@ -1407,55 +1304,6 @@
   "specialNote": "일괄매각. 제시외 건물(1-1~1-3) 포함."
  },
  {
-  "id": "gyeongnam-2026타경10099-1",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경10099",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경상남도 밀양시 가곡동 430",
-  "region": "경남",
-  "district": "밀양시",
-  "appraisalPrice": 245892240,
-  "minPrice": 84342000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 8434200,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 1048,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 245892240,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 245892240,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 172125222,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 120488113,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "제시외 물건(1-1) 및 제시외 수목(1-2) 매각제외. 최저매각가격은 제시외 물건 및 제시외 수목으로 인하여 영향받는 가격임."
- },
- {
   "id": "gyeongnam-2026타경10102-1",
   "court": "밀양지원",
   "courtCode": "B000423",
@@ -1564,653 +1412,6 @@
   "specialNote": "-농지취득자격증명원 제출필요(미제출시 보증금 몰수). -지분매각. 공유자 우**는 1회에 한함. -지적도상 남동측 극히 일부가 도로에 접하나, 현황 맹지임."
  },
  {
-  "id": "gyeongnam-2026타경10109-1",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경10109",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "경상남도 창녕군 부곡면 온정리 161",
-  "region": "경남",
-  "district": "창녕군",
-  "appraisalPrice": 122861150,
-  "minPrice": 42141000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 4214100,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 992,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 122861150,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 122861150,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 86002550,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 60201607,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-일괄매각. 제시외 건물(3-1, 3-2) 및 제시외 수목(3-3) 포함. -[목록1,3] 농지취득자격증명원 제출필요(미제출시 보증금 몰수). -[목록2] 지상에 분묘 약 4기 소재하며 최저매각가격은 이를 감안한 가격임. -[목록1,2] 각 맹지이나 [목록3]을 통하여 출입가능함."
- },
- {
-  "id": "gyeongnam-2026타경10113-1",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경10113",
-  "itemNo": "1",
-  "category": "단독다가구",
-  "address": "경상남도 밀양시 하남읍 백산리 712-3",
-  "region": "경남",
-  "district": "밀양시",
-  "appraisalPrice": 182397600,
-  "minPrice": 62563000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 6256300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 281,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 182397600,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 182397600,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 127678744,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 89375418,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-일괄매각. 제시외 건물(1-1~1-5) 포함. 제시외 수목(1-6) 매각제외. 최저매각가격은 제시외 수목으로 인하여 영향받는 가격임. -[목록1,3] 2필지 일단의 토지로서 일괄평가함."
- },
- {
-  "id": "gyeongnam-2026타경10118-1",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경10118",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경상남도 밀양시 하남읍 백산리 1728",
-  "region": "경남",
-  "district": "밀양시",
-  "appraisalPrice": 350616900,
-  "minPrice": 120261000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 12026100,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 4224.3,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 350616900,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 350616900,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 245431424,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 171801713,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-농지취득자격증명원 제출필요(미제출시 보증금 몰수). -지상에 소재하는 비닐하우스 매각제외."
- },
- {
-  "id": "gyeongnam-2026타경10118-2",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경10118",
-  "itemNo": "2",
-  "category": "토지",
-  "address": "경상남도 밀양시 하남읍 백산리 2159",
-  "region": "경남",
-  "district": "밀양시",
-  "appraisalPrice": 355768000,
-  "minPrice": 122029000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 12202900,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 3176.5,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 355768000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 355768000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 249037992,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 174326869,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-농지취득자격증명원 제출필요(미제출시 보증금 몰수). -지상에 소재하는 비닐하우스 매각제외."
- },
- {
-  "id": "gyeongnam-2026타경10118-3",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경10118",
-  "itemNo": "3",
-  "category": "토지",
-  "address": "경상남도 밀양시 하남읍 백산리 2762",
-  "region": "경남",
-  "district": "밀양시",
-  "appraisalPrice": 344926400,
-  "minPrice": 118310000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 11831000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 3079.7,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 344926400,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 344926400,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 241448647,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 169014169,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-농지취득자격증명원 제출필요(미제출시 보증금 몰수). -지상에 소재하는 비닐하우스 매각제외."
- },
- {
-  "id": "gyeongnam-2026타경10120-1",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경10120",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경상남도 밀양시 초동면 봉황리 산277",
-  "region": "경남",
-  "district": "밀양시",
-  "appraisalPrice": 37487000,
-  "minPrice": 12858000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 1285800,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 17851,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 37487000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 37487000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 26240872,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 18368591,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "지적도상 맹지임. 연고미상의 분묘가 수기 소재하며 최저매각가격은 이를 감안한 가격임."
- },
- {
-  "id": "gyeongnam-2026타경10125-1",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경10125",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경상남도 밀양시 단장면 국전리 194-9",
-  "region": "경남",
-  "district": "밀양시",
-  "appraisalPrice": 242606000,
-  "minPrice": 83214000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 8321400,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 738,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 242606000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 242606000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 169824297,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 118877075,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-일괄매각. 제시외 건물(2-1) 및 제시외 수목(2-2) 포함. [목록2] 지상에 소재하는 비닐하우스 매각제외. -[목록1,2] 농지취득자격증명원 제출필요(미제출시 보증금 몰수). 일부는 접도구역에 저촉되는 바, 이를 고려하여 평가함."
- },
- {
-  "id": "gyeongnam-2026타경10125-2",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경10125",
-  "itemNo": "2",
-  "category": "토지",
-  "address": "경상남도 밀양시 단장면 국전리 208-1",
-  "region": "경남",
-  "district": "밀양시",
-  "appraisalPrice": 68427000,
-  "minPrice": 23470000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 2347000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 469,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 68427000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 68427000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 47898586,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 33528791,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-일괄매각. [목록3,4] 지적도상 맹지임. -[목록3] 농지취득자격증명원 제출필요(미제출시 보증금 몰수)."
- },
- {
-  "id": "gyeongnam-2026타경10125-3",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경10125",
-  "itemNo": "3",
-  "category": "토지",
-  "address": "경상남도 밀양시 단장면 국전리 220",
-  "region": "경남",
-  "district": "밀양시",
-  "appraisalPrice": 199173000,
-  "minPrice": 68317000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 6831700,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 314,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 199173000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 199173000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 139421550,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 97595400,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-일괄매각. [목록5,6] 농지취득자격증명원 제출필요(미제출시 보증금 몰수). -[목록5] 맹지임. 지상에 소재하는 비닐하우스 매각제외. -[목록5] 토지는 전체가 하천구역에 저촉되며, [목록6] 토지는 일부 접도구역 저촉, 일부 하천구역에 저촉되는 바, 각 이를 고려하여 평가함."
- },
- {
-  "id": "gyeongnam-2026타경10131-1",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경10131",
-  "itemNo": "1",
-  "category": "상가",
-  "address": "경상남도 창녕군 창녕읍 말흘리 187-2",
-  "region": "경남",
-  "district": "창녕군",
-  "appraisalPrice": 79393520,
-  "minPrice": 27232000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 2723200,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 26,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 79393520,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 79393520,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 55575479,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 38902846,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "일괄매각. 제시외 건물(1-1,1-2) 포함."
- },
- {
-  "id": "gyeongnam-2026타경10141-1",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경10141",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "경상남도 창녕군 장마면 동정리 710",
-  "region": "경남",
-  "district": "창녕군",
-  "appraisalPrice": 94975000,
-  "minPrice": 32577000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 3257700,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 780,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 94975000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 94975000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 66482891,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 46538298,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-일괄매각. [목록1,2] 농지취득자격증명원 제출필요(미제출시 보증금 몰수). -[목록1,2] 토지 중 서측 일부는 현황 '도로' 일 수 있으며, 정확한 위치 및 경계는 측량을 요함."
- },
- {
-  "id": "gyeongnam-2026타경148-1",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경148",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "경상남도 밀양시 상동면 매화리 764-95",
-  "region": "경남",
-  "district": "밀양시",
-  "appraisalPrice": 2464791900,
-  "minPrice": 591797000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 59179700,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 468,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-07-13",
-    "minPrice": 2464791900,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-17",
-    "minPrice": 2464791900,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 1725354669,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 1207748505,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 845424120,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-일괄매각. 제시외 건물(15-1~15-3) 포함. -[목록11,12,15] 지상에 소재하는 컨테이너, 비닐하우스, 저온 저장고 각 매각제외. -[목록8~11] 건축신고(밀양시 2018-허가과-신축신고213~216)가 있는 것으로 조사되는 바, 건축허가의 유효성 등 자세한 내용은 주무관서의 확인을 요함. -[목록1~11] 현황 '파크골프연습장' 상태임. -[목록14] 공부상 '잡종지'이나 현황 '도로' 상태임. -[목록16] 공부상 '단독주택'이나 일반건축물대장상 용도변경되어 현황 '일반음식점' 상태임."
- },
- {
-  "id": "gyeongnam-2026타경148-2",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경148",
-  "itemNo": "2",
-  "category": "기타",
-  "address": "경상남도 밀양시 상동면 매화리 654-1",
-  "region": "경남",
-  "district": "밀양시",
-  "appraisalPrice": 10282000,
-  "minPrice": 2469000,
-  "priceRatio": 0.2401,
-  "failCount": 4,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 246900,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 106,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-07-13",
-    "minPrice": 10282000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-08-17",
-    "minPrice": 10282000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 7197613,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 5038478,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 3527039,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
   "id": "gyeongnam-2026타경18-1",
   "court": "밀양지원",
   "courtCode": "B000423",
@@ -2263,55 +1464,6 @@
   ],
   "historySource": "estimated",
   "specialNote": "-일괄매각. -본건 토지 남서측으로 인접한 '법흥리 677번지'에서 본건 토지 일부를 점유하고 있는 것으로 추정됨. -[목록1] 최저매각가격은 타인 점유로 인하여 영향받는 가격임."
- },
- {
-  "id": "gyeongnam-2026타경469-1",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경469",
-  "itemNo": "1",
-  "category": "단독다가구",
-  "address": "경상남도 창녕군 남지읍 대곡리 381",
-  "region": "경남",
-  "district": "창녕군",
-  "appraisalPrice": 269427200,
-  "minPrice": 92413000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 9241300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 592,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 269427200,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 269427200,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 188598680,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 132018824,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "일괄매각. 제시외 건물(2-1) 포함."
  },
  {
   "id": "gyeongnam-2026타경70-1",
@@ -2368,52 +1520,3524 @@
   "specialNote": "-농지취득자격증명원 제출필요(미제출시 보증금 몰수). -지적도상 맹지이나, 본건 일부를 현황 도로로 이용중임."
  },
  {
-  "id": "gyeongnam-2026타경742-1",
-  "court": "밀양지원",
-  "courtCode": "B000423",
-  "caseNo": "2026타경742",
-  "itemNo": "1",
+  "id": "gyeongnam-2023타경107275-11",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2023타경107275",
+  "itemNo": "11",
   "category": "토지",
-  "address": "경상남도 밀양시 삼랑진읍 검세리 521-1",
+  "address": "경상남도 함안군 산인면 입곡리 산173",
   "region": "경남",
-  "district": "밀양시",
-  "appraisalPrice": 168300000,
-  "minPrice": 57727000,
+  "district": "함안군",
+  "appraisalPrice": 14399000,
+  "minPrice": 4939000,
   "priceRatio": 0.343,
   "failCount": 3,
-  "saleDate": "2027-01-04",
+  "saleDate": "2027-01-07",
   "saleTime": "10:00",
-  "courtRoom": "108호민사법정",
-  "deposit": 5772700,
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 493900,
   "depositRate": 10,
   "depositSource": "estimated",
   "areaBuilding": null,
-  "areaLand": 1870,
+  "areaLand": 6545,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-08-17",
-    "minPrice": 168300000,
+    "date": "2026-08-20",
+    "minPrice": 14399000,
     "result": "신건"
    },
    {
-    "date": "2026-09-21",
-    "minPrice": 168300000,
+    "date": "2026-09-24",
+    "minPrice": 14399000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-26",
-    "minPrice": 117810068,
+    "date": "2026-10-29",
+    "minPrice": 10079397,
     "result": "유찰"
    },
    {
-    "date": "2026-11-30",
-    "minPrice": 82467095,
+    "date": "2026-12-03",
+    "minPrice": 7055646,
     "result": "유찰"
    }
   ],
   "historySource": "estimated",
-  "specialNote": "지적도상 맹지임. 육안으로 확인이 어려운 분묘 소재할 수 있으며 분묘기지권 성립여부 불분명함."
+  "specialNote": "- 맹지이며, 토지의 정확한 경계 위치 등의 확인은 지적측량을 요하는 것으로 보임 - 대부분 임야 및 휴경지 상태로서 임야의 특성 및 수풀 등으로 육안으로 식별치 못한 분묘 소재할 수 있으므로 참고 요함(분묘기지권 성립 여부 불분명)"
+ },
+ {
+  "id": "gyeongnam-2023타경107275-12",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2023타경107275",
+  "itemNo": "12",
+  "category": "토지",
+  "address": "경상남도 함안군 산인면 모곡리 843",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 10650000,
+  "minPrice": 3653000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 365300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 770,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-20",
+    "minPrice": 10650000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 10650000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 7455034,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 5218548,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 농지취득자격증명 요함(미제출시 입찰보증금 몰수, 원상복구 필요함) - 현 휴경지 및 맹지이며, 일부 지상 제시외 연고미상의 분묘 소재하며 분묘기지권 성립 여부는 불분명함 - 토지의 정확한 경계 위치 등의 확인은 지적측량을 요하는 것으로 보임 - 토지이용계획확인서상 영농여건불리농지에 해당함"
+ },
+ {
+  "id": "gyeongnam-2023타경107275-14",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2023타경107275",
+  "itemNo": "14",
+  "category": "토지",
+  "address": "경상남도 함안군 산인면 모곡리 778",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 196000,
+  "minPrice": 67000,
+  "priceRatio": 0.3418,
+  "failCount": 3,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 6700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 56,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-20",
+    "minPrice": 196000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 196000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 137045,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 95823,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 맹지이며, 토지의 정확한 경계 위치 등의 확인은 지적측량을 요하는 것으로 보임 - 대부분 임야 및 휴경지 상태로서 임야의 특성 및 수풀 등으로 육안으로 식별치 못한 분묘 소재할 수 있으므로 참고 요함(분묘기지권 성립 여부 불분명)"
+ },
+ {
+  "id": "gyeongnam-2023타경107275-3",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2023타경107275",
+  "itemNo": "3",
+  "category": "토지",
+  "address": "경상남도 함안군 산인면 모곡리 1061-1",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 5583000,
+  "minPrice": 1915000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 191500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 23,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-20",
+    "minPrice": 5583000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 5583000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 3908121,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 2735700,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 일괄매각 - 지적도상 맹지이며, 현황 '휴경지'임 - 농지취득자격증명 요함(미제출시 입찰보증금 몰수, 원상복구가 필요함) - 목록 4,30번 토지는 맹지이며, 토지이용계획확인서상 영농여건불리농지에 해당함 - 대부분 임야 및 휴경지 상태로서 임야의 특성 및 수풀 등으로 육안으로 식별치 못한 분묘 소재할 수 있으므로 참고 요함(분묘기지권 성립 여부 불분명)"
+ },
+ {
+  "id": "gyeongnam-2023타경107275-4",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2023타경107275",
+  "itemNo": "4",
+  "category": "토지",
+  "address": "경상남도 함안군 산인면 모곡리 861",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 155052200,
+  "minPrice": 18242000,
+  "priceRatio": 0.1177,
+  "failCount": 6,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 1824200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 883,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-07",
+    "minPrice": 155052200,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 155052200,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 108536802,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 75975944,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 53183289,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 37228392,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 26059937,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 일괄매각 - 목록 6, 20번에 대하여는 농지취득자격증명 요함(미제출시 매수보증금 몰수됨) 목록 6번은 농지전용허가 협의 및 전 경매 매수인에 대한 농지취득자격증명 신청 반려처분이 있었음(일부 '도로' 부분이 아닌 '순수 농지'에 대한 분할 및 지목변경 신청을 통하여 소유권 취득이 가능하다는 담당자의 유선상 답변이 있었음), 원상복구명령이 발할 수 있고 농지취득자격증명 취득을 위한 행정처분 이의신청, 행정심판, 행정소송을 제기할 필요성이 있음, 목록 20번은 원상복구가 필요하다는 산인면 사실조회 회신이 있음 - 목록 5번은 맹지임 - 목록 6번은 인접지와 경계상에 분묘가 소재하는바 정확한 위치 경계 등의 확인은 지적측량을 요함 - 목록 6,7,21번 남측, 목록 20번은 지적도상 맹지이나, 각 북측으로 현황 세로가 소재함 - 목록 6,20,21번 토지 일부는 현황 '도로'로 이용 중인 것으로 확인되어 정확한 이용 상황등은 지적측량을 요함 - 목록 7번 지상에 제시외 연고 미상의 분묘 수기가 존재하므로 확인 요함 - 대부분 임야 및 휴경지 상태로서 임야의 특성 및 수풀 등으로 육안으로 식별치 못한 분묘 소재할 수 있으므로 확인 요함(분묘 소재시 분묘기지권 성립여부 불분명)"
+ },
+ {
+  "id": "gyeongnam-2023타경107275-5",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2023타경107275",
+  "itemNo": "5",
+  "category": "토지",
+  "address": "경상남도 함안군 산인면 모곡리 804",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 6924000,
+  "minPrice": 2375000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 237500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 453,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-20",
+    "minPrice": 6924000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 6924000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 4846846,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 3392825,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 제시외 수목(8-1) 매각 포함 - 대부분 임야 및 휴경지 상태로서 임야의 특성 및 수풀 등으로 육안으로 식별치 못한 분묘 소재할 수 있으므로 참고 요함(분묘기지권 성립 여부 불분명) - 맹지이며 토지의 정확한 경계 위치 등의 확인은 지적측량을 요하는 것으로 보임"
+ },
+ {
+  "id": "gyeongnam-2023타경107275-6",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2023타경107275",
+  "itemNo": "6",
+  "category": "토지",
+  "address": "경상남도 함안군 산인면 모곡리 775",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 16320000,
+  "minPrice": 5598000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 559800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 397,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-20",
+    "minPrice": 16320000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 16320000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 11424163,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 7997029,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 일괄매각 - 농지취득자격증명 요함(미제출시 입찰보증금 몰수, 원상복구가 필요함) - 지적도상 맹지임 - 토지의 정확한 경계 위치 등의 확인은 지적측량을 요하는 것으로 보임 - 대부분 임야 및 휴경지 상태로서 임야의 특성 및 수풀 등으로 육안으로 식별치 못한 분묘 소재할 수 있으므로 참고 요함(분묘기지권 성립 여부 불분명) - 목록 44번은 토지이용계획확인서상 영농여건불리농지에 해당함"
+ },
+ {
+  "id": "gyeongnam-2023타경107275-8",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2023타경107275",
+  "itemNo": "8",
+  "category": "토지",
+  "address": "경상남도 함안군 산인면 모곡리 781",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 35244000,
+  "minPrice": 12089000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 1208900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1068,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-20",
+    "minPrice": 35244000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 35244000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 24671010,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 17269853,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 농지취득자격증명 요함(미제출시 입찰보증금 몰수, 원상복구 필요함) - 현`답(휴경지)`으로 이용중이며 지상에 타인 소유의 제시외건물 컨테이너 2동 소재하며 매각에서 제외 - 맹지이며 토지의 정확한 경계 위치 등의 확인은 지적측량을 요하는 것으로 보임 - 대부분 임야 및 휴경지 상태로서 임야의 특성 및 수풀 등으로 육안으로 식별치 못한 분묘 소재할 수 있으므로 참고 요함(분묘기지권 성립 여부 불분명)"
+ },
+ {
+  "id": "gyeongnam-2023타경107275-9",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2023타경107275",
+  "itemNo": "9",
+  "category": "토지",
+  "address": "경상남도 함안군 산인면 모곡리 627",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 9250000,
+  "minPrice": 3173000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 317300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 185,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-20",
+    "minPrice": 9250000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 9250000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 6475170,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 4532738,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 현 '답 및 휴경지'로 이용중임 - 농지취득자격증명 요함(미제출시 입찰보증금 몰수, 원상복구 필요함) - 토지의 정확한 경계 위치 등의 확인은 지적측량을 요하는 것으로 보임 - 대부분 임야 및 휴경지 상태로서 임야의 특성 및 수풀 등으로 육안으로 식별치 못한 분묘 소재할 수 있으므로 참고 요함(분묘기지권 성립 여부 불분명)"
+ },
+ {
+  "id": "gyeongnam-2024타경101281-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2024타경101281",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 함안군 칠북면 봉촌리 321",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 1183484000,
+  "minPrice": 121615000,
+  "priceRatio": 0.1028,
+  "failCount": 9,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 12161500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 195,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-01-22",
+    "minPrice": 1183484000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-02-26",
+    "minPrice": 1183484000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-04-02",
+    "minPrice": 919105027,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-07",
+    "minPrice": 713785780,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 554332883,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 430500234,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 334330612,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 259644360,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 201642300,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 156597345,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각임(목록2번 지상에 소재하는 관정(제시외2-1) 및 제시외건물・수목(제시외2-2, 2-3, 3-1) 포함). -본건 전부에 대하여 농지취득자격증명이 필요하며(미제출시 매수보증금 몰수됨), 관할청의 사실조회 회신에 따르면 목록1,2번에 대하여는 원상복구가 필요하거나 원상회복명령이 발령될 가능성 있음. -본건 지상에 소재하는 유실수 외의 잡목은 토지에 포함하여 평가되었으며, 목록1번 지상에 건물로서의 기능과 효용을 상실하여 일부 벽체만 남은 제시외 건물(감정평가 제외) 소재함. -본건의 정확한 위치, 경계 등의 확인을 위해서는 측량이 필요한 것으로 조사되었으며, 특히 관정(제시외2-1)은 목록1번 지상에 소재하는 것으로 관할관청에 신고 되었으나, 현황은 목록2번과 인접지의 경계 상에 위치하는 것으로 보이는바 정확한 위치 등의 확인은 지적측량을 요한다는 감정평가회신이 있었음. -지적도 상 맹지이나 목록2,3번 토지에 인접지와 연계된 내부 진입로가 개설되어 있으며, 육안으로 식별되지 않는 분묘의 소재 가능성 있음(분묘가 소재하는 경우 이를 위한 분묘기지권의 성립 여부 불분명)."
+ },
+ {
+  "id": "gyeongnam-2024타경103980-4",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2024타경103980",
+  "itemNo": "4",
+  "category": "토지",
+  "address": "경상남도 창원시 마산합포구 진동면 동전리 1064",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 26649070,
+  "minPrice": 551000,
+  "priceRatio": 0.0207,
+  "failCount": 12,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 55100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1012,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2025-10-09",
+    "minPrice": 26649070,
+    "result": "신건"
+   },
+   {
+    "date": "2025-11-13",
+    "minPrice": 26649070,
+    "result": "유찰"
+   },
+   {
+    "date": "2025-12-18",
+    "minPrice": 19288769,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-01-22",
+    "minPrice": 13961336,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-02-26",
+    "minPrice": 10105305,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-04-02",
+    "minPrice": 7314285,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-07",
+    "minPrice": 5294127,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 3831923,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 2773571,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 2007529,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 1453062,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 1051736,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 761253,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "농지취득자격증명 필요(미제출시 매수보증금 몰수됨). -공유지분 매각이며, 민사집행법 제140조 소정의 공유자 우선매수권 행사는 1회에 한함. -지적도상 맹지이나, 북동쪽으로 관습도로를 이용하여 출입 가능함. -인접지와의 경계가 다소 불분명하여 정확한 경계 확인을 위해서는 측량이 필요한 것으로 조사되었음."
+ },
+ {
+  "id": "gyeongnam-2024타경106316-2",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2024타경106316",
+  "itemNo": "2",
+  "category": "토지",
+  "address": "경상남도 창원시 마산합포구 진동면 태봉리 산88",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 37200000,
+  "minPrice": 12760000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 1276000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 5,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-20",
+    "minPrice": 37200000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 37200000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 26040272,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 18228381,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 본건 지상의 임목은 토지에 포함하여 평가됨 - 지적도상 맹지이며, 정확한 위치 및 경계 등의 확인을 위하여 측량이 필요한 것으로 조사되었음 - 육안으로 식별되지 않는 분묘의 소재 가능성 있음(분묘가 소재하는 경우 이를 위한 분묘기지권의 성립 여부 불분명)"
+ },
+ {
+  "id": "gyeongnam-2024타경106316-3",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2024타경106316",
+  "itemNo": "3",
+  "category": "토지",
+  "address": "경상남도 창원시 마산합포구 진동면 태봉리 349",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 51832000,
+  "minPrice": 17778000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 1777800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 75,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-20",
+    "minPrice": 51832000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 51832000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 36282144,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 25397322,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 지목은 '대지'이나, 현황 '전'으로 이용 중이며, 정확한 위치 및 경계 등의 확인을 위하여 측량이 필요한 것으로 조사되었음"
+ },
+ {
+  "id": "gyeongnam-2024타경106316-4",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2024타경106316",
+  "itemNo": "4",
+  "category": "토지",
+  "address": "경상남도 창원시 마산합포구 진동면 태봉리 603",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 85291000,
+  "minPrice": 7025000,
+  "priceRatio": 0.0824,
+  "failCount": 7,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 702500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1372,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-04-02",
+    "minPrice": 85291000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-07",
+    "minPrice": 85291000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 59704816,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 41794153,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 29256454,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 20479901,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 14336199,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 10035527,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-농지취득자격증명 필요(미제출시 매수보증금 몰수됨). -현황 '휴경지'이며, 지상에 분묘가 소재하는바 이를 위한 분묘기지권의 성립 여부는 불분명하며 최저매각가격은 분묘의 소재를 감안한 금액임. -북쪽으로 지적도상 '도로'인 토지가 소재하나, 현황은 인접필지를 통하여 출입이 가능함. -정확한 위치, 경계 등의 확인을 위해서는 지적측량이 필요한 것으로 조사되었음."
+ },
+ {
+  "id": "gyeongnam-2025타경20395-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20395",
+  "itemNo": "1",
+  "category": "오피스텔",
+  "address": "경상남도 창원시 마산회원구 합성동 125-5 밀레온빌딩 4층401호",
+  "region": "경남",
+  "district": "창원시 마산회원구",
+  "appraisalPrice": 313000000,
+  "minPrice": 13199000,
+  "priceRatio": 0.0422,
+  "failCount": 10,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 1319900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 285.9,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2025-12-18",
+    "minPrice": 313000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-01-22",
+    "minPrice": 313000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-02-26",
+    "minPrice": 228057315,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-04-02",
+    "minPrice": 166166578,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-07",
+    "minPrice": 121071896,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 88215117,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 64275088,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 46831962,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 34122593,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 24862322,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 18115126,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "근린생활시설(집합건물)이며, 당해 빌딩의 공용부분인 조적조 슬라브지붕 단층 펌프실(약 10㎡, 감정서상 제시외건물㉠)은 매각대상 아님."
+ },
+ {
+  "id": "gyeongnam-2025타경20548-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20548",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 창원시 마산합포구 진북면 대티리 483",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 784171000,
+  "minPrice": 196733000,
+  "priceRatio": 0.2509,
+  "failCount": 5,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 19673300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1176,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-11",
+    "minPrice": 784171000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 784171000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 594708389,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 451021611,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 342050823,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 259408336,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각 -목록 전부에 대하여 농지취득자격증명 필요(미제출시 매수보증금 몰수). -농경지(휴경지)로 이용 중이며, 목록2,3번은 지적도상 맹지이나 목록1번을 경유하여 접근 가능함. -관할관서의 사실조회회신에 따르면 목록1번의 일부분(121㎡)에 대하여 2009. 2. 10. 전용협의(① 전용목적 : 도로철도항만공항(대티지구정주권 개발도로 확・포장), ② 소재지 : 창원시 마산합포구 진북면 대티리 833번지 외 16필지)가 있었음. -본건의 정확한 위치, 경계 등의 확인을 위해서는 측량이 필요한 것으로 조사되었음."
+ },
+ {
+  "id": "gyeongnam-2025타경20728-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20728",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 창원시 마산합포구 진북면 대티리 산109",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 1227600,
+  "minPrice": 50000,
+  "priceRatio": 0.0407,
+  "failCount": 9,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 5000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 198,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-01-22",
+    "minPrice": 1227600,
+    "result": "신건"
+   },
+   {
+    "date": "2026-02-26",
+    "minPrice": 1227600,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-04-02",
+    "minPrice": 860207,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-07",
+    "minPrice": 602766,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 422371,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 295965,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 207389,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 145322,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 101831,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 71355,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-지상에 소재하는 수목은 토지에 포함하여 평가되었으며, 정확한 위치 및 경계 등의 확인을 위해서는 측량이 필요한 것으로 조사되었음. -맹지이며, 육안으로 식별되지 않는 분묘의 소재 가능성 있음(분묘가 소재하는 경우 이를 위한 분묘기지권의 성립 여부 불분명)."
+ },
+ {
+  "id": "gyeongnam-2025타경20728-2",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20728",
+  "itemNo": "2",
+  "category": "토지",
+  "address": "경상남도 창원시 마산합포구 진북면 추곡리 산75",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 3172800,
+  "minPrice": 128000,
+  "priceRatio": 0.0403,
+  "failCount": 9,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 12800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 2,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-01-22",
+    "minPrice": 3172800,
+    "result": "신건"
+   },
+   {
+    "date": "2026-02-26",
+    "minPrice": 3172800,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-04-02",
+    "minPrice": 2220895,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-07",
+    "minPrice": 1554580,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 1088174,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 761700,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 533174,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 373211,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 261240,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 182863,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "공유지분 매각이며, 민사집행법 제140조 소정의 공유자 우선매수권 행사는 1회에 한함. -지상에 소재하는 수목은 토지에 포함하여 평가되었으며, 정확한 위치 및 경계 등의 확인을 위해서는 측량이 필요한 것으로 조사되었음. -맹지이며, 육안으로 식별되지 않는 분묘의 소재 가능성 있음(분묘가 소재하는 경우 이를 위한 분묘기지권의 성립 여부 불분명)."
+ },
+ {
+  "id": "gyeongnam-2025타경20734-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20734",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 창원시 마산회원구 내서읍 안성리 225",
+  "region": "경남",
+  "district": "창원시 마산회원구",
+  "appraisalPrice": 22140000,
+  "minPrice": 894000,
+  "priceRatio": 0.0404,
+  "failCount": 9,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 89400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 149,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-01-22",
+    "minPrice": 22140000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-02-26",
+    "minPrice": 22140000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-04-02",
+    "minPrice": 15499101,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-07",
+    "minPrice": 10850141,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 7595638,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 5317324,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 3722391,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 2605859,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 1824231,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 1277052,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각 -농지취득자격증명 필요(미제출시 매수보증금 몰수). -현황 묵전으로 지상의 자연입목은 토지에 포함하여 평가되었으며, 정확한 위치 및 경계 등의 확인을 위해서는 측량이 필요한 것으로 조사되었음. -지적도상 맹지이며, 육안으로 식별되지 않는 분묘의 소재 가능성 있음(분묘가 소재하는 경우 이를 위한 분묘기지권의 성립 여부 불분명)."
+ },
+ {
+  "id": "gyeongnam-2025타경20734-2",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20734",
+  "itemNo": "2",
+  "category": "토지",
+  "address": "경상남도 창원시 마산회원구 내서읍 안성리 229",
+  "region": "경남",
+  "district": "창원시 마산회원구",
+  "appraisalPrice": 11610000,
+  "minPrice": 468000,
+  "priceRatio": 0.0403,
+  "failCount": 9,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 46800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 645,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-01-22",
+    "minPrice": 11610000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-02-26",
+    "minPrice": 11610000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-04-02",
+    "minPrice": 8126025,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-07",
+    "minPrice": 5687536,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 3980798,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 2786224,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 1950123,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 1364922,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 955331,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 668652,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-농지취득자격증명 필요(미제출시 매수보증금 몰수). -현황 묵전으로 지상의 자연입목은 토지에 포함하여 평가되었으며, 정확한 위치 및 경계 등의 확인을 위해서는 측량이 필요한 것으로 조사되었음. -지적도상 맹지이며, 육안으로 식별되지 않는 분묘의 소재 가능성 있음(분묘가 소재하는 경우 이를 위한 분묘기지권의 성립 여부 불분명)."
+ },
+ {
+  "id": "gyeongnam-2025타경20734-3",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20734",
+  "itemNo": "3",
+  "category": "토지",
+  "address": "경상남도 창원시 마산회원구 내서읍 안성리 269",
+  "region": "경남",
+  "district": "창원시 마산회원구",
+  "appraisalPrice": 15840000,
+  "minPrice": 639000,
+  "priceRatio": 0.0403,
+  "failCount": 9,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 63900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 360,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-01-22",
+    "minPrice": 15840000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-02-26",
+    "minPrice": 15840000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-04-02",
+    "minPrice": 11087612,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-07",
+    "minPrice": 7761057,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 5432550,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 3802652,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 2661763,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 1863169,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 1304173,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 912889,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-농지취득자격증명 필요(미제출시 매수보증금 몰수). -현황 묵전으로 지상의 자연입목은 토지에 포함하여 평가되었으며, 정확한 위치 및 경계 등의 확인을 위해서는 측량이 필요한 것으로 조사되었음. -지적도상 맹지이며, 육안으로 식별되지 않는 분묘의 소재 가능성 있음(분묘가 소재하는 경우 이를 위한 분묘기지권의 성립 여부 불분명)."
+ },
+ {
+  "id": "gyeongnam-2025타경20767-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20767",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "경상남도 함안군 칠원읍 용정리 854-15",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 11367718100,
+  "minPrice": 3899127000,
+  "priceRatio": 0.343,
+  "failCount": 6,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 389912700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 341,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-07",
+    "minPrice": 11367718100,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 11367718100,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 9510915202,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 7957402460,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 6657640466,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 5570181575,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 4660348203,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-일괄매각(제시외건물(3-14~3-21) 및 공장 및 광업재단저당법 제6조 목록 기계기구(3-1~3-13)) 포함) -수목, 울타리 등의 부합물은 토지에 포함하여 평가되었음. -제시외건물 중 3-14번(공장(기계실,98.87㎡),감정서상 제시외건물(ㄱ))은 건축물대장에 등재된 상태임. -목록5번의 부속건물은 등기부상 '사무실'이나, 현황 '사무실, 숙소, 샤워실 등'으로 이용 중이며, 공장의 미영업 및 단전 등으로 기계기구의 정상 작동 여부는 확인되지 아니하였음. -본건 토지의 정확한 위치, 경계 등의 확인을 위해서는 측량이 필요한 것으로 조사되었음."
+ },
+ {
+  "id": "gyeongnam-2025타경20845-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20845",
+  "itemNo": "1",
+  "category": "오피스텔",
+  "address": "경상남도 창원시 마산회원구 내서읍 삼계리 254-1 청남우노프라자 에이동 4층401호",
+  "region": "경남",
+  "district": "창원시 마산회원구",
+  "appraisalPrice": 272000000,
+  "minPrice": 32001000,
+  "priceRatio": 0.1177,
+  "failCount": 6,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 3200100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 222.7,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-07",
+    "minPrice": 272000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 272000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 190400468,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 133280655,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 93296688,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 65307842,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 45715602,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 2026. 3. 18.자 청남우노프라자가 제출한 참고자료에는 2023년 6월부터 2026년 2월까지 공용부분의 7,040,452원 미납관리비가 있다고 하여 입찰시 확인 요함"
+ },
+ {
+  "id": "gyeongnam-2025타경20845-2",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20845",
+  "itemNo": "2",
+  "category": "오피스텔",
+  "address": "경상남도 창원시 마산회원구 내서읍 삼계리 254-1 청남우노프라자 에이동 4층409호",
+  "region": "경남",
+  "district": "창원시 마산회원구",
+  "appraisalPrice": 206000000,
+  "minPrice": 24236000,
+  "priceRatio": 0.1177,
+  "failCount": 6,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 2423600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 169.2657,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-07",
+    "minPrice": 206000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 206000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 144200303,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 100940425,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 70658446,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 49461016,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 34622784,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 2026. 3. 18.자 청남우노프라자가 제출한 참고자료에는 2023년 6월부터 2026년 2월까지 공용부분의 5,351,311원 미납관리비가 있다고 하여 입찰시 확인 요함"
+ },
+ {
+  "id": "gyeongnam-2025타경20845-3",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20845",
+  "itemNo": "3",
+  "category": "오피스텔",
+  "address": "경상남도 창원시 마산회원구 내서읍 삼계리 254-1 청남우노프라자 에이동 4층410호",
+  "region": "경남",
+  "district": "창원시 마산회원구",
+  "appraisalPrice": 163000000,
+  "minPrice": 19177000,
+  "priceRatio": 0.1177,
+  "failCount": 6,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 1917700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 133.7618,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-07",
+    "minPrice": 163000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 163000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 114100211,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 79870296,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 55909310,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 39136590,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 27395664,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 2026. 3. 18.자 청남우노프라자가 제출한 참고자료에는 2023년 6월부터 2026년 2월까지 공용부분의 4,228,696원 미납관리비가 있다고 하여 입찰시 확인 요함"
+ },
+ {
+  "id": "gyeongnam-2025타경20845-4",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20845",
+  "itemNo": "4",
+  "category": "오피스텔",
+  "address": "경상남도 창원시 마산회원구 내서읍 삼계리 254-1 청남우노프라자 에이동 4층411호",
+  "region": "경남",
+  "district": "창원시 마산회원구",
+  "appraisalPrice": 191000000,
+  "minPrice": 22471000,
+  "priceRatio": 0.1176,
+  "failCount": 6,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 2247100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 156.375,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-07",
+    "minPrice": 191000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 191000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 133700041,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 93590057,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 65513060,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 45859156,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 32101419,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 2026. 3. 18.자 청남우노프라자가 제출한 참고자료에는 2023년 6월부터 2026년 2월까지 공용부분의 4,943,806원 미납관리비가 있다고 하여 입찰시 확인 요함"
+ },
+ {
+  "id": "gyeongnam-2025타경20845-5",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20845",
+  "itemNo": "5",
+  "category": "오피스텔",
+  "address": "경상남도 창원시 마산회원구 내서읍 삼계리 254-1 청남우노프라자 에이동 4층412호",
+  "region": "경남",
+  "district": "창원시 마산회원구",
+  "appraisalPrice": 133000000,
+  "minPrice": 15647000,
+  "priceRatio": 0.1176,
+  "failCount": 6,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 1564700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 115.6,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-07",
+    "minPrice": 133000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 133000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 93099686,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 65169560,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 45618538,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 31932869,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 22352933,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 2026. 3. 18.자 청남우노프라자가 제출한 참고자료에는 2023년 6월부터 2026년 2월까지 공용부분의 3,654,585원 미납관리비가 있다고 하여 입찰시 확인 요함"
+ },
+ {
+  "id": "gyeongnam-2025타경20855-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20855",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 함안군 대산면 장암리 757-1",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 38338500,
+  "minPrice": 3158000,
+  "priceRatio": 0.0824,
+  "failCount": 7,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 315800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 385,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-04-02",
+    "minPrice": 38338500,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-07",
+    "minPrice": 38338500,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 26837751,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 18786986,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 13151283,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 9206173,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 6444513,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 4511294,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-일괄매각, 토지 지상에 소재하는 건물은 매각에서 제외 -농지취득자격증명 필요함(미제출시 보증금 몰수, 전용허가를 받지 않고 형질변경(건축물 존재)되어 원상회복 대상이라는 2026.3.5.자 대산면 사실조회 회신이 있음) -공부상 지목이 “답 및 전”이나, 현황 “주거용 건부지”로 이용하고 있는 점을 고려하여 평가됨 -목록 4 토지 지상에 소재하는 수목은 별도의 경제적 가치가 있는 고가의 수목이 아니므로 토지 가액에 포함되어 평가되었으며 지적도상 맹지이나. 목록 3 토지를 통하여 접근이 가능함 -인접 토지와의 경계가 불분명하므로 정확한 위치 및 경계 등의 확인을 위해서는 측량이 필요한 것으로 조사되었음. -공유지분 매각임. 공유자 우선매수권 행사 제한(공유자의 우선매수권 행사에 따른 매수신고가 매수보증금의 미납으로 실효되는 경우에는 그 공유자는 이후 매각절차에서 우선매수권을 행사할 수 없음."
+ },
+ {
+  "id": "gyeongnam-2025타경20860-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20860",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 함안군 칠서면 이룡리 1201",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 42453000,
+  "minPrice": 4995000,
+  "priceRatio": 0.1177,
+  "failCount": 6,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 499500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 267,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-07",
+    "minPrice": 42453000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 42453000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 29717543,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 20802591,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 14562031,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 10193573,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 7135608,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 토지 지상에 소재하는 제시외 건물 매각 제외, 매각에서 제외하는 지상 건물을 위하여 법정지상권 성립 여지 있으나 그 성립 여부는 불분명함 - 인접 토지와의 경계가 불분명하여 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 확인됨."
+ },
+ {
+  "id": "gyeongnam-2025타경20881-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20881",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 창원시 마산합포구 진동면 신기리 84",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 21220200,
+  "minPrice": 1224000,
+  "priceRatio": 0.0577,
+  "failCount": 8,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 122400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1061,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-02-26",
+    "minPrice": 21220200,
+    "result": "신건"
+   },
+   {
+    "date": "2026-04-02",
+    "minPrice": 21220200,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-05-07",
+    "minPrice": 14855199,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 10399380,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 7280085,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 5096423,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 3567750,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 2497603,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 1748447,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-농지취득자격증명 필요함(미제출시 보증금 몰수) -공유지분 매각임. 공유자 우선매수권 행사 제한(공유자의 우선매수권 행사에 따른 매수신고가 매수보증금의 미납으로 실효되는 경우에는 그 공유자는 이후 매각절차에서 우선매수권을 행사할 수 없음) -본건 토지 지상 위에 자생하는 자연생 입목 등은 별도의 경제적 가치가 희박하여 토지에 포함하여 평가됨 -현황 '묵전' 상태이며 지적도상 맹지이나 인접 필지를 경유하여 도보로 접근이 가능함 -인접 토지와의 지적경계가 불분명한바 정확한 현황 및 지적경계를 확인하기 위해서는 측량이 필요할 것으로 보이며, 육안으로 확인되지 않는 분묘가 소재할 수 있으므로 확인 요함."
+ },
+ {
+  "id": "gyeongnam-2025타경20930-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경20930",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 함안군 칠원읍 운서리 1023-9",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 235387000,
+  "minPrice": 27693000,
+  "priceRatio": 0.1176,
+  "failCount": 6,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 2769300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 149,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-07",
+    "minPrice": 235387000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 235387000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 164770855,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 115339567,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 80737675,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 56516357,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 39561439,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 일괄매각 - 목록 2,4번은 지목이 '임야 및 전'이나 현황 '도로 및 법면'으로 이용 중임 - 목록 3번 토지 상에 분묘가 소재하므로 분묘로 영향받는 토지 가액을 기준으로 감정평가함(분묘기지권 성립 여부 불분명) - 목록 4번은 농지취득자격증명 요함(미제출시 입찰보증금 몰수, 농지전용허가 내역이 있었음), 일부 '도로'로 이용 중이며 토지이용계획확인서상 '영농여건불리농지'에 해당함 - 인접토지와의 경계가 불분명하여 각 토지의 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 보임."
+ },
+ {
+  "id": "gyeongnam-2025타경21043-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경21043",
+  "itemNo": "1",
+  "category": "단독다가구",
+  "address": "경상남도 창원시 마산합포구 추산동 60-4",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 192691500,
+  "minPrice": 66093000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 6609300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 153.5,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-20",
+    "minPrice": 192691500,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 192691500,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 134883924,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 94418659,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 일괄매각. 제시외 건물 매각 포함 - 목록 2번은 공부상 '목조지붕'이나 현황 '아스팔트 싱글지붕'임. - 인접 토지와의 지적경계가 불분명한바 정확한 현황 및 지적경계를 확인하기 위해서는 측량이 필요할 것으로 보임. - 신청 채권자의 2026. 1. 7. 자 경매 배당 배제신청서상 임대차 무상거주 확인서의 제출로 인하여 임차인 이**의 대항력 및 우선변제권은 인정될 수 없음(관련 판례 대법원 2016다228215)을 주장하고 있으나, 임차인의 2026. 2. 23.자 보정서에는 무상거주확인서 작성 당시 임대인이 본인(임차인)의 허락 없이 인감과 신분증을 가져가 인감증명서를 발급하여 무상거주 확인서가 작성되었다는 주장이 있으므로 입찰시 반드시 확인 및 참고 요함"
+ },
+ {
+  "id": "gyeongnam-2025타경21043-2",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경21043",
+  "itemNo": "2",
+  "category": "단독다가구",
+  "address": "경상남도 창원시 마산합포구 추산동 60-11",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 139553700,
+  "minPrice": 47867000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 4786700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 174.3,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-20",
+    "minPrice": 139553700,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 139553700,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 97687645,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 68381390,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 일괄매각. 제시외 건물 매각 포함 - 목록 4번은 공부상 '기와지붕'이나 현황 '칼라강판지붕'임. - 인접 토지와의 지적경계가 불분명한바 정확한 현황 및 지적경계를 확인하기 위해서는 측량이 필요할 것으로 보임. - 신청 채권자의 2026. 1. 7. 자 경매 배당 배제신청서상 임대차 계약 체결이 현소유자와 이루어지지 않은 적법한 계약이 아니며, 임대차 계약에 따른 보증금 납부내역 등 객관적인 자료가 부족하다는 주장이며, 이에 대해 임차인의 2026. 2. 23.자 보정서에는 신청채권자의 주장과 다른 사실관계을 주장하고 있으므로 입찰시 반드시 확인 및 참고 요함"
+ },
+ {
+  "id": "gyeongnam-2025타경21083-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경21083",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 함안군 대산면 장암리 43-2",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 38950000,
+  "minPrice": 3207000,
+  "priceRatio": 0.0823,
+  "failCount": 7,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 320700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1015,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-04-02",
+    "minPrice": 38950000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-07",
+    "minPrice": 38950000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 27264150,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 19084310,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 13358600,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 9350729,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 6545306,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 4581571,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 제시외 수목(1-1) 매각 포함 - 농지취득자격증명 필요(미제출시 보증금 몰수됨, 대부분 휴경지이며 수풀이 무성하여 미확인된 부분에 불법형질 변경이 확인될 경우 원상회복명령이 될 가능성 있음). - 지상에 분묘 4기가 소재하고 있음(분묘가 소재하는 경우 이를 위한 분묘기지권의 성립 여부 불분명). - 토지 일부가 '도로'로 이용 중이며, 지적도상 맹지이나 남서측 도로와 접하고 있음 - 인접 토지와의 경계가 불분명하여 정확한 현황 및 지적경계 등의 확인을 위해서는 측량이 필요한 것으로 조사되었음."
+ },
+ {
+  "id": "gyeongnam-2025타경21123-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경21123",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 창원시 마산합포구 덕동동 76-5",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 707724700,
+  "minPrice": 169925000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 16992500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 3683,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 707724700,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 707724700,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 495407508,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 346785409,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 242749893,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 일괄매각. 제시외 수목 (1-1) 매각 포함 - 최저매각가격은 분묘 소재로 인하여 제한받는 가격임 - 목록 1번, 2번 농지취득자격증명 필요(미제출시 입찰보증금 몰수됨) - 목록 1,2번 토지는 공부상 '과수원'이나 현황 대부분 '임야' 상태이며, 지상에 분묘 2기가 각 소재하는 것으로 보이며 분묘기지권 성립 여부는 불분명함 - 목록 3~9번 현황 '임야' 상태이며, 목록 3번 지상에 분묘 1기, 목록 4번 지상에 분묘 2기, 목록 5번 지상에 분묘 2기, 목록 6번 지상에 분묘 1기, 목록 7번 지상에 분묘 1기, 목록 8번 지상에 분묘 2기, 목록 9번 지상에 분묘 1기가 소재하는 것으로 보이며, 육안으로 확인되지 않는 분묘가 소재할수 있으므로 참조 바람(분묘기지권 성립 여부 불분명). - 목록 1~9번 토지는 대부분 '맹지' 상태로 지적경계가 불분명한 바 정확한 현황 및 지적경계를 확인하기 위해서는 측량이 필요할 것으로 보임."
+ },
+ {
+  "id": "gyeongnam-2025타경279-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경279",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 창원시 마산합포구 구산면 석곡리 191-3",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 234228000,
+  "minPrice": 56238000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 5623800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1788,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 234228000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 234228000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 163959496,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 114771574,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 80340051,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-현황 '농경지(휴경지)'로 이용중이며, 토지이용계획확인서상 '영농여건불리농지'에 해당함. -농지취득자격증명 필요(미제출시 매수보증금 몰수, 농지전용 허가 이력이 존재하며 농지전용 허가 없이 토지 현황이 변경된 경우 농지법 제42조에 따라 원상회복명령 처분대상이 될 수 있음). -지적도상 맹지이나, 본건의 서쪽 및 남쪽으로 임도를 통해 접근 가능함. -인접 토지와의 지적경계가 불분명하므로 정확한 위치 및 경계 등의 확인을 위해서는 측량이 필요한 것으로 조사되었음."
+ },
+ {
+  "id": "gyeongnam-2025타경362-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경362",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 함안군 칠서면 청계리 695",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 855540000,
+  "minPrice": 70458000,
+  "priceRatio": 0.0824,
+  "failCount": 7,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 7045800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 734,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-04-02",
+    "minPrice": 855540000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-07",
+    "minPrice": 855540000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 598878731,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 419215624,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 293451295,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 205416157,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 143791486,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 100654163,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 일괄매각 - 매각 물건 전부 농지취득자격증명 필요(미제출시 매수보증금 몰수, 전용허가사항이 있으며 잡초가 무성한 상태로 현재 확인되지 않는 불법형질변경이 있을 경우 향후 원상조치 가능성 있음). - 대부분 휴경지로 일부 평탄화 작업이 되어 있으며 지적도상 도로에 접하고 있으나 차량 진출입이 용이하지 않은 상태임. - 2023. 11. 28. 함안군청으로부터 신축신고 후 일부 토목공사가 진행되었으나 감정평가(2025. 12. 9.) 당시 중단된 상태이고 효력상실처분이 예정되어 있는 것으로 조사되어 반드시 확인 요함 - 토지상의 수목은 경제적 가치가 희박하여 토지 가액에 포함되었으며, 목록 1. 토지 북측 일부는 타인이 점유 중으로 확인되었으나 그 면적은 전체 면척 대비 미미하여 평가시 고려하지 않음. - 인접토지와의 경계가 불분명하여 각 토지의 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 보임."
+ },
+ {
+  "id": "gyeongnam-2025타경381-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2025타경381",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 함안군 칠북면 봉촌리 780",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 20829000,
+  "minPrice": 2451000,
+  "priceRatio": 0.1177,
+  "failCount": 6,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 245100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 393,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-05-07",
+    "minPrice": 20829000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 20829000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 14580785,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 10206889,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 7145060,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 5001708,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 3501312,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 농지취득자격증명 요함(미제출시 입찰보증금 몰수) - 제시외 수목(1-1) 매각 포함 - 인접 토지와의 경계가 불분명하여 토지의 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 확인됨(제시외 수목 일부가 해당 토지상에 소재하는지 여부가 불분명하므로 수목의 수령 및 수량 등의 확인이 필요함). - 공부상 지목이 '전'이나 현황 '과수원'으로 이용중이며 제시외 수목으로 영향받는 가액을 기준으로 최저매각금액을 책정함. - 지적도상 '맹지'이나, 인접 포장도로가 개설되어 있음."
+ },
+ {
+  "id": "gyeongnam-2026타경20131-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경20131",
+  "itemNo": "1",
+  "category": "상가",
+  "address": "경상남도 창원시 마산합포구 우산동 99 현동코끼리주차빌딩 1층 102호",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 350000000,
+  "minPrice": 84035000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 8403500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 48.38,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 350000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 350000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 245000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 171500000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 120050000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "gyeongnam-2026타경20131-2",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경20131",
+  "itemNo": "2",
+  "category": "상가",
+  "address": "경상남도 창원시 마산합포구 우산동 99 현동코끼리주차빌딩 1층 115호",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 622000000,
+  "minPrice": 149342000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 14934200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 45.467,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 622000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 622000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 435399854,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 304779796,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 213345786,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "일괄매각"
+ },
+ {
+  "id": "gyeongnam-2026타경20131-3",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경20131",
+  "itemNo": "3",
+  "category": "상가",
+  "address": "경상남도 창원시 마산합포구 우산동 99 현동코끼리주차빌딩 1층 118호",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 248000000,
+  "minPrice": 59545000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 5954500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 33.642,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 248000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 248000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 173600146,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 121520204,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 85064214,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "gyeongnam-2026타경20131-4",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경20131",
+  "itemNo": "4",
+  "category": "상가",
+  "address": "경상남도 창원시 마산합포구 우산동 99 현동코끼리주차빌딩 1층 119호",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 357000000,
+  "minPrice": 85716000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 8571600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 48.418,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 357000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 357000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 249900219,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 174930306,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 122451321,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "gyeongnam-2026타경20131-5",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경20131",
+  "itemNo": "5",
+  "category": "상가",
+  "address": "경상남도 창원시 마산합포구 우산동 99 현동코끼리주차빌딩 1층 120호",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 311000000,
+  "minPrice": 74671000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 7467100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 42.149,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 311000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 311000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 217699927,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 152389898,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 106672893,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 부동산현황조사 당시(2026.4.2.) '공실' 상태임"
+ },
+ {
+  "id": "gyeongnam-2026타경20135-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경20135",
+  "itemNo": "1",
+  "category": "오피스텔",
+  "address": "경상남도 창원시 마산회원구 내서읍 호계리 768-11 경상오피스텔 2층 207호",
+  "region": "경남",
+  "district": "창원시 마산회원구",
+  "appraisalPrice": 67000000,
+  "minPrice": 16087000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 1608700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 58.37,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 67000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 67000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 46900219,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 32830306,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 22981321,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 대항력 있는 임차인 있** 수 있음 - 현장조사시 이해관계인의 폐문부재로 내부 확인이 곤란하였으므로 입찰시 확인 요함"
+ },
+ {
+  "id": "gyeongnam-2026타경20165-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경20165",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 함안군 대산면 하기리 418-3",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 38707200,
+  "minPrice": 9294000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 929400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 288,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 38707200,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 38707200,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 27095332,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 18966937,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 13277000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 토지 지상에 소재하는 제시외 건물(1-1~1-4) 매각 제외 - 최저매각가격은 제시외 건물 소재로 인하여 제한받는 가격임 - 인접토지와의 경계가 불분명하여 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 보임 - 신청채권자의 2026. 6. 1. 자 의견서에 따르면 해당 부동산에 대한 담보권 설정 당시 토지와 건물의 소유자가 다른 경우에 해당하여 법정지상권(또는 관습법상 법정지상권)이 성립되지 않음을 주장하고 있으므로 확인 요함"
+ },
+ {
+  "id": "gyeongnam-2026타경20165-2",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경20165",
+  "itemNo": "2",
+  "category": "토지",
+  "address": "경상남도 함안군 대산면 하기리 418-4",
+  "region": "경남",
+  "district": "함안군",
+  "appraisalPrice": 49344000,
+  "minPrice": 11848000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 1184800,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 257,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 49344000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 49344000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 34541169,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 24179076,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 16925534,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 제시외 건물(2-1) 매각 제외 - 인접토지와의 경계가 불분명하여 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 보임"
+ },
+ {
+  "id": "gyeongnam-2026타경20185-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경20185",
+  "itemNo": "1",
+  "category": "단독다가구",
+  "address": "경상남도 의령군 궁류면 압곡리 494",
+  "region": "경남",
+  "district": "의령군",
+  "appraisalPrice": 53641500,
+  "minPrice": 18399000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 1839900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 356,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-20",
+    "minPrice": 53641500,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 53641500,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 37549027,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 26284302,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 일괄매각. 제시외 건물(2-1,2-2,2-3,2-4) 매각 포함 - 목록 1,3번은 인접 토지와의 경계가 불분명하여 각 토지의 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 보임. - 목록 1,3번 토지 및 압곡리 495번지상에 제시외 건물 2-1 ~ 2-3이 소재함 - 목록 1번 토지는 지적도상 맹지이나, 목록 3번 토지를 통하여 접근이 가능함 - 목록 2번은 현황 '공가' 및 '단전, 단수' 상태이며 건물내역 중 시멘트블럭조 스레이트 지붕 단층 단독주택(42.2㎡) 및 시멘트블럭조 스레이트 지붕 단층 부속사 건물 2개(21.6㎡, 13.4㎡)는 소재불명으로 감정평가에서 제외됨 - 목록 3번은 인접토지(매각외토지-압곡리 495) 일부와 함께 일단의 `대`로 본건 토지 대부분 타인소유(건축물대장상 안악 이씨, 도로명주소:청정로6길 12-5)의 재실로 이용중이며 양 지상에 걸쳐 타인 소유의 제시외건물 3동, 비석 등이 소재하므로 참고 요함 - 목록 3번 토지상에 타인소유 건물(종중 재실) 등이 인접 토지(압곡리 495번지)와 걸쳐서 소재함"
+ },
+ {
+  "id": "gyeongnam-2026타경20185-2",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경20185",
+  "itemNo": "2",
+  "category": "토지",
+  "address": "경상남도 의령군 궁류면 압곡리 산68",
+  "region": "경남",
+  "district": "의령군",
+  "appraisalPrice": 20826000,
+  "minPrice": 7144000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 714400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 13884,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-20",
+    "minPrice": 20826000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 20826000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 14578664,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 10205390,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 현황 대부분 자연림 상태의 임야로 육안으로 확인되지 않는 분묘 등이 소재할 수 있으므로 확인 요함(분묘기지권 성립 여부 불분명) - 지적도상 맹지(차량 접근이 불가하며 교통사정은 불편)이며 인접 토지와의 경계가 불분명하여 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 보임"
+ },
+ {
+  "id": "gyeongnam-2026타경20185-3",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경20185",
+  "itemNo": "3",
+  "category": "토지",
+  "address": "경상남도 의령군 궁류면 압곡리 산76",
+  "region": "경남",
+  "district": "의령군",
+  "appraisalPrice": 4610000,
+  "minPrice": 1581000,
+  "priceRatio": 0.343,
+  "failCount": 3,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 158100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1190,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-08-20",
+    "minPrice": 4610000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 4610000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 3226844,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 2258681,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 현황 대부분 자연림 상태의 임야로 토지 일부가 묘지로 분묘 수 기 소재하며 육안으로 확인되지 않는 추가 분묘 등이 소재할 수 있으므로 확인 요함(분묘기지권 성립 여부 불분명) - 인접 토지와의 경계가 불분명하여 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 보임"
+ },
+ {
+  "id": "gyeongnam-2026타경36-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경36",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 의령군 지정면 태부리 758",
+  "region": "경남",
+  "district": "의령군",
+  "appraisalPrice": 33594000,
+  "minPrice": 8066000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 806600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 301,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 33594000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 33594000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 23515859,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 16461142,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 11522828,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 일괄매각. 제시외 물건(1-1, 2-1) 매각 포함 - 지적도상 맹지이며, 농경지(대부분 휴경지)로 토지 일부에 콘크리트바닥 기초공사가 되어 있으므로 확인 요함 - 농지취득자격증명 필요함(미제출시 보증금 몰수, 전용허가를 득하지 않고 토지 형질이 변경된 경우 원상회복명령 가능성 존재함) - 토지이용계획확인서상 영농여건불리농지에 해당함 - 인접 토지와의 경계가 불분명하여 각 토지의 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 사료되며 육안으로 확인되지 않는 분묘 등이 소재할 수 있으므로 참조 바람(분묘기지권 성립여부 불분명)."
+ },
+ {
+  "id": "gyeongnam-2026타경36-13",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경36",
+  "itemNo": "13",
+  "category": "토지",
+  "address": "경상남도 의령군 지정면 태부리 843-1",
+  "region": "경남",
+  "district": "의령군",
+  "appraisalPrice": 2432700,
+  "minPrice": 584000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 58400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 53,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 2432700,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 2432700,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 1702823,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 1191930,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 834318,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 제시목록상 지목이 `답`이나 현황 건부지 또는 잡종지 상태로 위 지상에 타인소유(의령군)의 마을 공용화장실(21-1) 및 재활용분리 수거장(21-2)이 소재하며 매각에서 각 제외함 - 농지취득자격증명 필요함(미제출시 보증금 몰수, 전용허가를 득하지 않고 토지 형질이 변경된 경우 원상회복명령 가능성 존재함) - 인접 토지와의 경계가 불분명하여 각 토지의 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 사료되며 육안으로 확인되지 않는 분묘 등이 소재할 수 있으므로 참조 바람(분묘기지권 성립여부 불분명)"
+ },
+ {
+  "id": "gyeongnam-2026타경36-2",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경36",
+  "itemNo": "2",
+  "category": "토지",
+  "address": "경상남도 의령군 지정면 태부리 762",
+  "region": "경남",
+  "district": "의령군",
+  "appraisalPrice": 62280000,
+  "minPrice": 14953000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 1495300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 1021,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 62280000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 62280000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 43595688,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 30516763,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 21361581,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 일괄매각. 제시외 물건(4-1, 4-2, 4-3) 매각 포함 - 지적도상 맹지이나 북측 구거부지를 통하여 도로와 접근이 가능하고 농경지(대부분 휴경지)로 일부 지상에 구축물 및 침전조 등이 소재하며 토지 일부에 콘크리트바닥 기초공사가 되어 있으므로 확인 요함 - 농지취득자격증명 필요함(미제출시 보증금 몰수, 전용허가를 득하지 않고 토지 형질이 변경된 경우 원상회복명령 가능성 존재함) - 인접 토지와의 경계가 불분명하여 각 토지의 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 사료되며 육안으로 확인되지 않는 분묘 등이 소재할 수 있으므로 참조 바람(분묘기지권 성립여부 불분명)."
+ },
+ {
+  "id": "gyeongnam-2026타경36-3",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경36",
+  "itemNo": "3",
+  "category": "토지",
+  "address": "경상남도 의령군 지정면 태부리 764",
+  "region": "경남",
+  "district": "의령군",
+  "appraisalPrice": 3025000,
+  "minPrice": 727000,
+  "priceRatio": 0.2403,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 72700,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 121,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 3025000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 3025000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 2118008,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 1482962,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 1038322,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 인접 토지와의 경계가 불분명하여 각 토지의 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 사료되며 육안으로 확인되지 않는 분묘 등이 소재할 수 있으므로 참조 바람(분묘기지권 성립여부 불분명)."
+ },
+ {
+  "id": "gyeongnam-2026타경36-4",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경36",
+  "itemNo": "4",
+  "category": "토지",
+  "address": "경상남도 의령군 지정면 태부리 764-3",
+  "region": "경남",
+  "district": "의령군",
+  "appraisalPrice": 6952000,
+  "minPrice": 1669000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 166900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 316,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 6952000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 6952000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 4866272,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 3406301,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 2384348,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 일부 유지이므로 이를 감안하여 평가되었음 - 인접 토지와의 경계가 불분명하여 각 토지의 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 사료되며 육안으로 확인되지 않는 분묘 등이 소재할 수 있으므로 참조 바람(분묘기지권 성립여부 불분명)."
+ },
+ {
+  "id": "gyeongnam-2026타경36-5",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경36",
+  "itemNo": "5",
+  "category": "기타",
+  "address": "경상남도 의령군 지정면 태부리 778",
+  "region": "경남",
+  "district": "의령군",
+  "appraisalPrice": 9472000,
+  "minPrice": 2274000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 227400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 148,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 9472000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 9472000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 6630234,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 4641048,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 3248653,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 건축물대장상 위 지상에 타인 소유의 건물 1동이 소재하나 현황 공장나지 상태임. - 지상에는 모래 빚 자갈이 적치되어 있으므로 확인 바람. - 인접 토지와의 경계가 불분명하여 토지의 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 사료되며 육안으로 확인되지 않는 분묘 등이 소재할 수 있으므로 참조 바람(분묘기지권 성립여부 불분명)"
+ },
+ {
+  "id": "gyeongnam-2026타경36-6",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경36",
+  "itemNo": "6",
+  "category": "토지",
+  "address": "경상남도 의령군 지정면 태부리 778-3",
+  "region": "경남",
+  "district": "의령군",
+  "appraisalPrice": 13014000,
+  "minPrice": 3125000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 312500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 482,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 13014000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 13014000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 9110047,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 6377206,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 4464165,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 농경지(대부분 휴경지)로 토지 일부에 콘크리트바닥 기초공사가 되어 있으므로 확인 요함 - 지상에는 모래 빚 자갈이 적치되어 있으므로 참고하시기 바람 - 농지취득자격증명 필요함(미제출시 보증금 몰수, 전용허가를 득하지 않고 토지 형질이 변경된 경우 원상회복명령 가능성 존재함) - 인접 토지와의 경계가 불분명하여 각 토지의 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 사료되며 육안으로 확인되지 않는 분묘 등이 소재할 수 있으므로 참조 바람(분묘기지권 성립여부 불분명)"
+ },
+ {
+  "id": "gyeongnam-2026타경36-7",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경36",
+  "itemNo": "7",
+  "category": "토지",
+  "address": "경상남도 의령군 지정면 태부리 781",
+  "region": "경남",
+  "district": "의령군",
+  "appraisalPrice": 13325000,
+  "minPrice": 3200000,
+  "priceRatio": 0.2402,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 320000,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 325,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 13325000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 13325000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 9327986,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 6529931,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 4571190,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 농경지(대부분 휴경지)로 지상에 구축물이 소재하므로 확인 요함 - 농지취득자격증명 필요함(미제출시 보증금 몰수, 전용허가를 득하지 않고 토지 형질이 변경된 경우 원상회복명령 가능성 존재함) - 인접 토지와의 경계가 불분명하여 각 토지의 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 사료되며 육안으로 확인되지 않는 분묘 등이 소재할 수 있으므로 참조 바람(분묘기지권 성립여부 불분명)"
+ },
+ {
+  "id": "gyeongnam-2026타경36-9",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경36",
+  "itemNo": "9",
+  "category": "토지",
+  "address": "경상남도 의령군 지정면 태부리 783",
+  "region": "경남",
+  "district": "의령군",
+  "appraisalPrice": 21600000,
+  "minPrice": 5186000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 518600,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 480,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 21600000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 21600000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 15119883,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 10583837,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 7408629,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 농경지(대부분 휴경지)로 일부 지상에 콘크리트 잔해물 등이 존재하므로 확인 요함 - 농지취득자격증명 필요함(미제출시 보증금 몰수, 전용허가를 득하지 않고 토지 형질이 변경된 경우 원상회복명령 가능성 존재함) - 인접 토지와의 경계가 불분명하여 각 토지의 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요한 것으로 사료되며 육안으로 확인되지 않는 분묘 등이 소재할 수 있으므로 참조 바람(분묘기지권 성립여부 불분명)"
+ },
+ {
+  "id": "gyeongnam-2026타경4-1",
+  "court": "마산지원",
+  "courtCode": "B000431",
+  "caseNo": "2026타경4",
+  "itemNo": "1",
+  "category": "토지",
+  "address": "경상남도 창원시 마산합포구 상남동 125-4",
+  "region": "경남",
+  "district": "창원시 마산합포구",
+  "appraisalPrice": 104950000,
+  "minPrice": 17639000,
+  "priceRatio": 0.1681,
+  "failCount": 5,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "마산지원법정제122호",
+  "deposit": 1763900,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": 60,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-11",
+    "minPrice": 104950000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 104950000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 73465045,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 51425562,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 35997916,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 25198556,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "- 제시외 수목 매각 포함 - 현황 '나대지' 상태이며, 정확한 현황 및 지적경계 등을 확인하기 위해서는 측량이 필요할 것으로 보임."
  }
 ]

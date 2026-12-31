@@ -608,153 +608,6 @@
   "specialNote": null
  },
  {
-  "id": "incheon-2025타경509388-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2025타경509388",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "인천광역시 강화군 양사면 인화리 392-25",
-  "region": "인천",
-  "district": "강화군",
-  "appraisalPrice": 211708800,
-  "minPrice": 72616000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 7261600,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 415,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 211708800,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 211708800,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 148196079,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 103737199,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "-일괄매각. 제시외 건물 포함 -목록 1. 2 : 농지취득자격증명 제출 요(매각결정기일까지 미제출시 보증금은 반환하지 않음), -목록 1 : 공부 상 지목이 '답'이나 현황 '주거용 건부지'(원상회복명령이 발하여질 가능성 있음) -목록 2 : 공부 상 지목이 '답'이나 현황 '전'으로 소유자 미상의 비닐하우스(2개동) 소재"
- },
- {
-  "id": "incheon-2025타경509870-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2025타경509870",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "인천광역시 연수구 옥련동 27-13",
-  "region": "인천",
-  "district": "연수구",
-  "appraisalPrice": 300468000,
-  "minPrice": 103061000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 10306100,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 129,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 300468000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 300468000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 210327924,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 147229773,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "해당 토지는 환지예정지 이며 과도환지가 예상되어 징수청산금이 발생될 여지가 있음."
- },
- {
-  "id": "incheon-2025타경513127-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2025타경513127",
-  "itemNo": "1",
-  "category": "다세대",
-  "address": "인천광역시 남동구 간석동 576-22 지하층102호",
-  "region": "인천",
-  "district": "남동구",
-  "appraisalPrice": 50000000,
-  "minPrice": 17150000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 1715000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 33.72,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 50000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 50000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 35000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 24500000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
   "id": "incheon-2025타경514554-1",
   "court": "인천지방법원",
   "courtCode": "B000240",
@@ -974,55 +827,6 @@
    {
     "date": "2026-11-30",
     "minPrice": 156065571,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "incheon-2026타경500901-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2026타경500901",
-  "itemNo": "1",
-  "category": "오피스텔",
-  "address": "인천광역시 남동구 간석동 216-19 간석리페(2차)도시형생활주택 1동 3층306호",
-  "region": "인천",
-  "district": "남동구",
-  "appraisalPrice": 136000000,
-  "minPrice": 46648000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-04",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 4664800,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 33.337,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-17",
-    "minPrice": 136000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-21",
-    "minPrice": 136000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-26",
-    "minPrice": 95200000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-11-30",
-    "minPrice": 66640000,
     "result": "유찰"
    }
   ],
@@ -1336,55 +1140,6 @@
   "specialNote": "1.매수신청보증금은 최저매각가격의 20% 2.제조형 지식산업센터로 이용중임. 3.제시외 건물 포함. 제시외 건물의 중2층부분의 출입계단은 일체이용중인 316호에 소재하고 있음. 4. 인접호실(316호)과 경계벽 일부가 제거된 상태로 일체로 이용중이나, 집합건축물대장 건축물현황도상 호실의 경계, 면적, 위치 등이 특정되어 있어 경계벽 복원이 비교적 용이하며 경계복원시 본건의 구조상, 이용상의 독립성이 있는 것으로 판단됨.(감정평가서 참조)"
  },
  {
-  "id": "incheon-2024타경11698-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2024타경11698",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "인천광역시 부평구 평천로255번길 13 1층114호 (청천동,부평테크노파크엠2)",
-  "region": "인천",
-  "district": "부평구",
-  "appraisalPrice": 1204000000,
-  "minPrice": 412972000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-05",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 41297200,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-18",
-    "minPrice": 1204000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-22",
-    "minPrice": 1204000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-27",
-    "minPrice": 842800000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-01",
-    "minPrice": 589960000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "공부상 공장(지식산업센터-지원시설-소매점)으로 등재되어 있으나, 현황은 인접 호수(115호,116호,117호)와 벽체구분 없이 튼상가 상태로 음식점으로 이용 중임. 목록 및 등기사항전부증명서 상에는 '부평테크노파크엠2'로 등재되어 있으나, 집합건축물대장 상에는 'TECHNO PARK M2'로 등재. 구분건물로 판단되며, 본건인 114호와 인접 호수인 115호의 경계벽은 용이하게 복원될 수 있고, 외부 출입문은 언제든지 설치 및 제거가 가능한 상태임(감정평가서 및 2025.09.16.자 사실조회 회신서 참조)"
- },
- {
   "id": "incheon-2024타경17153-1",
   "court": "인천지방법원",
   "courtCode": "B000240",
@@ -1442,153 +1197,6 @@
   ],
   "historySource": "estimated",
   "specialNote": "- 일괄매각 - 목록 6은 지분매각임(단 공유자우선매수권 없음) - 본 건 임야는 보전관리지역이며, 공부상 지목은 임야이나 현황은 택지개발 부지조성 중에 중단된 것으로 보임 - 본 건은 지적경계가 불명확하여 지적경계 측량을 요함 - 목록1 지상에 제시외건물(샌드위치판넬조 판넬지붕 단층 약 40㎡) 및 목록1, 2 지상에 소나무 5주를 평가 및 매각에 포함(2026. 4. 10.자 감정 회신서) - 목록3~6 지상에 소재하는 입목은 입목만으로 경제적 가치가 낮아 임지에 포함하여 감정평가함"
- },
- {
-  "id": "incheon-2024타경17160-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2024타경17160",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "인천광역시 남동구 남촌동 573-3",
-  "region": "인천",
-  "district": "남동구",
-  "appraisalPrice": 77219760,
-  "minPrice": 26485000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-05",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 2648500,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 302,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-18",
-    "minPrice": 77219760,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-22",
-    "minPrice": 77219760,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-27",
-    "minPrice": 54052895,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-01",
-    "minPrice": 37836370,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1.지분매각. 공유자의 우선매수신고는 1회에 한하여 행사할 수 있음. 2.공부상 지목은 \"임야\"이나 현황은 \"대\"임. 3.본 건 지상에 제시 외 건물(다세대주택) 소재하나 평가 및 매각에서 제외. 법정지상권 성립 여지 있으나 그 성립여부는 불분명. 제시 외 건물로 제한을 받는 평가금액은 금54,053,832원임.(감정평가서 참조) 4.현황 상 한일빌라 103동 및 104동 소재하며 일부는 주차장으로 사용 되는 것으로 보이며 콘크리트 포장됨."
- },
- {
-  "id": "incheon-2024타경17214-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2024타경17214",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "인천광역시 남동구 남촌동 573-3",
-  "region": "인천",
-  "district": "남동구",
-  "appraisalPrice": 51036040,
-  "minPrice": 17504000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-05",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 1750400,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 302,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-18",
-    "minPrice": 51036040,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-22",
-    "minPrice": 51036040,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-27",
-    "minPrice": 35724302,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-01",
-    "minPrice": 25006363,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "1.지분매각. 공유자의 우선매수신고는 1회에 한하여 행사할 수 있음. 2.공부상 지목은 \"임야\"이나 현황은 \"대\"임. 3.본 건 지상에 제시 외 건물(다세대주택) 소재하나 평가 및 매각에서 제외. 법정지상권 성립 여지 있으나 그 성립여부는 불분명. 제시 외 건물로 제한을 받는 평가금액은 금35,725,220원임.(감정평가서 참조) 4.현황 상 한일빌라 103동 및 104동 소재하며 일부는 주차장으로 사용 되는 것으로 보이며 콘크리트 포장됨."
- },
- {
-  "id": "incheon-2024타경4416-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2024타경4416",
-  "itemNo": "1",
-  "category": "아파트",
-  "address": "인천광역시 부평구 부평문화로105번길 18-8 4층503호 (부평동,금강아파트)",
-  "region": "인천",
-  "district": "부평구",
-  "appraisalPrice": 101000000,
-  "minPrice": 34643000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-05",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 3464300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-18",
-    "minPrice": 101000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-22",
-    "minPrice": 101000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-27",
-    "minPrice": 70700000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-01",
-    "minPrice": 49490000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "본 건 집합건물대장(표제부, 갑)상 위반건축물(건축물 높이제한 위반 5층 603호)로 등재되어 있음"
  },
  {
   "id": "incheon-2024타경518410-1",
@@ -1799,153 +1407,6 @@
   "specialNote": null
  },
  {
-  "id": "incheon-2024타경568439-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2024타경568439",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "인천광역시 강화군 선원면 창리 629-8",
-  "region": "인천",
-  "district": "강화군",
-  "appraisalPrice": 268088000,
-  "minPrice": 91954000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-05",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 9195400,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 86,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-18",
-    "minPrice": 268088000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-22",
-    "minPrice": 268088000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-27",
-    "minPrice": 187661475,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-01",
-    "minPrice": 131362945,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 일괄매각 - 농지취득자격증명 제출 요함(매각결정기일까지 미제출시 보증금 미반환) - 목록 1은 계획관리지역으로 맹지이며, 현황은 묵전 상태임 - 목록 5는 계획관리지역이며, 지목은 답이나 묵전 상태임"
- },
- {
-  "id": "incheon-2024타경568439-3",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2024타경568439",
-  "itemNo": "3",
-  "category": "다세대",
-  "address": "인천광역시 강화군 선원면 중앙로236번길 17 에이동 3층302호",
-  "region": "인천",
-  "district": "강화군",
-  "appraisalPrice": 133000000,
-  "minPrice": 45619000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-05",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 4561900,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-18",
-    "minPrice": 133000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-22",
-    "minPrice": 133000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-27",
-    "minPrice": 93100000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-01",
-    "minPrice": 65170000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "incheon-2024타경568439-4",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2024타경568439",
-  "itemNo": "4",
-  "category": "다세대",
-  "address": "인천광역시 강화군 선원면 중앙로236번길 17 에이동 4층401호",
-  "region": "인천",
-  "district": "강화군",
-  "appraisalPrice": 102000000,
-  "minPrice": 34986000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-05",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 3498600,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-18",
-    "minPrice": 102000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-22",
-    "minPrice": 102000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-27",
-    "minPrice": 71400000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-01",
-    "minPrice": 49980000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
   "id": "incheon-2024타경582558-1",
   "court": "인천지방법원",
   "courtCode": "B000240",
@@ -2077,55 +1538,6 @@
   ],
   "historySource": "estimated",
   "specialNote": null
- },
- {
-  "id": "incheon-2025타경1353-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2025타경1353",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "인천광역시 중구 덕교동 343",
-  "region": "인천",
-  "district": "중구",
-  "appraisalPrice": 452100000,
-  "minPrice": 155070000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-05",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 15507000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 1507,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-18",
-    "minPrice": 452100000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-22",
-    "minPrice": 452100000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-27",
-    "minPrice": 316469796,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-01",
-    "minPrice": 221528714,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 농지취득자격증명 제출 요함(매각결정기일까지 미제출시 보증금 미반환) - 본 건 지상에 소유자 미상의 비닐하우스 및 컨테이너 등이 소재하나, 이동 및 철거가 용이하여 평가 및 매각에서 제외함(2025. 12. 9.자 인천시 중구의 사실조회 회신서에 의하면 불법적치물은 철거 대상이라고 함) - 지적상 맹지로 인접필지(본 건 및 인접토지에 출입을 제한하는 울타리 등이 설치되어 있는 상태임)를 이용하여 출입하며. '묵전 등'으로 이용중임"
  },
  {
   "id": "incheon-2025타경501365-1",
@@ -2634,104 +2046,6 @@
   "specialNote": null
  },
  {
-  "id": "incheon-2025타경510242-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2025타경510242",
-  "itemNo": "1",
-  "category": "다세대",
-  "address": "인천광역시 미추홀구 주안동 1240-38 명가캐스빌 4층401호",
-  "region": "인천",
-  "district": "미추홀구",
-  "appraisalPrice": 158000000,
-  "minPrice": 54194000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-05",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 5419400,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 63.31,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-18",
-    "minPrice": 158000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-22",
-    "minPrice": 158000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-27",
-    "minPrice": 110600000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-01",
-    "minPrice": 77420000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "incheon-2025타경510267-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2025타경510267",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "인천광역시 부평구 부평동 568-1 대준블루온 15층1516호",
-  "region": "인천",
-  "district": "부평구",
-  "appraisalPrice": 83000000,
-  "minPrice": 28469000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-05",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 2846900,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 18.8625,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-18",
-    "minPrice": 83000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-22",
-    "minPrice": 83000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-27",
-    "minPrice": 58100000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-01",
-    "minPrice": 40670000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
   "id": "incheon-2025타경510275-1",
   "court": "인천지방법원",
   "courtCode": "B000240",
@@ -2784,197 +2098,6 @@
   ],
   "historySource": "estimated",
   "specialNote": "현황 상 주택 외벽에 '사랑빌라 3차'로 표기되어 있으며, 본건 세대출입문에는 호실표시가 없음."
- },
- {
-  "id": "incheon-2025타경510597-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2025타경510597",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "인천광역시 강화군 내가면 황청리 846-2",
-  "region": "인천",
-  "district": "강화군",
-  "appraisalPrice": 455730000,
-  "minPrice": 156316000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-05",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 15631600,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 564,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-18",
-    "minPrice": 455730000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-22",
-    "minPrice": 455730000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-27",
-    "minPrice": 319011415,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-01",
-    "minPrice": 223308281,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 일괄매각. 제시외 건물 포함 - 목록 3은 현황 도로로 지분매각임 - 수목은 토지의 부합물로서 토지 가격에 포함하여 평가 및 매각함"
- },
- {
-  "id": "incheon-2025타경510928-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2025타경510928",
-  "itemNo": "1",
-  "category": "오피스텔",
-  "address": "인천광역시 남동구 구월동 1132-19 신한데뷰오피스텔 14층1413호",
-  "region": "인천",
-  "district": "남동구",
-  "appraisalPrice": 130000000,
-  "minPrice": 44590000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-05",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 4459000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 46.08,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-18",
-    "minPrice": 130000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-22",
-    "minPrice": 130000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-27",
-    "minPrice": 91000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-01",
-    "minPrice": 63700000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "현관에 관리비독촉장, 전기.수도 공급 중단 안내문이 붙어 있음"
- },
- {
-  "id": "incheon-2025타경511063-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2025타경511063",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "인천광역시 남동구 구월동 1143-31 에코라이프주상복합 1동 18층1803호",
-  "region": "인천",
-  "district": "남동구",
-  "appraisalPrice": 70000000,
-  "minPrice": 24010000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-05",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 2401000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 20.54,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-18",
-    "minPrice": 70000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-22",
-    "minPrice": 70000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-27",
-    "minPrice": 49000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-01",
-    "minPrice": 34300000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "건축물관리대장상 용도는 도시형생활주택임."
- },
- {
-  "id": "incheon-2025타경511111-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2025타경511111",
-  "itemNo": "1",
-  "category": "토지",
-  "address": "인천광역시 미추홀구 숭의동 303-11",
-  "region": "인천",
-  "district": "미추홀구",
-  "appraisalPrice": 2633946000,
-  "minPrice": 903444000,
-  "priceRatio": 0.343,
-  "failCount": 2,
-  "saleDate": "2027-01-05",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 90344400,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": null,
-  "areaLand": 737.8,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-09-22",
-    "minPrice": 2633946000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-10-27",
-    "minPrice": 2633946000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-01",
-    "minPrice": 1542602577,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 본 건 지상 및 인접필지에 제시외 건물 5동(각 건물 소유자-양승철, 김영근, 양승철, 재단법인기독교대한감리회유지재단, 김길영/매각대상 토지의 각 공유지분권자)이 소재하나, 감정평가목적(공유물분할)을 고려하여 평가 및 매각에서 제외함 - 제시외 건물로 인하여 제한받는 가격은 1,843,762,200원(2,499,000원/㎡)임."
  },
  {
   "id": "incheon-2025타경878-1",
@@ -3159,660 +2282,82 @@
   "specialNote": "- '도시형생활주택'으로 이용 중임."
  },
  {
-  "id": "incheon-2025타경513986-1",
+  "id": "incheon-2023타경523262-3",
   "court": "인천지방법원",
   "courtCode": "B000240",
-  "caseNo": "2025타경513986",
-  "itemNo": "1",
-  "category": "오피스텔",
-  "address": "인천광역시 미추홀구 도화동 545-14 티오피시그니쳐 4층402호",
+  "caseNo": "2023타경523262",
+  "itemNo": "3",
+  "category": "단독다가구",
+  "address": "인천광역시 서구 석남동 589-7",
   "region": "인천",
-  "district": "미추홀구",
-  "appraisalPrice": 244000000,
-  "minPrice": 83692000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-06",
+  "district": "서구",
+  "appraisalPrice": 573108860,
+  "minPrice": 96322000,
+  "priceRatio": 0.1681,
+  "failCount": 5,
+  "saleDate": "2027-01-07",
   "saleTime": "10:00",
   "courtRoom": "제219호법정",
-  "deposit": 8369200,
+  "deposit": 9632200,
   "depositRate": 10,
   "depositSource": "estimated",
-  "areaBuilding": 72.07,
+  "areaBuilding": 178.3,
   "areaLand": null,
   "photoUrl": null,
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-08-19",
-    "minPrice": 244000000,
+    "date": "2026-06-11",
+    "minPrice": 573108860,
     "result": "신건"
    },
    {
-    "date": "2026-09-23",
-    "minPrice": 244000000,
+    "date": "2026-07-16",
+    "minPrice": 573108860,
     "result": "유찰"
    },
    {
-    "date": "2026-10-28",
-    "minPrice": 170800000,
+    "date": "2026-08-20",
+    "minPrice": 401175864,
     "result": "유찰"
    },
    {
-    "date": "2026-12-02",
-    "minPrice": 119560000,
+    "date": "2026-09-24",
+    "minPrice": 280822868,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 196575842,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 137602973,
     "result": "유찰"
    }
   ],
   "historySource": "estimated",
-  "specialNote": null
+  "specialNote": "일괄매각. 제시외 건물 포함"
  },
  {
-  "id": "incheon-2025타경514044-1",
+  "id": "incheon-2023타경523262-7",
   "court": "인천지방법원",
   "courtCode": "B000240",
-  "caseNo": "2025타경514044",
-  "itemNo": "1",
-  "category": "오피스텔",
-  "address": "인천광역시 미추홀구 주안동 695-10 브릴리언트 2층201호",
-  "region": "인천",
-  "district": "미추홀구",
-  "appraisalPrice": 243000000,
-  "minPrice": 83349000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-06",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 8334900,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 84.14,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-19",
-    "minPrice": 243000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-23",
-    "minPrice": 243000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-28",
-    "minPrice": 170100000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-02",
-    "minPrice": 119070000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "incheon-2025타경514468-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2025타경514468",
-  "itemNo": "1",
+  "caseNo": "2023타경523262",
+  "itemNo": "7",
   "category": "다세대",
-  "address": "인천광역시 계양구 효성동 76-4 엘지아트빌 5층502호",
+  "address": "인천광역시 서구 석남로 68-6 3층301호",
   "region": "인천",
-  "district": "계양구",
-  "appraisalPrice": 71000000,
-  "minPrice": 24353000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-06",
+  "district": "서구",
+  "appraisalPrice": 94000000,
+  "minPrice": 15798000,
+  "priceRatio": 0.1681,
+  "failCount": 5,
+  "saleDate": "2027-01-07",
   "saleTime": "10:00",
   "courtRoom": "제219호법정",
-  "deposit": 2435300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 30.51,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-19",
-    "minPrice": 71000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-23",
-    "minPrice": 71000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-28",
-    "minPrice": 49700000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-02",
-    "minPrice": 34790000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "incheon-2025타경514668-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2025타경514668",
-  "itemNo": "1",
-  "category": "다세대",
-  "address": "인천광역시 미추홀구 용현동 630-21 대명빌라 시동 4층401호",
-  "region": "인천",
-  "district": "미추홀구",
-  "appraisalPrice": 97000000,
-  "minPrice": 33271000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-06",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 3327100,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 40.61,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-19",
-    "minPrice": 97000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-23",
-    "minPrice": 97000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-28",
-    "minPrice": 67900000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-02",
-    "minPrice": 47530000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "incheon-2025타경515014-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2025타경515014",
-  "itemNo": "1",
-  "category": "기타",
-  "address": "인천광역시 부평구 십정동 414-13 미래아트빌 비동 4층401호",
-  "region": "인천",
-  "district": "부평구",
-  "appraisalPrice": 186000000,
-  "minPrice": 63798000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-06",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 6379800,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 69.02,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-19",
-    "minPrice": 186000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-23",
-    "minPrice": 186000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-28",
-    "minPrice": 130200000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-02",
-    "minPrice": 91140000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 공동주택으로 이용 중임."
- },
- {
-  "id": "incheon-2026타경500008-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2026타경500008",
-  "itemNo": "1",
-  "category": "다세대",
-  "address": "인천광역시 남동구 만수동 111-169 3층301호",
-  "region": "인천",
-  "district": "남동구",
-  "appraisalPrice": 87000000,
-  "minPrice": 29841000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-06",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 2984100,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 35.46,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-19",
-    "minPrice": 87000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-23",
-    "minPrice": 87000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-28",
-    "minPrice": 60900000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-02",
-    "minPrice": 42630000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 본건 외벽에 '동아'로 표시됨."
- },
- {
-  "id": "incheon-2026타경500082-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2026타경500082",
-  "itemNo": "1",
-  "category": "오피스텔",
-  "address": "인천광역시 남동구 남촌동 624-3 제이케이루체스타지식산업센터 11층1104호",
-  "region": "인천",
-  "district": "남동구",
-  "appraisalPrice": 99000000,
-  "minPrice": 33957000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-06",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 3395700,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 19.47,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-19",
-    "minPrice": 99000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-23",
-    "minPrice": 99000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-28",
-    "minPrice": 69300000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-02",
-    "minPrice": 48510000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "incheon-2026타경500251-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2026타경500251",
-  "itemNo": "1",
-  "category": "오피스텔",
-  "address": "인천광역시 남동구 남촌동 624-3 제이케이루체스타지식산업센터 11층1105호",
-  "region": "인천",
-  "district": "남동구",
-  "appraisalPrice": 101000000,
-  "minPrice": 34643000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-06",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 3464300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 19.47,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-19",
-    "minPrice": 101000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-23",
-    "minPrice": 101000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-28",
-    "minPrice": 70700000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-02",
-    "minPrice": 49490000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "incheon-2026타경500261-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2026타경500261",
-  "itemNo": "1",
-  "category": "다세대",
-  "address": "인천광역시 미추홀구 주안동 960-2 럭키플레이스 15층1502호",
-  "region": "인천",
-  "district": "미추홀구",
-  "appraisalPrice": 173000000,
-  "minPrice": 59339000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-06",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 5933900,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 55.51,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-19",
-    "minPrice": 173000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-23",
-    "minPrice": 173000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-28",
-    "minPrice": 121100000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-02",
-    "minPrice": 84770000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "incheon-2026타경500336-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2026타경500336",
-  "itemNo": "1",
-  "category": "다세대",
-  "address": "인천광역시 부평구 청천동 395-8 비동 4층401호",
-  "region": "인천",
-  "district": "부평구",
-  "appraisalPrice": 101000000,
-  "minPrice": 34643000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-06",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 3464300,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 49.32,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-19",
-    "minPrice": 101000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-23",
-    "minPrice": 101000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-28",
-    "minPrice": 70700000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-02",
-    "minPrice": 49490000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 본건 외벽에는 '비동' 표시는 없고 공동출입구 상단에 '1동'으로 표시되어 있음."
- },
- {
-  "id": "incheon-2026타경500338-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2026타경500338",
-  "itemNo": "1",
-  "category": "오피스텔",
-  "address": "인천광역시 남동구 남촌동 624-3 제이케이루체스타지식산업센터 11층1108호",
-  "region": "인천",
-  "district": "남동구",
-  "appraisalPrice": 117000000,
-  "minPrice": 40131000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-06",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 4013100,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 20.75,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-19",
-    "minPrice": 117000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-23",
-    "minPrice": 117000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-28",
-    "minPrice": 81900000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-02",
-    "minPrice": 57330000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "incheon-2026타경500343-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2026타경500343",
-  "itemNo": "1",
-  "category": "다세대",
-  "address": "인천광역시 남동구 구월동 1129 17층1701호",
-  "region": "인천",
-  "district": "남동구",
-  "appraisalPrice": 130000000,
-  "minPrice": 44590000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-06",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 4459000,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 23.31,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-19",
-    "minPrice": 130000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-23",
-    "minPrice": 130000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-28",
-    "minPrice": 91000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-02",
-    "minPrice": 63700000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": "- 도시형생활주택으로 이용 중임."
- },
- {
-  "id": "incheon-2026타경503814-1",
-  "court": "인천지방법원",
-  "courtCode": "B000240",
-  "caseNo": "2026타경503814",
-  "itemNo": "1",
-  "category": "다세대",
-  "address": "인천광역시 남동구 간석동 37-131 새빛하이츠빌라 3층302호",
-  "region": "인천",
-  "district": "남동구",
-  "appraisalPrice": 62000000,
-  "minPrice": 21266000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-06",
-  "saleTime": "10:00",
-  "courtRoom": "제219호법정",
-  "deposit": 2126600,
-  "depositRate": 10,
-  "depositSource": "estimated",
-  "areaBuilding": 36.18,
-  "areaLand": null,
-  "photoUrl": null,
-  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
-  "history": [
-   {
-    "date": "2026-08-19",
-    "minPrice": 62000000,
-    "result": "신건"
-   },
-   {
-    "date": "2026-09-23",
-    "minPrice": 62000000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-10-28",
-    "minPrice": 43400000,
-    "result": "유찰"
-   },
-   {
-    "date": "2026-12-02",
-    "minPrice": 30380000,
-    "result": "유찰"
-   }
-  ],
-  "historySource": "estimated",
-  "specialNote": null
- },
- {
-  "id": "incheon-2026타경50902-2",
-  "court": "수원지방법원",
-  "courtCode": "B000250",
-  "caseNo": "2026타경50902",
-  "itemNo": "2",
-  "category": "기타",
-  "address": "사용본거지 : 인천광역시 연수구 인천타워대로 323, 비동 2501호 (송도동, 송도센트로드)",
-  "region": "인천",
-  "district": "연수구",
-  "appraisalPrice": 4000000,
-  "minPrice": 1372000,
-  "priceRatio": 0.343,
-  "failCount": 3,
-  "saleDate": "2027-01-06",
-  "saleTime": "10:00",
-  "courtRoom": "제101호법정",
-  "deposit": 137200,
+  "deposit": 1579800,
   "depositRate": 10,
   "depositSource": "estimated",
   "areaBuilding": null,
@@ -3821,27 +2366,381 @@
   "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
   "history": [
    {
-    "date": "2026-08-19",
-    "minPrice": 4000000,
+    "date": "2026-06-11",
+    "minPrice": 94000000,
     "result": "신건"
    },
    {
-    "date": "2026-09-23",
-    "minPrice": 4000000,
+    "date": "2026-07-16",
+    "minPrice": 94000000,
     "result": "유찰"
    },
    {
-    "date": "2026-10-28",
-    "minPrice": 2800000,
+    "date": "2026-08-20",
+    "minPrice": 65799517,
     "result": "유찰"
    },
    {
-    "date": "2026-12-02",
-    "minPrice": 1960000,
+    "date": "2026-09-24",
+    "minPrice": 46059324,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 32241290,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 22568737,
     "result": "유찰"
    }
   ],
   "historySource": "estimated",
-  "specialNote": "1. 내차 피해 없음. 상대차 피해 13회. 2. 주행거리 250,464km, 사용연료 디젤. 3. 자동차등록원부에 (1) '검사미필을 사유로 한 자동차관리법 제37조 제3항에 따른 운행정지 명령', (2) '화물자동차운송사업허가사항 변경 대.폐차 신고수리통보서 : 대폐' 가 각 등록되어 있음. 4. 재매각임. 매수신청보증금 20%"
+  "specialNote": null
+ },
+ {
+  "id": "incheon-2024타경534849-1",
+  "court": "인천지방법원",
+  "courtCode": "B000240",
+  "caseNo": "2024타경534849",
+  "itemNo": "1",
+  "category": "상가",
+  "address": "인천광역시 연수구 앵고개로 90 1층115호 (동춘동,힘찬프라자)",
+  "region": "인천",
+  "district": "연수구",
+  "appraisalPrice": 758000000,
+  "minPrice": 62423000,
+  "priceRatio": 0.0824,
+  "failCount": 7,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "제219호법정",
+  "deposit": 6242300,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-04-02",
+    "minPrice": 758000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-05-07",
+    "minPrice": 758000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-06-11",
+    "minPrice": 530598106,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 371417349,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 259991216,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 181993202,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 127394787,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 89176033,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "-감정평가서에 의하면, 대지권 미등기로 대지권 유무 알수 없으나, 매각목적물 및 평가에 포함됨. -향후 토지의 사용권 또는 소유권 확보 등을 위하여 추가 비용 지출이 발생할 수 있음. -특별매각조건 매수신청보증금 최저매각가격의 20%"
+ },
+ {
+  "id": "incheon-2025타경1409-1",
+  "court": "인천지방법원",
+  "courtCode": "B000240",
+  "caseNo": "2025타경1409",
+  "itemNo": "1",
+  "category": "상가",
+  "address": "인천광역시 중구 운서동 3092-7 프라임시티2 1층109호",
+  "region": "인천",
+  "district": "중구",
+  "appraisalPrice": 490000000,
+  "minPrice": 82354000,
+  "priceRatio": 0.1681,
+  "failCount": 5,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "제219호법정",
+  "deposit": 8235400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 27.13,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-06-11",
+    "minPrice": 490000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-07-16",
+    "minPrice": 490000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 342999750,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 240099650,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 168069633,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 117648657,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "incheon-2025타경511513-1",
+  "court": "인천지방법원",
+  "courtCode": "B000240",
+  "caseNo": "2025타경511513",
+  "itemNo": "1",
+  "category": "오피스텔",
+  "address": "인천광역시 서구 당하동 1235-3 검단역법조타운리슈빌에스주건축물제1동 1층127호",
+  "region": "인천",
+  "district": "서구",
+  "appraisalPrice": 737000000,
+  "minPrice": 176954000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "제219호법정",
+  "deposit": 17695400,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 32.046,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 737000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 737000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 515900219,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 361130306,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 252791321,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "incheon-2025타경511518-1",
+  "court": "인천지방법원",
+  "courtCode": "B000240",
+  "caseNo": "2025타경511518",
+  "itemNo": "1",
+  "category": "오피스텔",
+  "address": "인천광역시 남동구 구월동 1142-2 대명어반스테이 10층1003호",
+  "region": "인천",
+  "district": "남동구",
+  "appraisalPrice": 107000000,
+  "minPrice": 25691000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "제219호법정",
+  "deposit": 2569100,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 22.0135,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 107000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 107000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 74900219,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 52430306,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 36701321,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "incheon-2025타경511604-1",
+  "court": "인천지방법원",
+  "courtCode": "B000240",
+  "caseNo": "2025타경511604",
+  "itemNo": "1",
+  "category": "다세대",
+  "address": "인천광역시 서구 마전동 1149-2 위드빌주건축물 2동 2층202호",
+  "region": "인천",
+  "district": "서구",
+  "appraisalPrice": 350000000,
+  "minPrice": 84035000,
+  "priceRatio": 0.2401,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "제219호법정",
+  "deposit": 8403500,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": 65.465,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 350000000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 350000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 245000000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 171500000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 120050000,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": null
+ },
+ {
+  "id": "incheon-2026타경30557-1",
+  "court": "부천지원",
+  "courtCode": "B000241",
+  "caseNo": "2026타경30557",
+  "itemNo": "1",
+  "category": "기타",
+  "address": "사용본거지 : 인천광역시 연수구 계림로35번길 52, 비03호 (청학동, 동신주택)",
+  "region": "인천",
+  "district": "연수구",
+  "appraisalPrice": 11500000,
+  "minPrice": 2762000,
+  "priceRatio": 0.2402,
+  "failCount": 4,
+  "saleDate": "2027-01-07",
+  "saleTime": "10:00",
+  "courtRoom": "별관제122호법정",
+  "deposit": 276200,
+  "depositRate": 10,
+  "depositSource": "estimated",
+  "areaBuilding": null,
+  "areaLand": null,
+  "photoUrl": null,
+  "detailUrl": "https://www.courtauction.go.kr/pgj/index.on?w2xPath=/pgj/ui/pgj100/PGJ159M00.xml",
+  "history": [
+   {
+    "date": "2026-07-16",
+    "minPrice": 11500000,
+    "result": "신건"
+   },
+   {
+    "date": "2026-08-20",
+    "minPrice": 11500000,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-09-24",
+    "minPrice": 8050619,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-10-29",
+    "minPrice": 5635867,
+    "result": "유찰"
+   },
+   {
+    "date": "2026-12-03",
+    "minPrice": 3945411,
+    "result": "유찰"
+   }
+  ],
+  "historySource": "estimated",
+  "specialNote": "재매각, 매수신청보증금 20%"
  }
 ]
